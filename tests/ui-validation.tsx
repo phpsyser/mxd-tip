@@ -18,7 +18,7 @@ const reading: Reading = {
 }
 const view = { value: 180000, etaRate: 180000, etaRateSource: 'realtime' as const, etaMs: 402860, unit: 'exp' as const, approximate: false, point: { absolute: 448303, ratio: .957, requiredExp: 468446 }, level: 45, held: false, hidden: false, recovery: false, pending: false, netGain: 90000, allowTrend: true }
 const statistics: SessionStatistics = {
-  elapsed: 1800000, gained: 90000, average: 180000, realtime: 182000, approximate: false, status: 'ready', levels: 0,
+  elapsed: 1800000, gained: 90000, average: 180000, trend: null, approximate: false, status: 'ready', levels: 0,
   view: { realtime: view, average: { ...view, etaRateSource: 'average' } }, mesos: { start: null, current: null, change: null, gained: null, perHour: null },
   chart: { from: 700000, to: 1000000, average: 180000, points: Array.from({ length: 31 }, (_, i) => ({ at: 700000 + i * 10000, value: 180000 + Math.sin(i / 3) * 20000, segment: 0, windowMs: 30000 })), gaps: [], recent: { value: 182000, at: 1000000, status: 'ready', windowMs: 30000, continuousMs: 300000 } },
 }
@@ -48,7 +48,7 @@ function Preview() {
   }
   const recorded = recording !== 'idle'
   const monitor: Monitor = {
-    state: mode, progress: '', error, setError, reading: mode === 'connected' ? reading : null, recording, controlling: false, captureInterrupted: false,
+    state: mode, progress: '', error, setError, reading: mode === 'connected' ? reading : null, recording, controlling: false, confirmingStart: false, cancelStart: () => {}, captureInterrupted: false,
     chatMessages, chatStage: chatMessages.length ? 'compact' : 'waiting', journey: recorded ? journey : null, elapsed: recorded ? statistics.elapsed : 0, events, setEvents, loot, setLootPrice, beginLootEdit, consumption, setConsumed: async (id, consumed) => setConsumption(previous => previous.map(row => row.id === id ? { ...row, consumed } : row)), lastFrame: 0, statistics: recorded ? statistics : null,
     connect: async () => { setMode('connected'); setRecording('idle') }, stop: async () => { setMode('idle'); setRecording('idle') },
     start: async () => { setRecording('recording') }, pause: async () => { setRecording('paused') }, end: async () => { setRecording('ended') },

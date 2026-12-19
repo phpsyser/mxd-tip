@@ -3,3 +3,7 @@
 @media(max-width:1240px){.connection-card.connected{grid-template-columns:minmax(260px,1fr) auto}.session-timing{display:none}}
 @media(max-width:940px){.connection-card.connected{grid-template-columns:1fr}.connected .session-actions{justify-content:flex-start}}
 @media(max-width:760px){.connection-card.connected{gap:12px;padding:14px}.capture-icon{width:40px;height:40px}.capture-title-row{gap:6px}.current-map{flex-basis:100%}.connected .session-actions{margin:0;padding-top:12px}.capture-title-row>strong{font-size:14px}}
+.widget-launcher .ant-btn{height:40px}
+.widget-launcher .ant-btn:last-child{width:30px}
+.widget-modes small{display:block;color:#66736f;font-size:11px}
+.connected .session-actions{flex-wrap:wrap}

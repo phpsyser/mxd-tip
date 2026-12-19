@@ -13,6 +13,9 @@ export class MapleEngine {
   profile: unknown
   layoutError: string
   onIdle: (() => void) | null
+  onCompletion: ((reading: MapleReading) => void) | null
+  invalidateDelivery(): void
+  observeExpAdmission(at: number, accepted: boolean, needsLevel: boolean): void
   auxiliary: unknown
   statisticsDelayed: boolean
   init(): Promise<void>
@@ -20,7 +23,7 @@ export class MapleEngine {
   interrupt(): void
   startSession(time: number, resume: boolean): void
   reset(): Promise<void>
-  recognize(frame: ImageData, settings: Settings, capturedAt: number): Promise<MapleReading>
+  recognize(frame: ImageData, settings: Settings, capturedAt: number, priority?: { action: 'start' | 'end'; signal: AbortSignal }): Promise<MapleReading>
   text(image: ImageData): Promise<{ text: string; items: { text: string; confidence: number }[]; confidence: number } | null>
   get regions(): Record<string, { rect: Rect; textRect?: Rect }>
 }

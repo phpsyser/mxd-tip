@@ -10,7 +10,7 @@ type PickupInternals = MaplePickups & {
 const runtime = vi.hoisted(() => ({
   engine: {
     auxiliary: { auxiliaryReady: true },
-    statisticsDelayed: false,
+    statisticsDelayed: false, invalidateDelivery: vi.fn(),
     onIdle: null as (() => void) | null,
     waitForIdle: vi.fn(async () => {}),
   },

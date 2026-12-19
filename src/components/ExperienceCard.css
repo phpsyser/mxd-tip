@@ -13,6 +13,8 @@
 .experience-live{text-align:right;color:#66736f}
 .experience-live>span{display:block;font-size:11px}
 .experience-live strong{font-size:19px;font-weight:650;line-height:28px}
+.experience-live[data-tone=above] strong{color:#c34e42}
+.experience-live[data-tone=below] strong{color:#33815d}
 .experience-live small{font-size:11px;font-weight:500}
 .experience-chart{height:64px;margin-top:6px;flex:none;min-width:0}
 .experience-progress-heading{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:6px;color:#456f52;font-size:11px;font-variant-numeric:tabular-nums}

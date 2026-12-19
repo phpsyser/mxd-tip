@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { VisionClient } from '../src/services/vision-client'
+import { sampleSession } from './sample-session'
 import { defaults, type ChatUpdate, type Reading, type Settings } from '../src/domain/types'
 import bindings from './fixtures/quickbar-bindings.json'
 import { AudioValidation, type AudioCheck } from './audio-validation'
@@ -69,8 +70,8 @@ function Validation() {
         const rebound = await inspect({ ...configuration, consumables: configuration.consumables.map(item => ({ ...item, signature: Array<number>(120).fill(0) })) })
         results.push({ name: '绑定身份变化后清除旧数量', passed: Object.values(rebound.consumables).every(value => value === null) })
       }
-      const start = await client.session('start')
-      results.push({ name: '开始记录创建独立会话', passed: start.statistics !== null })
+      const start = await sampleSession(client, 'start', inspect)
+      results.push({ name: '开始时确认截图经验并创建独立会话', passed: start.statistics?.view.average.point?.absolute === 448303 && start.statistics.gained === 0 })
       await inspect()
       const pause = await client.session('pause')
       const pausedReading = await inspect()
@@ -88,7 +89,7 @@ function Validation() {
       try { await client.setConsumed('fixture-red', -1) } catch { rejected = true }
       const afterInvalid = await inspect()
       results.push({ name: '无效消耗修正被拒绝且不破坏会话', passed: rejected && afterInvalid.statistics !== null && afterInvalid.consumption.find(row => row.id === 'fixture-red')?.consumed === 11 })
-      const end = await client.session('end')
+      const end = await sampleSession(client, 'end', inspect)
       results.push({ name: '恢复与结束保留统计结果', passed: end.statistics !== null && end.statistics.elapsed >= (pause.statistics?.elapsed ?? 0) })
       const disabled = await inspect({ ...configuration, vitalsEnabled: false })
       results.push({ name: '关闭 HP / MP 不输出旧数值', passed: disabled.hp === null && disabled.mp === null })

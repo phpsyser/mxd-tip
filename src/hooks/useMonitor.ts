@@ -19,7 +19,7 @@ export function useMonitor(settings: Settings) {
   const [error, setError] = useState<string | null>(null)
   const [reading, setReading] = useState<Reading | null>(null)
   const [recording, setRecording] = useState<'idle' | 'recording' | 'paused' | 'ended'>('idle')
-  const [elapsed, setElapsed] = useState(0)
+  const [confirmingStart, setConfirmingStart] = useState(false)
   const [events, setEvents] = useState<AlertEvent[]>([])
   const [chatHistory] = useState(() => new ChatHistory())
   const [chatMessages, setChatMessages] = useState<ChatMessage[]>([]), [chatStage, setChatStage] = useState<ChatStage>('waiting')
@@ -32,7 +32,7 @@ export function useMonitor(settings: Settings) {
   const client = useRef<VisionClient | null>(null), video = useRef<HTMLVideoElement | null>(null)
   const stream = useRef<MediaStream | null>(null), generation = useRef(0)
   const scheduler = useRef<FrameScheduler | null>(null), frameSource = useRef<VideoFrameSource | null>(null)
-  const settingsRef = useRef(settings), recordingRef = useRef(recording), elapsedRef = useRef(0), lastTick = useRef(0)
+  const settingsRef = useRef(settings), recordingRef = useRef(recording)
   const [statistics, setStatistics] = useState<SessionStatistics | null>(null)
   const [journey, setJourney] = useState<Journey | null>(null)
   const [captureInterrupted, setCaptureInterrupted] = useState(false), interruptedRef = useRef(false)
@@ -66,15 +66,6 @@ export function useMonitor(settings: Settings) {
     notifications.current?.stop(); buffAudio.current?.stop(); releaseAudioCache()
   }, [])
   useEffect(() => () => stop(), [stop])
-  useEffect(() => {
-    if (recording !== 'recording' || captureInterrupted) return
-    const interval = setInterval(() => {
-      const now = Date.now()
-      if (recordingRef.current === 'recording' && !interruptedRef.current) { elapsedRef.current += now - lastTick.current; setElapsed(elapsedRef.current) }
-      lastTick.current = now
-    }, 1000)
-    return () => clearInterval(interval)
-  }, [recording, captureInterrupted])
   async function connect() {
     if (connecting.current) return
     setError(null)
@@ -114,7 +105,7 @@ export function useMonitor(settings: Settings) {
         buffAudio.current?.stop()
         void worker.interrupt().then(result => {
           if (current !== generation.current) return
-          if (result.statistics) { setStatistics(result.statistics); elapsedRef.current = result.statistics.elapsed; setElapsed(result.statistics.elapsed) }
+          if (result.statistics) setStatistics(result.statistics)
         }).catch(cause => { if (current === generation.current) setError(cause.message) })
       }
       track.onmute = interrupt
@@ -129,19 +120,19 @@ export function useMonitor(settings: Settings) {
       })
       scheduler.current = frames
       frames.start(async (frame, signal) => {
-        if (current !== generation.current || disconnectTask.current || track.muted) return false
+        if (current !== generation.current || track.muted || track.readyState === 'ended') return false
         const epoch = captureEpoch
         try {
           if (player.readyState < 2 || player.videoWidth === 0) throw new Error('游戏画面暂不可用，请恢复游戏窗口')
           const bitmap = await createImageBitmap(player)
-          if (signal.aborted || current !== generation.current || disconnectTask.current) { bitmap.close(); return false }
+          if (signal.aborted || current !== generation.current) { bitmap.close(); return false }
           const result = await worker.inspect(bitmap, settingsRef.current, frame.capturedAt)
           if (signal.aborted || current !== generation.current || epoch !== captureEpoch) return false
-          if (interruptedRef.current && !track.muted) { interruptedRef.current = false; setCaptureInterrupted(false); lastTick.current = Date.now() }
+          if (interruptedRef.current && !track.muted) { interruptedRef.current = false; setCaptureInterrupted(false) }
           setReading(result); setLastFrame(Date.now())
           notifications.current?.audio.checkPlayback()
           if (result.buffAudio) buffAudio.current?.update(result.buffAudio)
-          if (result.statistics) { setStatistics(result.statistics); elapsedRef.current = result.statistics.elapsed; setElapsed(result.statistics.elapsed) }
+          if (result.statistics) setStatistics(result.statistics)
           if (recordingRef.current === 'recording') { if (result.loot) setLoot(result.loot); setConsumption(result.consumption) }
           const received = result.events.filter(event => !(event.kind in settingsRef.current.alerts) || settingsRef.current.alerts[event.kind as keyof Settings['alerts']]).map(event => ({ ...event, id: crypto.randomUUID(), time: Date.now() }))
           if (received.length) {
@@ -165,16 +156,18 @@ export function useMonitor(settings: Settings) {
     const worker = client.current
     if (!worker) return Promise.resolve()
     setControlling(true)
+    setConfirmingStart(action === 'start' && recordingRef.current !== 'paused')
     const current = generation.current
-    const task = worker.session(action).then(next => {
+    const canSample = stream.current?.getVideoTracks()[0]?.readyState === 'live' && !interruptedRef.current
+    const task = worker.session(action, canSample).then(next => {
       if (current !== generation.current) return
       setLoot(next.loot); setConsumption(next.consumption)
-      setStatistics(next.statistics); elapsedRef.current = next.statistics?.elapsed ?? 0; setElapsed(elapsedRef.current)
-      lastTick.current = Date.now()
+      setStatistics(next.statistics)
+      if (next.warning) setError(next.warning)
       recordingRef.current = action === 'start' ? 'recording' : action === 'pause' ? 'paused' : 'ended'
       setRecording(recordingRef.current)
     }).catch(cause => { if (current === generation.current) setError((cause as Error).message) }).finally(() => {
-      if (controlTask.current === task) { controlTask.current = null; setControlling(false) }
+      if (controlTask.current === task) { controlTask.current = null; setControlling(false); setConfirmingStart(false) }
     })
     controlTask.current = task
     return task
@@ -184,7 +177,7 @@ export function useMonitor(settings: Settings) {
     if (disconnectTask.current) return disconnectTask.current
     const current = generation.current
     const task = (async () => {
-      scheduler.current?.stop()
+      if (controlTask.current && (recordingRef.current === 'idle' || recordingRef.current === 'ended')) client.current?.cancelStart()
       await controlTask.current
       if (current !== generation.current) return
       if (recordingRef.current === 'recording' || recordingRef.current === 'paused') await control('end')
@@ -242,6 +235,6 @@ export function useMonitor(settings: Settings) {
     await unlockAudio()
     notifications.current?.audio.enqueue({ id: 'test', kind: 'lie', message: '提醒声音测试', time: Date.now() }, true)
   }
-  return { state, progress, error, setError, reading, recording, controlling, elapsed, events, setEvents, loot, setLootPrice, beginLootEdit, consumption, setConsumed, previewBuff, chatMessages, chatStage, lastFrame, statistics, journey, captureInterrupted, connect, stop: disconnect, start, pause, end, snapshot, calibrate, testSound }
+  return { state, progress, error, setError, reading, recording, controlling, confirmingStart, cancelStart: () => client.current?.cancelStart(), elapsed: statistics?.elapsed ?? 0, events, setEvents, loot, setLootPrice, beginLootEdit, consumption, setConsumed, previewBuff, chatMessages, chatStage, lastFrame, statistics, journey, captureInterrupted, connect, stop: disconnect, start, pause, end, snapshot, calibrate, testSound }
 }
 export type Monitor = ReturnType<typeof useMonitor>

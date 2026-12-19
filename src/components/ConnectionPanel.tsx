@@ -1,13 +1,15 @@
 import { Button, Popover, Space, Tooltip } from 'antd'
 import { ChevronDown, MapPin, MonitorUp, Pause, Play, SlidersHorizontal, Square } from 'lucide-react'
 import type { Monitor } from '../hooks/useMonitor'
+import type { Settings } from '../domain/types'
+import { WidgetLauncher } from './WidgetLauncher'
 import { duration } from '../domain/statistics'
 import { assetUrl } from '../services/assets'
 import './ConnectionPanel.css'
 
-export function ConnectionPanel({ monitor, onCalibrate }: { monitor: Monitor; onCalibrate: () => void }) {
+export function ConnectionPanel({ monitor, settings, onCalibrate }: { monitor: Monitor; settings: Settings; onCalibrate: () => void }) {
   const connected = monitor.state === 'connected', recording = monitor.recording
-  const status = monitor.controlling ? '正在处理' : monitor.captureInterrupted ? '画面中断' : recording === 'recording' ? '记录中' : recording === 'paused' ? '已暂停' : recording === 'ended' ? '已结束' : '尚未开始'
+  const status = monitor.confirmingStart ? '正在确认起始经验' : monitor.controlling ? '正在处理' : monitor.captureInterrupted ? '画面中断' : recording === 'recording' ? '记录中' : recording === 'paused' ? '已暂停' : recording === 'ended' ? '已结束' : '尚未开始'
   return <section className={`connection-card panel ${connected ? 'connected' : ''}`} aria-label="窗口连接">
     {connected ? <>
       <div className="capture-summary"><span className="capture-icon"><img src={assetUrl('/images/mushroom.png')} alt="" /></span><div className="capture-copy">
@@ -16,7 +18,8 @@ export function ConnectionPanel({ monitor, onCalibrate }: { monitor: Monitor; on
       </div></div>
       <dl className="session-timing"><div><dt>记录时长</dt><dd>{duration(monitor.elapsed)}</dd></div></dl>
       <div className="session-actions">
-        {recording === 'recording' ? <Button icon={<Pause size={16} />} disabled={monitor.controlling} onClick={monitor.pause}>暂停</Button> : <Button type="primary" icon={<Play size={16} fill="currentColor" />} loading={monitor.controlling} onClick={monitor.start}>{recording === 'paused' ? '继续记录' : '开始记录'}</Button>}
+        <WidgetLauncher monitor={monitor} settings={settings} />
+        {monitor.confirmingStart ? <Button onClick={monitor.cancelStart}>取消开始</Button> : recording === 'recording' ? <Button icon={<Pause size={16} />} disabled={monitor.controlling} onClick={monitor.pause}>暂停</Button> : <Button type="primary" icon={<Play size={16} fill="currentColor" />} loading={monitor.controlling} onClick={monitor.start}>{recording === 'paused' ? '继续记录' : '开始记录'}</Button>}
         {(recording === 'recording' || recording === 'paused') && <Button danger icon={<Square size={15} fill="currentColor" />} loading={monitor.controlling} onClick={monitor.end}>结束记录</Button>}
         <Popover trigger="click" placement="bottomRight" content={<Space orientation="vertical"><Button type="text" onClick={() => void monitor.connect()}>重新选择窗口</Button><Button type="text" danger onClick={monitor.stop}>断开连接</Button></Space>}><Button aria-label="窗口连接选项" icon={<ChevronDown size={14} />} /></Popover>
       </div>

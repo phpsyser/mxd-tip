@@ -1,0 +1,65 @@
+@import './RateChart.css';
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#202a37;font:12px/1.35 ui-sans-serif,system-ui,"Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{--muted:#647184;--border:#d7dee5;--exp:#906600;display:flex;flex-direction:column;gap:4px;height:100dvh;padding:10px}
+header,footer,footer>span,.line,.identity span,.value,h2,button,.buffs{display:flex;align-items:center;gap:4px}
+header{gap:8px;line-height:1.2}
+header img{flex:none;image-rendering:pixelated}
+.identity{flex:1;display:grid;gap:3px;font-size:14px}
+.identity strong,.identity span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+small{font-size:10px;font-weight:500}
+.identity span,.status,.readouts,.line,.money,.buffs{color:var(--muted);font-size:11px}
+.status{flex:none;display:grid;justify-items:end;gap:3px}
+.status small{letter-spacing:1px}
+.status span:before{content:"";display:inline-block;width:6px;height:6px;margin-right:4px;background:currentColor;border-radius:50%}
+[data-running=true] .status span,.down,[data-tone=below]{color:#216e50}
+.up,[data-tone=above]{color:#a4353c}
+.experience{display:flex;flex:1;flex-direction:column;justify-content:center;gap:4px}
+.readouts,.money,.vitals{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px}
+h2{color:#202a37;font-size:12px;line-height:17px;font-weight:600;margin:0}
+.value{align-items:baseline;white-space:nowrap}
+.value strong{font-size:22px;letter-spacing:-.2px;line-height:1.2;color:var(--exp)}
+.recent{text-align:right}
+.recent .value{justify-content:flex-end}
+.recent b{font-size:17px;font-weight:600}
+.exp-chart{flex:none;height:44px;margin:4px 0;color:var(--exp)}
+.line{justify-content:space-between;line-height:14px}
+.line strong{color:var(--exp)}
+.line span b{color:#202a37;font-weight:600;margin-left:3px}
+.meter{border-radius:2px;height:4px;background:#e0e5eb;margin-top:4px;overflow:hidden}
+.meter i{display:block;background:currentColor;height:100%;transform-origin:left center}
+.progress .meter{--segment:10%;height:6px;color:var(--exp);margin-bottom:4px;mask-image:repeating-linear-gradient(90deg,#000 0 calc(var(--segment) - 2px),transparent calc(var(--segment) - 2px) var(--segment))}
+.money,footer,.buffs{border-top:1px solid var(--border);padding-top:5px}
+.money{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px}
+.money svg,.money strong{color:#92611d}
+.money strong,.money b{display:block;font-size:18px;font-weight:600;margin-top:2px}
+.money b{color:#202a37;font-size:14px}
+.vitals{grid-template-columns:1fr 1fr;padding-block:5px}
+.vitals .line{color:inherit;font-weight:600}
+.hp{color:#bb453c}.mp{color:#2867ba}
+.buffs{overflow:hidden;flex:none}
+.buffs span{position:relative;flex:none;display:flex}
+.buffs b{position:absolute;bottom:0;right:0;color:white;background:#111b;border-radius:4px;padding:0 2px}
+footer>span{margin-right:auto}
+footer b{font-weight:600}
+button{border:1px solid color-mix(in srgb,currentColor 35%,var(--border));height:28px;gap:5px;padding:0 8px;cursor:pointer;border-radius:6px;font:inherit;font-weight:600;white-space:nowrap}
+button svg{width:13px;height:13px}
+button:hover:enabled{border-color:currentColor;filter:brightness(.96)}
+button:disabled{opacity:.5;cursor:default}
+.start{color:#287452;background:#dcece2}
+.pause{color:#8b641b;background:#f0e5ce}
+.end{color:#a95151;background:#f5ebeb}
+@media(max-width:279px),(max-height:230px){
+  main{padding:6px}.readouts{gap:6px}.value strong{font-size:18px}
+  .value .up,.value .down,.status small{display:none}
+  .progress .meter{--segment:20%}.exp-chart{height:28px}
+}
+@media(max-width:249px){button span,header img{display:none}.value,.line{flex-wrap:wrap}}
+@media(max-height:410px){.money{display:none}}
+@media(max-height:350px){.buffs{display:none}}
+@media(max-height:300px){.vitals{display:none}}
+@media(max-height:225px){.exp-chart{display:none}}
+@media(max-height:185px){header{display:none}}
+@media(max-height:136px){.progress{display:none}}
+@media(prefers-reduced-motion:no-preference){.meter i{transition:transform .42s cubic-bezier(.2,.8,.2,1)}}

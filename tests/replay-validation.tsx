@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { VisionClient } from '../src/services/vision-client'
+import { sampleSession } from './sample-session'
 import { defaults, type ChatUpdate, type Reading, type SessionResult, type Settings } from '../src/domain/types'
 import { emptyLoot, type Loot } from '../src/domain/loot'
 
@@ -25,7 +26,9 @@ function ReplayValidation() {
     const client = new VisionClient(setStatus, update => current.chats.push(update))
     active.current = client; setRunning(true); setReport(null); setStatus('正在初始化识别线程…')
     try {
-      await client.init(); await client.session('start')
+      await client.init()
+      const first = await (await fetch(assets[`./fixtures/sequences/${sequence.frames[0].file}`])).blob()
+      await sampleSession(client, 'start', async () => client.inspect(await createImageBitmap(first), configuration))
       const start = Date.now()
       for (const [index, frame] of sequence.frames.entries()) {
         if (active.current !== client) return
@@ -43,7 +46,7 @@ function ReplayValidation() {
         if (loot) current.loot = loot
         if (index % 4 === 0) setStatus(`${sequence.name} ${index + 1}/${sequence.frames.length} 帧 · 拾取事件 ${current.loot.recent.length} · 聊天更新 ${current.chats.length}`)
       }
-      current.session = await client.session('end')
+      current.session = await client.session('end', false)
       if (active.current !== client) return
       current.loot = current.session.loot
       setReport(current); setStatus('完成，识别线程已释放')

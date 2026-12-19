@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { MapleEngine } from '../src/vision/maple-engine'
 import { defaults } from '../src/domain/types'
 
-const recognition = vi.hoisted(() => ({ read: vi.fn(async (context: { capturedAt: number }) => ({ capturedAt: context.capturedAt })), reset: vi.fn() }))
+const recognition = vi.hoisted(() => ({ read: vi.fn(async (context: { capturedAt: number; onExpCompleted: (value: unknown) => void }) => ({ capturedAt: context.capturedAt, diagnostics: {} })), reset: vi.fn() }))
 vi.mock('../src/vendor/maple/presets/mxdc/index.js', () => ({ default: { id: 'mxdc', version: 14, layoutVersion: 1, hud: { fallback: {} }, createRecognizer: () => ({ recognize: recognition.read, resetContinuity: recognition.reset, requestMetrics: vi.fn(), beginSession: vi.fn(), waitForIdle: async () => {}, dispose: vi.fn() }) } }))
 vi.mock('../src/vendor/maple/presets/mxdc/layout-locator.js', () => ({ validateMxdcLayout: () => ({ regions: {} }) }))
 vi.mock('../src/vendor/maple/services/ocr-engine.js', () => ({ getSharedOcrEngine: vi.fn() }))
@@ -10,6 +10,21 @@ const frame = { width: 1366, height: 768 } as ImageData
 beforeEach(() => { recognition.read.mockClear(); recognition.reset.mockClear(); vi.stubGlobal('Worker', class { postMessage() {} terminate() {} }) })
 afterEach(() => vi.unstubAllGlobals())
 describe('主 OCR 与事件采样分离', () => {
+  it('经验完成时直接发布，同一源帧和中断前的迟到结果不能覆盖新读数', async () => {
+    const engine = new MapleEngine(), publish = vi.fn()
+    engine.onCompletion = publish
+    await engine.recognize(frame, defaults, 1000)
+    const complete = recognition.read.mock.calls[0][0].onExpCompleted
+    const result = { capturedAt: 1000, exp: { value: { absolute: 448303, ratio: .957 } }, expExactCandidate: { sourceAt: 1000 } }
+    complete(result)
+    complete(result)
+    expect(publish).toHaveBeenCalledOnce()
+    expect(await engine.recognize(frame, defaults, 1300)).toMatchObject(result)
+    engine.interrupt()
+    await engine.recognize(frame, defaults, 1400)
+    complete({ ...result, capturedAt: 1350 })
+    expect(publish).toHaveBeenCalledOnce()
+  })
   it('事件频率 4 或 30 FPS 时，主识别仍使用原版默认 1 秒节奏', async () => {
     for (const captureFps of [4, 30] as const) {
       recognition.read.mockClear()

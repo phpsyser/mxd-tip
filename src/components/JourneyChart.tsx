@@ -15,13 +15,14 @@ type Range = { min: number; max: number }
 type Preset = 'all' | 15 | 5 | null
 type Position = { left: number; top: number }
 type Layout = { left: number; top: number; width: number; height: number; averageY: number | null; peak: Position | null; latest: Position | null }
-type Props = { journey: Journey; elapsed: number; average: number | null; unit: 'hour' | 'minute'; status: 'idle' | 'recording' | 'paused' | 'ended' }
+type Props = { journey: Journey; elapsed: number; average: number | null; unit: 'hour' | 'minute'; status: 'idle' | 'recording' | 'paused' | 'interrupted' | 'ended' }
 const decimal = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 0 })
+const compactRate = new Intl.NumberFormat('zh-CN', { notation: 'compact', maximumFractionDigits: 2 })
 const compactNumber = new Intl.NumberFormat('zh-CN', { notation: 'compact', maximumFractionDigits: 1 })
 const percent = new Intl.NumberFormat('zh-CN', { style: 'percent', maximumFractionDigits: 2 })
 const relativePercent = new Intl.NumberFormat('zh-CN', { style: 'percent', maximumFractionDigits: 1, signDisplay: 'exceptZero' })
 function clock(at: number, span = 1) { return new Intl.DateTimeFormat('zh-CN', { hour: '2-digit', minute: '2-digit', ...(span <= 120 ? { second: '2-digit' as const } : {}), ...(span >= 86400 ? { month: 'numeric' as const, day: 'numeric' as const } : {}), hourCycle: 'h23' }).format(at) }
-const formatRate = (value: number | null, unit: Props['unit']) => value === null ? '—' : `${compactNumber.format(value / (unit === 'minute' ? 60 : 1))}/${unit === 'minute' ? '分' : '时'}`
+const formatRate = (value: number | null, unit: Props['unit']) => value === null ? '—' : `${compactRate.format(value / (unit === 'minute' ? 60 : 1))}/${unit === 'minute' ? '分' : '时'}`
 
 export const JourneyChart = memo(function JourneyChart({ journey, elapsed, average, unit, status }: Props) {
   const root = useRef<HTMLDivElement>(null), plot = useRef<uPlot | null>(null), outer = useRef<HTMLDivElement>(null)
@@ -44,7 +45,7 @@ export const JourneyChart = memo(function JourneyChart({ journey, elapsed, avera
   const following = range.min <= bounds.min + .01 && range.max >= bounds.max - .01
   const progress = bounds.max - bounds.min > span ? (range.min - bounds.min) / (bounds.max - bounds.min - span) * 1000 : 0
   const selected = selection ? rates.find(rate => rate.source.capturedAt === selection.at) : undefined
-  const recent = status === 'paused' ? '已暂停' : journey.pendingExpSince !== undefined ? '经验确认中' : rates.at(-1)?.value == null ? '积累中' : formatRate(rates.at(-1)!.value, unit)
+  const recent = status === 'interrupted' ? '画面中断' : status === 'paused' ? '已暂停' : journey.pendingExpSince !== undefined ? '经验确认中' : rates.at(-1)?.value == null ? '积累中' : formatRate(rates.at(-1)!.value, unit)
   const state = useRef({ model, bounds, range, preset, mode, rates, average, unit, peak, interacting, selection })
   useLayoutEffect(() => { state.current = { model, bounds, range, preset, mode, rates, average, unit, peak, interacting, selection } })
   const setRange = useCallback((requested: Range, nextPreset: Preset = null) => {
@@ -159,7 +160,7 @@ export const JourneyChart = memo(function JourneyChart({ journey, elapsed, avera
       {layout.averageY !== null && <div className="journey-average-line" style={{ top: layout.averageY, left: layout.left, width: layout.width }} aria-hidden />}
       {peakPosition && peak && <button ref={peakLabel} type="button" className="journey-peak-label" style={{ ...peakPosition, maxWidth: layout.width }} onClick={() => pin(peak.source.capturedAt)}>峰值 {formatRate(peak.value, unit)}</button>}
       {layout.latest && <span className="journey-latest-dot" style={layout.latest} aria-hidden />}
-      {!usable && <div className="journey-empty-state" role="status"><strong>{status === 'paused' || journey.pendingExpSince !== undefined ? recent : '正在积累效率数据'}</strong><span>连续记录满 1 分钟后开始绘制趋势。</span></div>}
+      {!usable && <div className="journey-empty-state" role="status"><strong>{status === 'interrupted' || status === 'paused' || journey.pendingExpSince !== undefined ? recent : '正在积累效率数据'}</strong><span>连续记录满 1 分钟后开始绘制趋势。</span></div>}
       {selected && selection && selectedX >= layout.left && selectedX <= layout.left + layout.width && <><span className="journey-selected-marker" style={{ left: selectedX }} aria-hidden /><div className={`journey-reading ${selection.pinned ? 'is-pinned' : ''}`} role="region" aria-label={selection.pinned ? '已固定读数' : '效率读数'} style={{ left: Math.max(layout.left + 4, Math.min(selectedX + 12, layout.left + layout.width - Math.min(256, layout.width - 16) - 4)), top: layout.top + 4, width: Math.min(256, layout.width - 16) }} onKeyDown={event => { if (event.key === 'Escape') { closeReading(); event.stopPropagation() } }}><div className="journey-reading-heading"><time>{clock(selected.source.capturedAt)}</time>{selection.pinned && <button aria-label="关闭读数详情" onClick={closeReading}>×</button>}</div><dl aria-live={selection.pinned ? "polite" : "off"} aria-atomic="true"><div><dt>效率</dt><dd>{formatRate(selected.value, unit)}</dd></div>{relative !== null && <div><dt>相对本次平均</dt><dd>{relativePercent.format(relative)}</dd></div>}<div><dt>累计经验</dt><dd>{decimal.format(selected.source.expGained)}</dd></div><div><dt>等级 · 经验进度</dt><dd>Lv.{selected.source.level} · {percent.format(selected.source.expRatio)}</dd></div><div><dt>地图</dt><dd>{selected.source.mapName ?? '未知'}</dd></div></dl><p>{selected.value === null ? '当前读数尚不足以计算阶段效率。' : selected.approximate ? '根据区间经验变化估算的阶段效率。' : '根据已确认读数计算的阶段效率。'}</p></div></>}
     </div>
     {!following && <div className="journey-pan-control"><button aria-label="更早" disabled={progress <= .01} onClick={() => pan(-.5)}><ChevronLeft /></button><input type="range" min="0" max="1000" step="1" value={progress} aria-label="平移时间范围" aria-valuetext={`${clock(range.min * 1000, span)} – ${clock(range.max * 1000, span)}`} onChange={event => { const min = bounds.min + Number(event.target.value) / 1000 * (bounds.max - bounds.min - span); setRange({ min, max: min + span }) }} /><button aria-label="更晚" disabled={progress >= 999.99} onClick={() => pan(.5)}><ChevronRight /></button></div>}

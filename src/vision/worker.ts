@@ -9,7 +9,8 @@ import { MapleBuffs } from './maple-extras.js'
 import { MaplePickups } from './maple-pickups.js'
 import { MapleConsumables } from './maple-consumables.js'
 import { AuxiliaryOcr } from '../vendor/maple/services/auxiliary-ocr.js'
-import { MapleSession } from './maple-session.js'
+import { MapleSession, type GameState } from './maple-session.js'
+import { finalSamplingBudgetMs, performanceConfigs } from '../vendor/maple/core/performance-settings.js'
 import { MapleChat } from './maple-chat.js'
 
 const engine = new MapleEngine(), detector = new TemplateDetector()
@@ -17,8 +18,23 @@ const buffs = new MapleBuffs(), pickups = new MaplePickups()
 const consumables = new MapleConsumables()
 const auxiliary = new AuxiliaryOcr()
 const chat = new MapleChat(update => self.postMessage({ id: 0, chat: update } satisfies WorkerResponse), offerAuxiliary)
-let session = new MapleSession()
+let session = new MapleSession(engine)
 let lastCoreReading: Awaited<ReturnType<MapleEngine['recognize']>> | null = null
+let statsChanged = false, lastStatsAt = -Infinity
+function observe(raw: NonNullable<typeof lastCoreReading>) {
+  if (raw === lastCoreReading && session.state) return session.state
+  lastCoreReading = raw
+  statsChanged = true
+  return session.observe(raw)
+}
+engine.onCompletion = observe
+function frameStatistics(time: number) {
+  if (session.status === 'idle' || session.status === 'ended') return null
+  if (!statsChanged && time - lastStatsAt < 1000) return null
+  statsChanged = false
+  lastStatsAt = time
+  return session.snapshot(time)
+}
 let screenAlerts: ScreenAlerts
 let lie = new LieEpisode(), episodes = new Map<string, Episode>()
 let platform: { y: number; image: ImageData; region: string; dimensions: string } | null = null
@@ -33,6 +49,16 @@ let disconnectResult: { seen: boolean | null; time: number; epoch: number } | nu
 let dimensions = ''
 let settings = defaults
 let settling = false
+type SessionRequest = Extract<WorkerRequest, { type: 'session' }>
+type Sampling = {
+  request: SessionRequest
+  action: 'start' | 'end'
+  controller: AbortController
+  nextAt: number
+  confirm?: ReturnType<MapleSession['prepareStart']>
+  timer?: ReturnType<typeof setTimeout>
+}
+let sampling: Sampling | null = null
 let auxiliaryWork: Promise<void> | undefined
 const canvas = new OffscreenCanvas(1, 1), context = canvas.getContext('2d', { willReadFrequently: true })!
 const disconnectReader = {
@@ -50,7 +76,7 @@ const disconnectReader = {
   },
 }
 function offerAuxiliary() {
-  if (settling) return
+  if (settling || sampling) return
   const work = auxiliary.offer(engine.auxiliary, { disconnect: settings.alerts.disconnect ? disconnectReader : null, pickup: session.status === 'recording' && settings.lootEnabled ? pickups : null, quickbar: consumables, chat: settings.chatEnabled ? chat : null }, engine.statisticsDelayed)
   if (work) auxiliaryWork = work
 }
@@ -76,7 +102,10 @@ function calibrate(frame: ImageData, settings: Settings) {
 async function inspect(frame: ImageData, settings: Settings, time: number): Promise<Reading> {
   const events: Reading['events'] = []
   const nextDimensions = `${frame.width}x${frame.height}`
-  if (dimensions && dimensions !== nextDimensions) { session.boundary(time); pickups.boundary(time); disconnectEpoch++; disconnectPending = null; lastVisualAlert = -Infinity }
+  if (dimensions && dimensions !== nextDimensions) {
+    session.boundary(time); pickups.boundary(time); disconnectEpoch++; disconnectPending = null; lastVisualAlert = -Infinity
+    if (sampling?.action === 'start') sampling.confirm = session.prepareStart(time)
+  }
   dimensions = nextDimensions
   const visualAlertDue = time - lastVisualAlert >= VISUAL_ALERT_INTERVAL_MS
   if (visualAlertDue) {
@@ -115,16 +144,23 @@ async function inspect(frame: ImageData, settings: Settings, time: number): Prom
     const result = disconnectResult; disconnectResult = null
     if (result.epoch === disconnectEpoch && settings.alerts.disconnect && episode('disconnect').update(time - result.time < 2500 ? result.seen : null, result.time)) events.push({ kind: 'disconnect', message: '检测到服务器连接中断提示，请检查游戏连接。' })
   }
-  const raw = await engine.recognize(frame, settings, time)
+  const attempt = sampling && time >= sampling.nextAt ? sampling : null
+  const raw = await engine.recognize(frame, settings, time, attempt ? { action: attempt.action, signal: attempt.controller.signal } : undefined)
   chat.inspect(frame, settings, engine.profile, time, canvas)
-  const state = raw !== lastCoreReading || !session.state ? session.observe(raw) : session.state
-  lastCoreReading = raw
+  const state = attempt?.controller.signal.aborted && session.state ? session.state : observe(raw)
+  if (attempt && !attempt.controller.signal.aborted) {
+    attempt.nextAt = time + 1
+    if (attempt.confirm) {
+      const { baseline, status } = attempt.confirm(Date.now())
+      if (baseline) await finishSampling(attempt, baseline)
+      else if (status === 'ignored') attempt.nextAt = Date.now() + 250
+    } else if (session.finalSampleReady) await finishSampling(attempt)
+  }
   const loot = session.status === 'recording' ? pickups.inspect(frame, settings, engine.profile, time, session.pickupMap) : pickups.snapshot()
-  const expValue = state.exp, exp = expValue.absolute != null && expValue.ratio != null
-    ? { current: expValue.absolute, percent: expValue.ratio * 100, total: expValue.requiredExp ?? (expValue.ratio > 0 ? Math.round(expValue.absolute / expValue.ratio) : 0) } : null
+  const exp = session.previewExp
   const vital = (value: typeof raw.hp.value) => value && (value.ratio != null || value.current != null || value.max != null) ? { ...value } : null
   const regions = Object.fromEntries(Object.entries(engine.regions).map(([key, value]) => [key, value.textRect ?? value.rect]))
-  const result: Reading = { time, exp, hp: settings.vitalsEnabled ? vital(state.hp) : null, mp: settings.vitalsEnabled ? vital(state.mp) : null, loot: pickups.takeUpdate(loot), buffs: {}, buffSeconds: {}, consumables: {}, consumableStates: {}, consumption: [], lieScore, platform: position, events, width: frame.width, height: frame.height, level: state.level, mapName: state.mapName, jobName: state.jobName, mesos: state.mesos, regions, statistics: session.snapshot(time) }
+  const result: Reading = { time, exp, hp: settings.vitalsEnabled ? vital(state.hp) : null, mp: settings.vitalsEnabled ? vital(state.mp) : null, loot: pickups.takeUpdate(loot), buffs: {}, buffSeconds: {}, consumables: {}, consumableStates: {}, consumption: [], lieScore, platform: position, events, width: frame.width, height: frame.height, level: state.level, mapName: state.mapName, jobName: state.jobName, mesos: state.mesos, regions, statistics: frameStatistics(time) }
 
   if (time - lastBuff >= 500) {
     const observations = await buffs.inspect(frame, settings, time)
@@ -158,12 +194,56 @@ async function inspect(frame: ImageData, settings: Settings, time: number): Prom
   return result
 }
 
-async function handle(request: WorkerRequest) {
-  const send = (data: Omit<WorkerResponse, 'id'>) => {
-    const journey = session.takeJourneyUpdate()
-    self.postMessage({ id: request.id, ...data, ...(journey !== undefined ? { journey } : {}) })
+function reply(id: number, data: Omit<WorkerResponse, 'id'>) {
+  const journey = session.takeJourneyUpdate()
+  self.postMessage({ id, ...data, ...(journey !== undefined ? { journey } : {}) })
+}
+
+async function applyControl(request: SessionRequest, time: number, baseline?: GameState, warning?: string) {
+  const resume = session.status === 'paused'
+  if (request.action === 'start') {
+    engine.startSession(time, resume)
+    if (!resume) pickups.reset(session.pickupAccounting)
+    if (settings.lootEnabled) pickups.start(time)
+  } else engine.invalidateDelivery()
+  session.control(request.action, time, baseline)
+  consumables.control(request.action, time)
+  if (request.action !== 'start') {
+    settling = true
+    try {
+      await pickups.finish(time, engine.auxiliary, async () => { await engine.waitForIdle(); await auxiliaryWork })
+    } finally { settling = false; auxiliaryWork = undefined }
+  }
+  reply(request.id, { result: { statistics: session.snapshot(time), loot: pickups.snapshot(), consumption: consumables.consumption, warning,
+    ...(import.meta.env.MODE === 'validation' ? { diagnostics: { pickups: pickups.takeTrace(), auxiliary: auxiliary.recent.splice(0) } } : {}),
+  } })
+}
+
+async function finishSampling(attempt: Sampling, baseline?: GameState, reason?: string) {
+  if (sampling !== attempt) return
+  sampling = null
+  clearTimeout(attempt.timer)
+  attempt.controller.abort()
+  if (attempt.action === 'start' && !baseline) {
+    reply(attempt.request.id, { error: reason })
+    return
   }
   try {
+    await applyControl(attempt.request, baseline?.capturedAt ?? Date.now(), baseline,
+      reason && '未能确认结束画面的等级和经验，已保留最后确认的统计。')
+  } catch (error) {
+    reply(attempt.request.id, { error: error instanceof Error ? error.message : String(error) })
+  }
+}
+
+async function handle(request: WorkerRequest) {
+  const send = (data: Omit<WorkerResponse, 'id'>) => reply(request.id, data)
+  try {
+    if (request.type === 'cancel-start') {
+      if (sampling?.action === 'start') await finishSampling(sampling, undefined, '已取消开始记录')
+      return
+    }
+    if (sampling && (request.type === 'reset' || request.type === 'interrupt')) await finishSampling(sampling, undefined, '画面中断，已取消开始记录')
     if (request.type === 'loot-price') { send({ result: pickups.setPrice(request.groupKey, request.price) }); return }
     if (request.type === 'loot-edit-begin') { send({ result: pickups.beginQuantityEdit(request.sequence) }); return }
     if (request.type === 'loot-edit-commit') { send({ result: pickups.commitQuantityEdit(request.token, request.quantity) }); return }
@@ -172,7 +252,14 @@ async function handle(request: WorkerRequest) {
       if (settings.chatEnabled !== request.settings.chatEnabled) chat.reset()
       const ids = new Set(request.settings.buffs.map(item => item.id))
       for (const id of Object.keys(buffPresence)) if (!ids.has(id)) { delete buffPresence[id]; delete buffSeconds[id] }
-      if (JSON.stringify(settings.regions.game) !== JSON.stringify(request.settings.regions.game)) { platform = null; session.boundary(Date.now()); pickups.boundary(Date.now()); disconnectEpoch++; disconnectPending = null }
+      const resized = JSON.stringify(settings.regions.game) !== JSON.stringify(request.settings.regions.game)
+      if (resized || JSON.stringify(settings.regions.exp) !== JSON.stringify(request.settings.regions.exp)) {
+        engine.invalidateDelivery()
+        const now = Date.now()
+        session.boundary(now)
+        if (sampling?.action === 'start') sampling.confirm = session.prepareStart(now)
+        if (resized) { platform = null; pickups.boundary(now); disconnectEpoch++; disconnectPending = null }
+      }
       if (settings.lootEnabled !== request.settings.lootEnabled) {
         pickups.suspend(Date.now())
         if (request.settings.lootEnabled && session.status === 'recording') pickups.start(Date.now())
@@ -191,19 +278,20 @@ async function handle(request: WorkerRequest) {
       send({ result: { statistics: session.snapshot(request.time), loot: pickups.snapshot(), consumption: consumables.consumption } }); return
     }
     if (request.type === 'session') {
-      const resume = session.status === 'paused'
-      if (request.action === 'start') { engine.startSession(request.time, resume); if (!resume) pickups.reset(session.pickupAccounting); if (settings.lootEnabled) pickups.start(request.time) }
-      session.control(request.action, request.time)
-      consumables.control(request.action, request.time)
-      if (request.action !== 'start') {
-        settling = true
-        try {
-          await pickups.finish(request.time, engine.auxiliary, async () => { await engine.waitForIdle(); await auxiliaryWork })
-        } finally { settling = false; auxiliaryWork = undefined }
+      if (sampling) throw new Error('正在确认经验读数')
+      if (request.action === 'start' && session.status !== 'paused') {
+        sampling = { request, action: 'start', controller: new AbortController(), nextAt: request.time, confirm: session.prepareStart(request.time) }
+      } else if (request.action === 'end' && request.sampleFinal && session.status === 'recording' && !session.interrupted) {
+        const attempt: Sampling = { request, action: 'end', controller: new AbortController(), nextAt: request.time }
+        sampling = attempt
+        attempt.timer = setTimeout(() => {
+          attempt.controller.abort()
+          queue = queue.then(() => finishSampling(attempt, undefined, 'timeout'))
+        }, finalSamplingBudgetMs(1000 / performanceConfigs.default.captureFpsLimit))
+      } else {
+        await applyControl(request, request.time)
       }
-      send({ result: { statistics: session.snapshot(request.time), loot: pickups.snapshot(), consumption: consumables.consumption,
-        ...(import.meta.env.MODE === 'validation' ? { diagnostics: { pickups: pickups.takeTrace(), auxiliary: auxiliary.recent.splice(0) } } : {}),
-      } }); return
+      return
     }
     if (request.type === 'interrupt') {
       engine.interrupt()
@@ -218,7 +306,7 @@ async function handle(request: WorkerRequest) {
     }
     if (request.type === 'reset') {
       chat.reset()
-      await engine.reset(); detector.reset(); buffs.reset(); pickups.reset(); consumables.reset(); auxiliary.dispose(); session = new MapleSession(); platform = null; episodes = new Map(); lie = new LieEpisode(); buffPresence = {}; buffSeconds = {}; disconnectEpoch++; disconnectPending = null; disconnectResult = null; dimensions = ''; lastAuxiliary = 0; lastBuff = 0; lastVisualAlert = -Infinity; lieScore = 0
+      await engine.reset(); detector.reset(); buffs.reset(); pickups.reset(); consumables.reset(); auxiliary.dispose(); session = new MapleSession(engine); lastCoreReading = null; platform = null; episodes = new Map(); lie = new LieEpisode(); buffPresence = {}; buffSeconds = {}; disconnectEpoch++; disconnectPending = null; disconnectResult = null; dimensions = ''; lastAuxiliary = 0; lastBuff = 0; lastVisualAlert = -Infinity; lieScore = 0
       send({ result: null }); return
     }
     const frame = pixels(request.frame, settings.regions.game)
@@ -226,4 +314,9 @@ async function handle(request: WorkerRequest) {
   } catch (error) { send({ error: error instanceof Error ? error.message : String(error) }) }
 }
 let queue = Promise.resolve()
-self.onmessage = (event: MessageEvent<WorkerRequest>) => { queue = queue.then(() => handle(event.data)) }
+self.onmessage = ({ data }: MessageEvent<WorkerRequest>) => {
+  if (data.type === 'interrupt' || data.type === 'reset' || data.type === 'cancel-start' && sampling?.action === 'start') {
+    sampling?.controller.abort()
+  }
+  queue = queue.then(() => handle(data))
+}

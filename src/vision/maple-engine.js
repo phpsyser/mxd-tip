@@ -9,6 +9,41 @@ export const CORE_RECOGNITION_INTERVAL_MS = 1000 / performanceConfig.processingF
 
 export class MapleEngine {
   onIdle = null
+  onCompletion = null
+  processing = false
+  pendingExp = null
+  deliveryEpoch = 0
+  lastCompletionAt = -Infinity
+  invalidateDelivery() {
+    this.deliveryEpoch++
+    this.pendingExp = null
+    this.lastCompletionAt = -Infinity
+    this.lastReading = null
+    this.lastRecognizedAt = -Infinity
+  }
+  observeExpAdmission(at, accepted, needsLevel) {
+    this.recognizer.observeExpAdmission(at, accepted, needsLevel)
+  }
+  completeExp(result, epoch) {
+    if (epoch !== this.deliveryEpoch || result.capturedAt <= this.lastCompletionAt) return
+    if (this.processing) {
+      if (!this.pendingExp || this.pendingExp.capturedAt < result.capturedAt) this.pendingExp = result
+      return
+    }
+    const previous = this.lastReading
+    if (!previous) return
+    this.lastCompletionAt = result.capturedAt
+    if (previous.diagnostics.metrics?.exp?.completion?.capturedAt >= result.capturedAt) return
+    const { diagnostic, exp, expExactCandidate, expExactEvidence, expPercentCandidate, sourceId } = result
+    const metric = diagnostic && { ...diagnostic, completion: diagnostic.completion && { ...diagnostic.completion, deliveredAt: Date.now() } }
+    this.lastReading = {
+      ...previous, capturedAt: Math.max(previous.capturedAt, result.capturedAt),
+      exp, expExactCandidate, expExactEvidence, expPercentCandidate,
+      ...(sourceId ? { metricSourceIds: { ...previous.metricSourceIds, exp: sourceId } } : {}),
+      diagnostics: { ...previous.diagnostics, metrics: { ...previous.diagnostics.metrics, exp: metric } },
+    }
+    this.onCompletion(this.lastReading)
+  }
   constructor() {
     this.recognizer = preset.createRecognizer()
     this.profile = null; this.lastLocate = 0; this.locating = false; this.layoutError = ''; this.generation = 0
@@ -31,24 +66,24 @@ export class MapleEngine {
   }
   async init() { await this.recognizer.warmup() }
   waitForIdle() { return this.recognizer.waitForIdle() }
-  interrupt() { this.lastRecognizedAt = -Infinity; this.recognizer.resetContinuity(); this.recognizer.requestMetrics(['exp', 'level']) }
+  interrupt() { this.invalidateDelivery(); this.recognizer.resetContinuity(); this.recognizer.requestMetrics(['exp', 'level']) }
   startSession(time, resume) {
-    this.lastRecognizedAt = -Infinity
-    if (resume) { this.recognizer.resetContinuity(); this.recognizer.requestMetrics(['exp', 'level']) }
-    else this.recognizer.beginSession(time)
+    if (resume) return this.interrupt()
+    this.invalidateDelivery()
+    this.recognizer.beginSession(time)
   }
   async reset() {
+    this.invalidateDelivery()
     this.generation++; this.createLocator()
     await this.recognizer.waitForIdle()
     this.recognizer.dispose(); this.recognizer = preset.createRecognizer()
     this.profile = null; this.lastLocate = 0; this.locating = false; this.layoutError = ''; this.source = ''; this.settings = null
-    this.lastRecognizedAt = -Infinity; this.lastReading = null
   }
-  async recognize(frame, settings, capturedAt) {
+  async recognize(frame, settings, capturedAt, priority) {
     const configurationChanged = settings !== this.settings
     if (configurationChanged) this.settingsSource = JSON.stringify(settings.regions.game)
     const source = `${frame.width}x${frame.height}:${this.settingsSource}`
-    if (!configurationChanged && source === this.source && this.lastReading && capturedAt - this.lastRecognizedAt < CORE_RECOGNITION_INTERVAL_MS) return this.lastReading
+    if (!priority && !configurationChanged && source === this.source && this.lastReading && capturedAt - this.lastRecognizedAt < CORE_RECOGNITION_INTERVAL_MS) return this.lastReading
     if (source !== this.source) {
       if (this.profile) await this.reset()
       this.source = source
@@ -76,8 +111,25 @@ export class MapleEngine {
     }
     const checked = validateMxdcLayout(frame, { hud: this.profile.hudRect, regions: this.profile.autoRois, diagnostics: {} })
     this.profile.autoRois = checked.regions
+    if (priority?.action === 'start') await this.recognizer.preparePriorityRecognition(Infinity, priority.signal)
     this.lastRecognizedAt = capturedAt
-    this.lastReading = await this.recognizer.recognize({ frame, capturedAt, profile: this.profile, hudRect: this.profile.hudRect, hudConfidence: Object.keys(checked.regions).length ? .95 : 0, samplingIntervalMs: CORE_RECOGNITION_INTERVAL_MS, onOcrIdle: this.onIdle })
+    const epoch = this.deliveryEpoch
+    this.processing = true
+    try {
+      this.lastReading = await this.recognizer.recognize({
+        frame, capturedAt, profile: this.profile, hudRect: this.profile.hudRect,
+        hudConfidence: Object.keys(checked.regions).length ? .95 : 0,
+        samplingIntervalMs: CORE_RECOGNITION_INTERVAL_MS, onOcrIdle: this.onIdle,
+        onExpCompleted: result => this.completeExp(result, epoch),
+        ...(priority && { mode: 'settlement', requestedMetrics: ['level', 'exp'], signal: priority.signal }),
+      })
+    } finally { this.processing = false }
+    if (this.pendingExp) {
+      const pending = this.pendingExp
+      this.pendingExp = null
+      this.onCompletion(this.lastReading)
+      this.completeExp(pending, epoch)
+    }
     return this.lastReading
   }
   async text(image) {

@@ -35,13 +35,13 @@ export type Settings = {
   buffs: BuffItem[]
   consumables: TrackedItem[]
 }
-export type ExpReading = { current: number; total: number; percent: number }
+export type ExpReading = { current: number | null; total: number | null; percent: number | null }
 export type Vital = { current: number | null; max: number | null; ratio: number | null }
 export type Consumption = { id: string; name: string; current: number | null; consumed: number }
 export type ChatMessage = { id: string; preset: 'mxdc' | 'gcw'; at: number; order: number; type: 'normal' | 'megaphone' | 'notice' | 'event' | 'unknown'; author?: string; text: string; status: 'reading' | 'read' | 'unreadable' | 'gap' }
 export type ChatStage = 'waiting' | 'locating' | 'compact' | 'expanded' | 'history' | 'reading' | 'ocrError'
 export type ChatUpdate = { row?: ChatMessage; replaceId?: string; stage?: ChatStage }
-export type SessionResult = { statistics: SessionStatistics | null; loot: import('./loot').Loot; consumption: Consumption[]; diagnostics?: { pickups: unknown[] | undefined; auxiliary: unknown[] } }
+export type SessionResult = { statistics: SessionStatistics | null; loot: import('./loot').Loot; consumption: Consumption[]; warning?: string; diagnostics?: { pickups: unknown[] | undefined; auxiliary: unknown[] } }
 export type ExperienceView = {
   value: number | null; etaRate: number | null; etaRateSource: 'realtime' | 'average' | null; etaMs: number | null
   unit: 'exp' | 'percentage-points'; approximate: boolean; point?: { absolute: number | null; ratio: number | null; requiredExp?: number | null }
@@ -58,7 +58,7 @@ export type SessionStatistics = {
   elapsed: number
   gained: number | null
   average: number | null
-  realtime: number | null
+  trend: { direction: 'up' | 'down'; delta: number } | null
   approximate: boolean
   status: 'ready' | 'stale' | 'pending-transition' | 'unresolved-level' | 'unavailable'
   levels: number
@@ -95,7 +95,8 @@ export type Reading = {
 export type WorkerRequest =
   | { id: number; type: 'init' }
   | { id: number; type: 'configure'; settings: Settings }
-  | { id: number; type: 'session'; action: 'start' | 'pause' | 'end'; time: number }
+  | { id: number; type: 'session'; action: 'start' | 'pause' | 'end'; time: number; sampleFinal?: boolean }
+  | { id: number; type: 'cancel-start' }
   | { id: number; type: 'frame'; frame: ImageBitmap; time: number }
   | { id: number; type: 'calibrate'; frame: ImageBitmap }
   | { id: number; type: 'reset' }

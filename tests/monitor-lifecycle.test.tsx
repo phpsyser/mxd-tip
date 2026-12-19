@@ -17,6 +17,7 @@ vi.mock('../src/services/custom-audio', () => ({ releaseAudioCache: vi.fn() }))
 vi.mock('../src/services/buff-audio', () => ({ BuffAudio: class { queue = { reconcile: vi.fn(), preview: vi.fn() }; update = vi.fn(); stop = vi.fn(); setSuspended = vi.fn() } }))
 vi.mock('../src/services/vision-client', () => ({ VisionClient: class {
   init = fake.init
+  cancelStart = vi.fn()
   session = vi.fn(async (action: string) => { fake.order.push(action); return { statistics: null, loot: emptyLoot, consumption: [] } })
   interrupt = vi.fn(async () => ({ statistics: null, loot: emptyLoot, consumption: [] }))
   close = vi.fn(() => fake.order.push('close'))
