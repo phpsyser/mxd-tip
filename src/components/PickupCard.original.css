@@ -1,0 +1,134 @@
+/* Published fj.need.run PickupStats.vue and LootTable.vue styles, scoped to the React host. */
+
+.pickup-ui .loot-subtitle { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.15rem 0.6rem; min-width: 0; margin-top: 0.125rem; }
+.pickup-ui .loot-value { display: inline-flex; align-items: baseline; justify-self: start; gap: 0.25rem; border: 0; background: none; padding: 0; text-align: start; color: var(--muted-strong); font-size: var(--font-caption); line-height: 1.3; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.pickup-ui .loot-calibrate { color: var(--primary); font-size: var(--font-caption); font-weight: 650; line-height: 1.3; text-decoration: none; white-space: nowrap; }
+.pickup-ui .loot-calibrate:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+.pickup-ui .loot-value strong { font: inherit; color: var(--text-strong); font-weight: 700; font-variant-numeric: tabular-nums; }
+.pickup-ui .loot-value span { font-size: inherit; font-weight: inherit; color: inherit; }
+.pickup-ui .loot-value .short-money { display: none; }
+.pickup-ui .loot-just-picked { margin: 0.35rem 0 0; display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; min-width: 0; font-size: var(--font-caption); color: var(--muted-strong); }
+.pickup-ui .loot-just-main { display: flex; align-items: baseline; gap: 0.4rem; min-width: 0; overflow: hidden; }
+.pickup-ui .loot-just-main > :last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pickup-ui .loot-just-label { color: var(--muted); flex: none; }
+.pickup-ui .loot-start { display: flex; align-items: baseline; gap: 0.4rem; flex: none; margin-inline-start: auto; white-space: nowrap; }
+.pickup-ui .loot-just-picked strong { color: var(--text-strong); font-variant-numeric: tabular-nums; }
+
+.pickup-ui .loot-preparation { width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; padding: 0 0.75rem; text-align: center; color: var(--muted-strong); font-size: var(--font-body); font-weight: 400; line-height: 1.75; text-wrap: pretty; }
+.pickup-ui .loot-preparation strong { color: var(--text-strong); font-size: 1rem; line-height: 1.5; font-weight: 650; }
+.pickup-ui .loot-disabled-state { width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.375rem; padding: 0.5rem 0.75rem; text-align: center; color: var(--muted); font-size: var(--font-caption); font-weight: 400; line-height: 1.5; text-wrap: pretty; animation: loot-state-in 220ms cubic-bezier(.2, .8, .2, 1) both; }
+.pickup-ui .loot-disabled-icon { width: 2rem; height: 2rem; display: grid; place-items: center; margin-bottom: 0.125rem; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-subtle); color: var(--muted); }
+.pickup-ui .loot-disabled-icon svg { width: 1rem; height: 1rem; }
+.pickup-ui .loot-disabled-state strong { color: var(--muted-strong); font-size: var(--font-body); font-weight: 600; line-height: 1.4; }
+@keyframes loot-state-in {
+  from { opacity: 0; transform: translateY(0.25rem); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pickup-ui .loot-disabled-state { animation-duration: 220ms !important; }
+}
+.pickup-ui .loot-disconnected { margin-inline-start: 0.5em; font-size: 0.68rem; font-weight: 500; color: var(--muted-strong); }
+@container loot-card (max-width: 23rem) {
+  .pickup-ui .loot-value .full-money:has(+.short-money) { display: none; }
+  .pickup-ui .loot-value .short-money { display: inline; }
+}
+.pickup-ui .loot-value:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+
+
+.pickup-ui .pickup-statistics { display: grid; gap: 0.625rem; min-width: 0; padding-block-start: 0.625rem; border-top: 0.0625rem solid var(--border); }
+.pickup-ui .pickup-dialog { padding: 0; border: 0; }
+.pickup-ui .pickup-dialog .pickup-heading { align-items: center; }
+.pickup-ui .pickup-dialog .pickup-line { align-items: center; padding: 0.5rem 0; }
+.pickup-ui .pickup-dialog li + li { border-top: 1px solid var(--border); }
+.pickup-ui .pickup-dialog .pickup-export { padding-top: 0.5rem; border-top: 1px solid var(--border); }
+.pickup-ui .pickup-dialog .pickup-export button { padding: 0.4rem 0.625rem; background: var(--surface-hover); border: 1px solid var(--border); border-radius: var(--radius-control); font-size: 0.8125rem; cursor: pointer; }
+.pickup-ui .pickup-heading, .pickup-ui .pickup-line { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem 1rem; flex-wrap: wrap; }
+.pickup-ui .pickup-heading h3 { display: flex; align-items: center; gap: 0.5rem; font-size: 1rem; margin: 0; }
+.pickup-ui .pickup-heading svg { width: 1rem; height: 1rem; }
+.pickup-ui .pickup-heading label, .pickup-ui .pickup-status, .pickup-ui .pickup-line time, .pickup-ui small { color: var(--muted-strong); font-size: 0.8125rem; }
+.pickup-ui .pickup-heading input { accent-color: var(--brand); }
+.pickup-ui .loot-icon { object-fit: contain; max-width: 100%; max-height: 100%; }
+.pickup-ui .pickup-toggle { display: inline-flex; align-items: center; gap: 0.25rem; min-height: 2.75rem; cursor: pointer; }
+.pickup-ui .pickup-statistics details, .pickup-ui .pickup-status { margin: 0; }
+.pickup-ui .pickup-statistics summary { display: list-item; min-height: 1.75rem; cursor: pointer; }
+.pickup-ui .pickup-statistics ul { padding: 0 0.125rem; margin: 0.35rem 0 0; list-style: none; max-height: 16rem; overflow: auto; }
+.pickup-ui .pickup-line { padding: 0.25rem 0; overflow-wrap: anywhere; }
+.pickup-ui .pickup-line small { margin-inline-start: 0.35em; }
+.pickup-ui .pickup-gap { color: var(--warning, inherit); font-size: 0.875rem; }
+
+
+.pickup-ui .loot-table-wrap { display: grid; gap: 0.45rem; min-width: 0; }
+.pickup-ui .loot-table-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+.pickup-ui .loot-sort { display: inline-flex; gap: 2px; padding: 2px; border-radius: 0.4rem; background: var(--surface-subtle); }
+.pickup-ui .loot-sort button { border: 0; background: transparent; color: var(--muted-strong); font: inherit; font-size: 0.75rem; padding: 0.2rem 0.55rem; border-radius: 0.3rem; cursor: pointer; }
+.pickup-ui .loot-sort button[aria-pressed='true'] { background: var(--surface); color: var(--text-strong); font-weight: 650; box-shadow: var(--shadow-sm); }
+.pickup-ui .loot-expand { border: 0; background: transparent; color: var(--primary); font: inherit; font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.4rem; border-radius: 0.35rem; cursor: pointer; }
+.pickup-ui .loot-expand:hover { background: var(--surface-hover); }
+.pickup-ui .loot-table { width: 100%; border-collapse: collapse; font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.pickup-ui .loot-table th { padding: 0.35rem 0.375rem; text-align: start; font-weight: 600; font-size: 0.75rem; color: var(--muted-strong); border-bottom: 1px solid var(--border); white-space: nowrap; }
+.pickup-ui .loot-table td { padding: 0.4rem 0.375rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.pickup-ui .loot-table tr:last-child td { border-bottom: 0; }
+.pickup-ui .loot-table .num { text-align: end; white-space: nowrap; }
+.pickup-ui .loot-table .muted-num { color: var(--muted-strong); }
+.pickup-ui .loot-table small { color: var(--muted-strong); font-size: 0.7rem; }
+.pickup-ui .loot-unknown { display: block; }
+.pickup-ui .loot-error { display: block; white-space: normal; color: var(--danger) !important; }
+.pickup-ui .loot-item-name { padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: start; }
+.pickup-ui button.loot-item-name { cursor: pointer; }
+.pickup-ui button.loot-item-name:hover { color: var(--primary); }
+.pickup-ui .loot-plain-name { overflow-wrap: anywhere; }
+.pickup-ui .loot-table-empty { margin: 0; color: var(--muted-strong); font-size: 0.8125rem; }
+.pickup-ui .loot-price-cell { display: inline-flex; align-items: center; justify-content: flex-end; animation: loot-cell-enter 160ms cubic-bezier(.16, 1, .3, 1); }
+.pickup-ui .loot-price-cell.is-just-saved .loot-price-btn { animation: loot-price-saved 440ms cubic-bezier(.16, 1, .3, 1); }
+.pickup-ui .loot-subtotal { display: inline-block; }
+.pickup-ui .loot-subtotal.is-just-saved { animation: loot-price-saved 440ms cubic-bezier(.16, 1, .3, 1); }
+.pickup-ui .loot-price-btn { display: inline-flex; align-items: center; gap: 0.2rem; padding: 0.0625rem 0.25rem; margin: -0.0625rem -0.25rem; border: 0; border-radius: 0.3125rem; background: transparent; color: inherit; font: inherit; font-variant-numeric: inherit; cursor: pointer; transition: background-color 150ms ease, color 150ms ease, transform 140ms cubic-bezier(.16, 1, .3, 1); }
+.pickup-ui .loot-price-text { border-bottom: 1px dashed color-mix(in srgb, currentColor 28%, transparent); transition: border-color 150ms ease; }
+.pickup-ui .loot-price-btn.is-custom { color: var(--text-strong); font-weight: 600; }
+.pickup-ui .loot-price-btn:active { transform: scale(.94); }
+.pickup-ui .loot-price-pencil { opacity: 0.4; transition: opacity 150ms ease, transform 160ms cubic-bezier(.16, 1, .3, 1); }
+.pickup-ui .loot-price-btn:hover,
+.pickup-ui .loot-price-btn:focus-visible { background: var(--surface-hover); color: var(--text-strong); }
+.pickup-ui .loot-price-btn:hover .loot-price-text,
+.pickup-ui .loot-price-btn:focus-visible .loot-price-text { border-bottom-color: var(--primary); }
+.pickup-ui .loot-price-btn:hover .loot-price-pencil,
+.pickup-ui .loot-price-btn:focus-visible .loot-price-pencil { opacity: 1; transform: translateY(-0.5px) scale(1.1); }
+.pickup-ui .loot-inline-edit { display: inline-flex; align-items: center; justify-content: flex-end; gap: 0.125rem; height: 1.375rem; padding: 0 0.1875rem 0 0.375rem; border: 1px solid color-mix(in srgb, var(--primary) 42%, var(--border)); border-radius: 0.375rem; background: var(--surface); transform-origin: right center; animation: loot-edit-enter 180ms cubic-bezier(.16, 1, .3, 1); transition: border-color 150ms ease, box-shadow 180ms ease; }
+.pickup-ui .loot-inline-edit:focus-within { border-color: color-mix(in srgb, var(--primary) 68%, var(--border)); box-shadow: 0 1px 4px color-mix(in srgb, var(--primary) 12%, transparent); }
+.pickup-ui .loot-price-input { min-width: 2.25rem; max-width: 6rem; height: 100%; padding: 0; border: 0; background: transparent; color: var(--text-strong); font: inherit; font-size: 0.8125rem; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; outline: none !important; box-shadow: none; transition: width 140ms cubic-bezier(.16, 1, .3, 1); }
+.pickup-ui .loot-price-input:is(:focus, :focus-visible) { outline: none !important; }
+.pickup-ui .loot-price-input::-webkit-inner-spin-button,
+.pickup-ui .loot-price-input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.pickup-ui .loot-edit-btn { display: inline-grid; place-items: center; width: 1.0625rem; height: 1.0625rem; flex: none; padding: 0; border: 0; border-radius: 0.25rem; background: transparent; color: var(--muted); cursor: pointer; transition: background-color 140ms ease, color 140ms ease, transform 140ms cubic-bezier(.16, 1, .3, 1); }
+.pickup-ui .loot-edit-btn:hover:not(:disabled) { background: var(--surface-subtle); color: var(--text-strong); }
+.pickup-ui .loot-edit-btn:active:not(:disabled) { transform: scale(.86); }
+.pickup-ui .loot-edit-btn.is-save { color: var(--primary); }
+.pickup-ui .loot-edit-btn.is-save:hover:not(:disabled) { background: color-mix(in srgb, var(--primary) 12%, transparent); }
+@keyframes loot-edit-enter {
+  from { opacity: 0; transform: translateY(2px) scale(.92); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes loot-cell-enter {
+  from { opacity: 0; transform: scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes loot-price-saved {
+  0% { transform: scale(1); color: var(--primary); }
+  40% { transform: scale(1.1); color: var(--primary); }
+  100% { transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pickup-ui .loot-price-btn,
+  .pickup-ui .loot-price-text,
+  .pickup-ui .loot-price-pencil,
+  .pickup-ui .loot-inline-edit,
+  .pickup-ui .loot-price-input,
+  .pickup-ui .loot-edit-btn { transition-duration: 150ms !important; }
+  .pickup-ui .loot-inline-edit { animation-name: loot-edit-enter !important; animation-duration: 180ms !important; animation-iteration-count: 1 !important; }
+  .pickup-ui .loot-price-cell { animation-name: loot-cell-enter !important; animation-duration: 160ms !important; animation-iteration-count: 1 !important; }
+  .pickup-ui .loot-price-cell.is-just-saved .loot-price-btn,
+  .pickup-ui .loot-subtotal.is-just-saved { animation-name: loot-price-saved !important; animation-duration: 440ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* Published loot dialog, with Ant Design container selectors. */
+@keyframes loot-edit-enter-67659362{0%{opacity:0;transform:translateY(2px)scale(.92)}to{opacity:1;transform:none}}@keyframes loot-cell-enter-67659362{0%{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}@keyframes loot-price-saved-67659362{0%{color:var(--primary);transform:scale(1)}40%{color:var(--primary);transform:scale(1.1)}to{transform:scale(1)}}.pickup-dialog-host .ant-modal-container{--pad:1.25rem;background:var(--surface-raised);box-shadow:0 0 0 1px color-mix(in srgb, var(--amber) 16%, var(--border));font-variant-numeric:tabular-nums;border-radius:1rem;padding:0}.pickup-dialog-host .pickup-statistics.pickup-dialog{height:min(42rem,100dvh - 2rem);color:var(--text);flex-direction:column;gap:0;display:flex}.pickup-dialog-host .valuation-detail{padding:1.125rem var(--pad) .85rem;background:linear-gradient(107deg, var(--amber-soft), var(--surface-raised));border-bottom:1px solid color-mix(in srgb, var(--amber) 20%, var(--border));border-radius:1rem 1rem 0 0;flex:none}.pickup-dialog-host .loot-total{align-items:center;gap:.9rem;padding-right:2rem;display:flex}.pickup-dialog-host .loot-total img{object-fit:contain;flex:none}.pickup-dialog-host .loot-total h3{color:var(--muted-strong);font-size:.8125rem;font-weight:600}.pickup-dialog-host .loot-total strong{color:var(--amber-value);overflow-wrap:anywhere;font-size:clamp(1.3rem,5vw,1.875rem);font-weight:720;line-height:1.25;display:block}.pickup-dialog-host .loot-total strong small{color:inherit;font-size:.8125rem;font-weight:600}.pickup-dialog-host .valuation-detail dl{grid-template-columns:repeat(3,minmax(0,1fr));margin:1rem 0 .625rem;display:grid}.pickup-dialog-host .valuation-detail dl>div+div{border-left:1px solid color-mix(in srgb, var(--amber) 22%, transparent);padding-left:1rem}.pickup-dialog-host .valuation-detail dl>div{overflow-wrap:anywhere;padding-right:.5rem}.pickup-dialog-host .valuation-detail dt{color:var(--muted-strong);font-size:.75rem}.pickup-dialog-host .valuation-detail dd{color:var(--text-strong);margin-top:.2rem;font-size:1rem;font-weight:650}.pickup-dialog-host .valuation-detail p{color:var(--muted-strong);align-items:baseline;gap:.35rem;font-size:.72rem;line-height:1.45;display:flex}.pickup-dialog-host .valuation-detail p svg{flex:none;align-self:center}.pickup-dialog-host .negative{color:var(--danger)}.pickup-dialog-host .pending{color:var(--amber-value)}.pickup-dialog-host :focus-visible{outline:2px solid var(--amber);outline-offset:-2px}.pickup-dialog-host button,.pickup-dialog-host .metric-items.loot .loot-value{transition:var(--hover-transition)!important}.pickup-dialog-host button:active:not(:disabled),.pickup-dialog-host .metric-items.loot .loot-value:active{transform:scale(.96)}.pickup-dialog-host .loot-dialog-tabs,.pickup-dialog-host .loot-sort{background:var(--surface-subtle);isolation:isolate;border-radius:.625rem;grid-template-columns:1fr 1fr;gap:0;padding:3px;display:grid;position:relative}.pickup-dialog-host .loot-dialog-tabs{margin:.875rem var(--pad) 0}.pickup-dialog-host .loot-dialog-tabs:before,.pickup-dialog-host .loot-sort:before{content:"";z-index:-1;background:var(--surface-raised);width:calc(50% - 3px);box-shadow:var(--shadow-sm);border-radius:.45rem;position:absolute;inset:3px auto 3px 3px;transition:transform .22s var(--ease-out)!important}.pickup-dialog-host .loot-dialog-tabs:has(:last-child[aria-selected=true]):before{transform:translate(100%)}.pickup-dialog-host .loot-sort:has(:last-child[aria-pressed=true]):before{transform:translate(100%)}.pickup-dialog-host .loot-dialog-tabs button,.pickup-dialog-host .loot-sort button[aria-pressed]{color:var(--muted-strong);box-shadow:none;cursor:pointer;background:0 0;border:0;border-radius:.45rem;font-size:.75rem;font-weight:600}.pickup-dialog-host .loot-dialog-tabs button{justify-content:center;align-items:center;gap:.4rem;min-height:2.125rem;display:flex}.pickup-dialog-host .loot-dialog-tabs button span{background:color-mix(in srgb, var(--muted) 10%, transparent);border-radius:.4rem;padding-inline:.35rem;font-size:.7rem}.pickup-dialog-host .loot-dialog-tabs button[aria-selected=true] span{background:var(--amber-soft)}.pickup-dialog-host .loot-dialog-tabs button:is([aria-selected=true],:hover),.pickup-dialog-host .loot-sort button:is([aria-pressed=true],:hover),.pickup-dialog-host button.loot-item-name:hover{color:var(--amber-value)}.pickup-dialog-host .loot-tab-panel,.pickup-dialog-host .loot-table-wrap{flex-direction:column;flex:1;gap:0;min-width:0;min-height:0;display:flex}.pickup-dialog-host .loot-tab-panel{margin:.625rem 0 .875rem}.pickup-dialog-host .loot-panel-enter-active{animation:loot-panel-in .2s var(--ease-out)!important}.pickup-dialog-host .loot-panel-leave-active{visibility:hidden;position:absolute}.pickup-dialog-host .loot-table-toolbar{padding:0 var(--pad) .5rem;justify-content:flex-end}.pickup-dialog-host .loot-sort{border-radius:.5rem;padding:3px}.pickup-dialog-host .loot-scroll{flex:1;height:auto;min-height:0}.pickup-dialog-host .loot-table{table-layout:fixed;border-collapse:separate;border-spacing:0}.pickup-dialog-host .loot-table th{z-index:1;background:var(--surface-subtle);white-space:normal;padding:.5rem;position:sticky;top:0}.pickup-dialog-host .loot-table th:first-child{border-radius:.5rem 0 0 .5rem;width:35%}.pickup-dialog-host .loot-table th:nth-child(2){width:17%}.pickup-dialog-host .loot-table th:last-child{border-radius:0 .5rem .5rem 0}.pickup-dialog-host .loot-table td{padding:.55rem .5rem;transition:background-color .16s!important}.pickup-dialog-host .loot-table tr:hover td,.pickup-dialog-host .loot-recent li:hover{background:var(--surface-hover)}.pickup-dialog-host .loot-item-name,.pickup-dialog-host .booklet-pickup{overflow-wrap:anywhere;max-width:100%}.pickup-dialog-host .loot-table td.num,.pickup-dialog-host .loot-price-btn,.pickup-dialog-host .loot-price-text,.pickup-dialog-host .loot-subtotal{white-space:nowrap;overflow-wrap:normal;word-break:normal;font-variant-numeric:tabular-nums}.pickup-dialog-host .loot-price-cell{justify-content:flex-end;display:flex}.pickup-dialog-host .loot-price-cell:not(.is-just-saved){animation:none!important}.pickup-dialog-host .loot-price-btn{max-width:calc(100% + .5rem)}.pickup-dialog-host .loot-price-text,.pickup-dialog-host .loot-subtotal{text-overflow:ellipsis;vertical-align:middle;min-width:0;max-width:100%;overflow:hidden}.pickup-dialog-host .loot-unknown{white-space:normal;overflow-wrap:anywhere}.pickup-dialog-host .booklet-pickup{vertical-align:middle}.pickup-dialog-host .loot-price-pencil{flex:none}.pickup-dialog-host .loot-price-btn{vertical-align:middle}.pickup-dialog-host .loot-subtotal{font-weight:650}.pickup-dialog-host .loot-inline-edit{max-width:100%;height:1.75rem}.pickup-dialog-host .loot-price-input{flex:1;min-width:0}.pickup-dialog-host .loot-table-empty,.pickup-dialog-host .pickup-status{text-align:center;margin:auto;padding:1rem}.pickup-dialog-host .pickup-dialog .loot-recent{max-height:none;margin:0;padding:0;overflow:visible}.pickup-dialog-host .loot-recent li{overflow-wrap:anywhere;grid-template-columns:auto 1.5rem 1fr auto;align-items:center;gap:.625rem;padding:.6rem .25rem;font-size:.8125rem;display:grid;transition:background-color .16s!important}.pickup-dialog-host .loot-recent time{color:var(--muted);font-size:.75rem}.pickup-dialog-host .loot-recent strong{text-align:right}.pickup-dialog-host .loot-recent li+li{border-top:1px solid var(--border)}.pickup-dialog-host .loot-tile-move,.pickup-dialog-host .loot-row-move{transition:transform .22s var(--ease-out)!important}.pickup-dialog-host .loot-tile-enter-active,.pickup-dialog-host .loot-table:not([aria-busy]) .loot-row-enter-active,.pickup-dialog-host .loot-error{animation:loot-panel-in .18s var(--ease-out)!important}@keyframes loot-panel-in{0%{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@keyframes loot-flash{35%{color:var(--amber-value);background:var(--amber-soft);box-shadow:0 0 0 3px var(--amber-soft)}}@media (max-width:32rem){.pickup-dialog-host .ant-modal-container{--pad:.75rem}.pickup-dialog-host .loot-total{gap:.5rem}.pickup-dialog-host .valuation-detail dl>div+div{padding-left:.5rem}.pickup-dialog-host .valuation-detail dd{font-size:.85rem}.pickup-dialog-host .loot-dialog-tabs button{gap:.25rem}.pickup-dialog-host .loot-table :is(th,td){padding:.5rem .2rem;font-size:.75rem}.pickup-dialog-host .loot-table th:first-child{width:30%}.pickup-dialog-host .loot-table th:nth-child(2){width:18%}.pickup-dialog-host .loot-table th:nth-child(3){width:28%}.pickup-dialog-host .booklet-pickup{--item-icon-size:20px;gap:.2rem}.pickup-dialog-host .loot-price-pencil{display:none}.pickup-dialog-host .loot-inline-edit{flex-wrap:wrap;justify-content:center;height:auto;padding:.15rem}.pickup-dialog-host .loot-price-input{text-align:center;flex:1 0 100%;height:1.25rem}.pickup-dialog-host .loot-recent li{gap:.35rem;font-size:.75rem}}@media (max-height:34rem){.pickup-dialog-host .valuation-detail{padding-block:.5rem}.pickup-dialog-host .valuation-detail dl{margin:.4rem 0}.pickup-dialog-host .loot-total strong{font-size:1.125rem}.pickup-dialog-host .loot-dialog-tabs{margin-top:.375rem}.pickup-dialog-host .loot-tab-panel{margin-block:.25rem}}@keyframes loot-state-in-5b1ccb10{0%{opacity:0;transform:translateY(.25rem)}to{opacity:1;transform:none}}

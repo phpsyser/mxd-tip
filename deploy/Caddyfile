@@ -1,0 +1,24 @@
+{$SITE_ADDRESS} {
+	root * {$SITE_ROOT:/srv}
+	encode zstd gzip
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy same-origin
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+	}
+	@page not path /assets/worker-*.js /assets/ocr.worker-*.js
+	header @page Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+	# OpenCV's Emscripten bindings compile functions. Keep that permission inside
+	# the two inference workers; the document does not allow JavaScript eval.
+	@visionWorkers path /assets/worker-*.js /assets/ocr.worker-*.js
+	header @visionWorkers Content-Security-Policy "default-src 'none'; script-src 'self' 'unsafe-eval'; connect-src 'self' data: blob:; worker-src 'self';"
+	@immutable path /assets/*
+	header @immutable Cache-Control "public, max-age=31536000, immutable"
+	@runtime path /runtime/* /models/*
+	header @runtime Cache-Control "public, max-age=3600, must-revalidate"
+	@catalog path /catalog/*
+	header @catalog Cache-Control "public, max-age=3600, must-revalidate"
+	@html path / /index.html
+	header @html Cache-Control "no-cache"
+	file_server
+}

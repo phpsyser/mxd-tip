@@ -1,0 +1,38 @@
+.panel-settings .ant-modal-container{padding:0!important;border:1px solid #dce3e1;border-radius:16px;overflow:hidden;box-shadow:0 16px 48px #1824201f}
+.panel-settings .ant-modal-header{margin:0;padding:14px 52px 14px 24px;border-bottom:1px solid #dce3e1}
+.panel-settings .ant-modal-body{padding:0 24px 12px}
+.panel-settings .ant-modal-close{top:10px;right:16px;width:32px;height:32px;color:#66736f}
+.panel-settings-title{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:650;line-height:1.4}
+.panel-settings-title img{display:block;width:20px;height:20px;object-fit:contain}
+.panel-setting-toggle{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.panel-setting-toggle+.panel-setting-toggle{border-top:1px solid #dce3e1}
+.panel-setting-toggle strong{font-size:14px;font-weight:650}
+.panel-setting-toggle p{margin:4px 0 0;font-size:12px;line-height:1.5;color:#66736f}
+.panel-settings .ant-switch{min-width:44px;height:22px;background:#cdd5d2}
+.panel-settings .ant-switch.ant-switch-checked{background:#c94037}
+.panel-settings .ant-switch .ant-switch-handle{width:18px;height:18px;top:2px}
+.panel-settings .ant-switch .ant-switch-inner{height:22px}
+.experience-settings .ant-modal-body{padding-top:8px}
+.experience-setting{display:grid;grid-template-columns:minmax(0,1fr) 216px;gap:12px;align-items:center;padding:14px 0}
+.experience-setting+.experience-setting{border-top:1px solid #dce3e1}
+.experience-setting-label{display:flex;align-items:center;gap:2px;white-space:nowrap}
+.experience-setting-label>svg{margin-right:5px;color:#66736f;flex:none}
+.experience-setting-label strong{font-weight:650}
+.experience-setting-label .ant-btn{width:28px;height:28px;color:#66736f}
+.setting-segments.ant-radio-group{display:flex;background:#eef2f2;border:1px solid #e4e9e7;border-radius:9px;padding:3px;gap:2px;min-width:0}
+.setting-segments .ant-radio-wrapper{position:relative;margin:0;flex:1;justify-content:center;border-radius:6px;padding:6px 5px;line-height:20px;color:#66736f;font-size:13px;font-weight:600;white-space:nowrap}
+.setting-segments .ant-radio{position:absolute;opacity:0;inset:0;width:100%;height:100%;transform:none}
+.setting-segments .ant-radio-input{inset:0;width:100%;height:100%}
+.setting-segments .ant-radio-wrapper>span:last-child{padding:0}
+.setting-segments .ant-radio-wrapper-checked{color:#c94037;background:white;box-shadow:0 0 0 1px #e8d6d2,0 1px 3px #21372a10}
+.experience-settings .setting-segments .ant-radio-wrapper-checked{color:#1b2422;box-shadow:0 0 0 1px #e0e6e3,0 1px 3px #21372a10}
+.setting-segments .ant-radio-wrapper:has(:focus-visible){outline:2px solid #c94037;outline-offset:2px}
+.frequency-setting{padding-top:16px;border-top:1px solid #dce3e1}
+.frequency-heading{display:flex;align-items:center;gap:7px;margin-bottom:10px}
+.frequency-heading>strong{font-size:14px;font-weight:650}
+.frequency-heading>span{padding:2px 8px;font-size:11px;line-height:16px;border-radius:12px;border:1px solid #dce3e1;background:#eef2f2;color:#4c5c56;font-weight:600}
+.frequency-heading .ant-btn{margin-left:auto;width:24px;height:24px;color:#66736f}
+.frequency-segments small{font-size:9px;font-weight:600}
+.frequency-segments b{font-size:13px;font-weight:650}
+.frequency-setting>p{display:flex;align-items:center;gap:6px;margin:12px 0 6px;font-size:11px;color:#7d8983}
+@media(max-width:399px){.experience-setting{grid-template-columns:minmax(0,1fr);gap:10px}.panel-settings .ant-modal-body{padding-inline:20px}.panel-settings .ant-modal-header{padding-left:20px}}

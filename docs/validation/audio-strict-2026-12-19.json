@@ -1,0 +1,40 @@
+{
+  "createdAt": "2026-12-18T20:40:52.425Z",
+  "manualBinding": true,
+  "checks": [],
+  "audioChecks": [
+    {
+      "name": "本地 WAV 导入并读取时长",
+      "passed": true
+    },
+    {
+      "name": "同一音频复用解码缓存",
+      "passed": true
+    },
+    {
+      "name": "自定义音频播放完成并释放节点",
+      "passed": true
+    },
+    {
+      "name": "超过 10 秒的音频被拒绝",
+      "passed": true
+    },
+    {
+      "name": "系统中文音色开始并完成播报：自动选择",
+      "passed": false,
+      "detail": "{\"selected\":\"auto\"} · 声音未开始播放，请检查所选音色或音频",
+      "events": [
+        {
+          "event": "requested",
+          "at": 1797626447441
+        },
+        {
+          "event": "failed: 声音未开始播放，请检查所选音色或音频",
+          "at": 1797626447452
+        }
+      ]
+    }
+  ],
+  "chatUpdates": [],
+  "samples": []
+}

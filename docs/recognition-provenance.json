@@ -1,0 +1,1097 @@
+{
+  "generatedAt": "2026-12-19T01:08:47.521Z",
+  "originalSite": "https://fj.need.run/",
+  "preset": "mxdc",
+  "presetVersion": 14,
+  "alertSource": "H:/nono/mxd-automation/src/perception/screen_alerts.py",
+  "sdkOriginalSha256": "d81298cf5cba5762c7917eb953857437e1988c4d934e9ac5236d55121671bdc1",
+  "sourceMaps": [
+    {
+      "file": "buff-speech-CsRXHUvx.js.map",
+      "sha256": "45ebf9bbe0f346928497467f58aec014f70fb49c0b7652b99f9f02d82929bb01"
+    },
+    {
+      "file": "buff-worker.js.map",
+      "sha256": "ee505f73c4d25ef011c9e0de5aacef54feafc6d0b87207ab400827ddbb1f62c1"
+    },
+    {
+      "file": "BuffAddDialog-3jnDuhwo.js.map",
+      "sha256": "6fec37cf689466d31ec89f6c84b1fdbac33aefebad7ae96cd750000b87a9fda1"
+    },
+    {
+      "file": "BuffControlCard-BlggNjdE.js.map",
+      "sha256": "54757ff8ddcbb6d7e8a3dd4cdd8a78a402861ba8290ddebd4ce0987bece8ce25"
+    },
+    {
+      "file": "BuffPopover-CfHomhaH.js.map",
+      "sha256": "2edc2bd44aed19b5d5fc6b0a42ed81400fe04f8e23fa5d632ed5f99f8c60357b"
+    },
+    {
+      "file": "buffs-D3UFIdv0.js.map",
+      "sha256": "18eaba63daae9139c9dec544f530ab96d5aad5b5b6682dfa2966f8744ebbe1fa"
+    },
+    {
+      "file": "capture-consumers-C6-AhGYt.js.map",
+      "sha256": "5b456c8bacc8dbcc89c62df16761b007017fb6f6c3bb183a096be52a4bdffc9b"
+    },
+    {
+      "file": "CardSettings-D2ksRL1L.js.map",
+      "sha256": "10c9fce994bb7e80411f29e6189ea623db760d51fd21525dd7d54b95569656ff"
+    },
+    {
+      "file": "ChatHistoryCard-Df6APEqj.js.map",
+      "sha256": "b25c17625c91be618138224bc9ad6e1f4065725cdfad041c910dfd8f335b9dbf"
+    },
+    {
+      "file": "ChatHistoryRow-D_aS6Wzo.js.map",
+      "sha256": "02720ec6bf113209246018a074c1c9ea1b58c8fa99e065f641b671eff2901b7d"
+    },
+    {
+      "file": "ConsumablePanel-Cqbj8K5e.js.map",
+      "sha256": "5a0f84ea239936f9f4f5a65d362633da4cb115f6b901b7e7ec24933f9f1ede74"
+    },
+    {
+      "file": "ConsumableSettings-ufgyYW8A.js.map",
+      "sha256": "ec9fd97c4af498f0971bb9e3590f6aee16976772bd40b62976362317dd3ba51d"
+    },
+    {
+      "file": "DashboardPanel-D_1wk4Es.js.map",
+      "sha256": "226f0c7f21e839f38abb84f386d62ba0bc838f7ce86f690bacc1547c6b7a1b91"
+    },
+    {
+      "file": "experience-readout-BwMKnzov.js.map",
+      "sha256": "e84da412df2907e5bb0b9d0be2d422c91429956f2adabb17ebd699d63a5aae5a"
+    },
+    {
+      "file": "index-DPkLeByL.js.map",
+      "sha256": "922c2104c0ba31c403ffe9b7c2ad96c4fdd7213ef755bf0f6de0cacb598f1e11"
+    },
+    {
+      "file": "layout-locator.js.map",
+      "sha256": "44aa8f588d307def050f5aa4abdd7d7899e596216bc88be845a5a0bf749f1b6a"
+    },
+    {
+      "file": "LevelingJourney-B_aP9S2h.js.map",
+      "sha256": "fe14293e6c14e9431f671c4426b7c18de30a2acf0ea6d434e22914de3269c434"
+    },
+    {
+      "file": "live.js.map",
+      "sha256": "d2a19831b5c12fbab2cd245cdec2e9a304956f99f532784f625257738a554e43"
+    },
+    {
+      "file": "LiveView-DiAl7r84.js.map",
+      "sha256": "b04983edce2227c1a9ee49810e91aaefd026e5f343c9cd4c77273fd4a799efcb"
+    },
+    {
+      "file": "local-main.js.map",
+      "sha256": "7e9779f5fe012d1ffa2d24eff666fc821a701feaec1c36c9c7571c9dfb48c2b2"
+    },
+    {
+      "file": "LocalDashboardController-BWVRFHOW.js.map",
+      "sha256": "4a68f6b2047bbe281f06e42d6c2f8c0fae28dfdd3a4ac025b47dd5ad6fd7b751"
+    },
+    {
+      "file": "LocalRuntime-hPxUP_I4.js.map",
+      "sha256": "7ea07e8642f87ea06544cb7f69482ab5df81394adc08a99206d3d02a244f70f9"
+    },
+    {
+      "file": "locate.worker-CR4KRrWo.js.map",
+      "sha256": "d299b339291dc9db1bd840572f927726523c2f71bc6c3d2e9f631201a8b80009"
+    },
+    {
+      "file": "mxdc-BUPOCm2y.js.map",
+      "sha256": "4e76c714b73329cb983cadc99290a6d02de1058a042ecd35adb1b30cf84a542f"
+    },
+    {
+      "file": "ocr-image-DMPyrZFp.js.map",
+      "sha256": "da0cb52ea2fa95cd3d9fd9dc8a777a2d20ff800df1b731c6b1b13c33b82c2d51"
+    },
+    {
+      "file": "opencv.js.map",
+      "sha256": "3d3129ef7aafc33ed34e48c39740fed94eae20f393c3630faacf4d2cb184a4f8"
+    },
+    {
+      "file": "PickupStats-CnqKl4J2.js.map",
+      "sha256": "a850cbf7657c7f65e7564d00038642806939844cbb0d474656f770cbe80d6888"
+    },
+    {
+      "file": "rank-DaZJBkFL.js.map",
+      "sha256": "bcc5c284012f5410cb92e1d262905e9cec4f4eb7e18eda308bb8ae083c380235"
+    },
+    {
+      "file": "RankMapDetailContent-By3XAvrx.js.map",
+      "sha256": "ad0ba4698d23e8e5b1f786a4935ca2e82c4576aa695f568e3800b4b9f12179bb"
+    },
+    {
+      "file": "reminders-CKruDI8d.js.map",
+      "sha256": "2ece62db1ccb035eda5a45a8fe14ef21e4cd8c534afa7fa8c48e0e181b907f3f"
+    },
+    {
+      "file": "remote-D7aflnhq.js.map",
+      "sha256": "94cbb6358c02f1463c066647d129f64e8f22f242bbdd7821d76d0e395a5fa142"
+    },
+    {
+      "file": "roman-numerals-FApvp8tI.js.map",
+      "sha256": "f4e774078c264ff03eda4942bebe43dfbe058b9b91b9e459f47860f0c22700ba"
+    },
+    {
+      "file": "sdk.js.map",
+      "sha256": "aa045f45952431930cd16df1a3d31bec46923efa5a2e70e9990caee1149f7f5d"
+    },
+    {
+      "file": "session-items-BNOraEZD.js.map",
+      "sha256": "eb9fbb4237c4e20831456491e5ec0caddef2a571b74a001f67d3beb613c9c67c"
+    },
+    {
+      "file": "session-journey-Ir6wCh6-.js.map",
+      "sha256": "239791799b9a4c3cef051c443a4c869b2473e628f4d247c4874f5de47aaf4d06"
+    },
+    {
+      "file": "speech-text-Bdn-ZW07.js.map",
+      "sha256": "f5cc4bedbe97d269286baeee8e88c8bfb92c6cec530376fdc0ba881d162f5b51"
+    },
+    {
+      "file": "vision.js.map",
+      "sha256": "bfa9b0068f28f42079a6cf56d0ddb5b9c670b37fc9ada871af59f12997db48ab"
+    }
+  ],
+  "files": [
+    {
+      "target": "src/vendor/maple/presets/mxdc/index.js",
+      "sha256": "39083867025fa987c60047c82c90a85cc8307ebd528323461717cd28d3b70dbd",
+      "source": "presets/mxdc/index.ts",
+      "sourceSha256": "237df6f341a3b68094fe1a9132ae83a87ccac9b06d5dd74b500358d5e08bc296"
+    },
+    {
+      "target": "src/vendor/maple/core/recognition-settings.js",
+      "sha256": "e65984e6ec7f1a7b304ff6cf647c8afa325c07257a5483f09d5b7609798d919c",
+      "source": "core/recognition-settings.ts",
+      "sourceSha256": "8e7bb783f1ebf55aeac11a69c89dccc7d3d630f5ab8870a8e221a64cfc4101b6"
+    },
+    {
+      "target": "src/vendor/maple/domain/types.js",
+      "sha256": "8043cfec82fa5978d11dcb40146c44359964e61c6ee532f60bc9123bc14a2de2",
+      "source": "domain/types.ts",
+      "sourceSha256": "77624c76b50e7b4a6e06803371ad8dd0178417bf49ff08e4e1e202e3770942f2"
+    },
+    {
+      "target": "src/vendor/maple/core/capture-profile.js",
+      "sha256": "595803e7c053c84340ba548eafec74c9a960baa5c183ca668e63a5c46b7705e1",
+      "source": "core/capture-profile.ts",
+      "sourceSha256": "96d6da3744d63184fb71b9dcf067054943394d50bb4e8eeff69169a73c863582"
+    },
+    {
+      "target": "src/vendor/maple/presets/mesos.js",
+      "sha256": "e130010e7983881a0c5075c8762291a361432e903410cc46d577f41b7489c762",
+      "source": "presets/mesos.ts",
+      "sourceSha256": "f987f335454d07fa0fff38e20467ae88b53eee24592b2a8535fbc5bfd20a887c"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/parsers.js",
+      "sha256": "9b08d40a82579b8207e344206fa06e36b982747d758df65b7200f068b79cdf19",
+      "source": "presets/mxdc/parsers.ts",
+      "sourceSha256": "ae26a834b00265a340dc22c7788d0e0bb4962ee31794b5c944bd5c994ff59cc6"
+    },
+    {
+      "target": "src/vendor/maple/core/job-name.js",
+      "sha256": "cac7806104de5d2961dd1fbc09a769ac849979d5c664f1c48f2b7d40ea14c156",
+      "source": "core/job-name.ts",
+      "sourceSha256": "46c332050599feee885b57daaaaf0700e8110425ef0f8c91bd04ab36c304a9c6"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/map-name.js",
+      "sha256": "1fb1d896ddef1e080becda3867cb55e87b5e6ec844bb0a270e6b2c6aeac3edc0",
+      "source": "presets/mxdc/map-name.ts",
+      "sourceSha256": "6598828de201291c52767af766f0dfc7ca5ff3df975f9086b4253b1b11f6eb70"
+    },
+    {
+      "target": "src/vendor/maple/utils/roman-numerals.js",
+      "sha256": "f47f2db49c7a741f4be80665af1eb8590c7f64d44c0f91d407271bc1d091e3da",
+      "source": "utils/roman-numerals.ts",
+      "sourceSha256": "a696ad0cf878824f861c9ce6540db71c62dc8bb261e61d715fb6025a2138114a"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/attribute-source.js",
+      "sha256": "4b4bca816ca75211f00b8f3c2db2d0bb6ad1831622c982eda0e36fee39c2e186",
+      "source": "presets/mxdc/attribute-source.ts",
+      "sourceSha256": "7dd5fde230e536fa026d0277d4b688c7c466599264152f8b3c42708eb3c37254"
+    },
+    {
+      "target": "src/vendor/maple/core/image.js",
+      "sha256": "6c23237aca979ca580686d82fab81c7edf013fa3327959133037b8a67365d25b",
+      "source": "core/image.ts",
+      "sourceSha256": "fd8cf1771fb4d270347d838b17b8fe45b8dcd12f295a078b376c01cafef3d197"
+    },
+    {
+      "target": "src/vendor/maple/core/geometry.js",
+      "sha256": "a2e30adfb2efcdfb288a3a4fa26deee9c78baa74ab0098125db31632f898286e",
+      "source": "core/geometry.ts",
+      "sourceSha256": "14b79b700de66c9901e20e7dfdb5ee63da5f33f5cf8acb3b73f9095a296b6e1d"
+    },
+    {
+      "target": "src/vendor/maple/core/image-metrics.js",
+      "sha256": "0919ba97d75dd91f37c7bd2db069ec88e0490b499dd28ddfed2a0a681c3a1140",
+      "source": "core/image-metrics.ts",
+      "sourceSha256": "08be2b32faeb79393e2bae948415f196174fb436babf27dd5aa031656d28fd28"
+    },
+    {
+      "target": "src/vendor/maple/core/drawing-canvas.js",
+      "sha256": "cc6c09c0f7a1095ab4aecb9902c4e38010c6fbb6263bdf7d5b09cbd2f1fa60e3",
+      "source": "core/drawing-canvas.ts",
+      "sourceSha256": "3eed535621952697116d46bda3668e1b98fe5428bab4bd5aee2cb1bb6f551ac1"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/level-image.js",
+      "sha256": "1a96c1cdf29cd90d16c620ed58fc0bf8c178922151844adc8b804c6385d752ce",
+      "source": "presets/mxdc/level-image.ts",
+      "sourceSha256": "40cd0a8620c5856249b38fd91da8b8b5183ea814cf69c4f386957369afaae3d6"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/yellow-level-image.js",
+      "sha256": "292a4501ee2cfe522ba8fbe2a86cfe22cdf7d2664b123376efe5632b68390373",
+      "source": "presets/mxdc/yellow-level-image.ts",
+      "sourceSha256": "8a5b0a84e58b0ec52524da660eddb754832f4c6357ab878f451469583b401795"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/map-line.js",
+      "sha256": "a6753a917669d2dff47849803717ea93d5928b83f183fc20a80f925ffc56dc19",
+      "source": "presets/mxdc/map-line.ts",
+      "sourceSha256": "213f5cc69ed922ed3b4361f28030e90ac67ddb17441aee65ab9c309a59cbba35"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/recognizer.js",
+      "sha256": "528f577b74d34439a98f12638515d91daa9bfb57b1b81de7e3ccb74a5711ee4c",
+      "source": "presets/mxdc/recognizer.ts",
+      "sourceSha256": "951d8ea2023dff3a7f0e334b3825b8caa3e4e9694e74066cbbdf4bffa928def8"
+    },
+    {
+      "target": "src/vendor/maple/presets/gcw/exp-image.js",
+      "sha256": "39e375c6ab599b715b1b8a5db825f4a221a18bcea3aaaa071f84ad30ca172e85",
+      "source": "presets/gcw/exp-image.ts",
+      "sourceSha256": "31d3f2c39de15cd84f2e9da41c6b4f35248d4671bb5cb50b70c5d9243f5dce7f"
+    },
+    {
+      "target": "src/vendor/maple/presets/gcw/layout-locator.js",
+      "sha256": "2e8aa290610882a201422a6ae84d2fd54046c3f5c45c73158165da8499915560",
+      "source": "presets/gcw/layout-locator.ts",
+      "sourceSha256": "93a7985f4bdd4d40eae140afa5261f7afcce46ca7e0a40df7a027d913789e133"
+    },
+    {
+      "target": "src/vendor/maple/presets/gcw/layout-templates.json",
+      "sha256": "72c5dc4e750fe64a4605ebc91fc01c3038f10c1588f184b3824c56709d229222",
+      "source": "presets/gcw/layout-templates.json",
+      "sourceSha256": "72c5dc4e750fe64a4605ebc91fc01c3038f10c1588f184b3824c56709d229222"
+    },
+    {
+      "target": "src/vendor/maple/presets/artale/exp-image.js",
+      "sha256": "d12d903f1f8fb379fd5e6595d9b399c74489d099c32362bd65629079977aaf37",
+      "source": "presets/artale/exp-image.ts",
+      "sourceSha256": "9e780fd10b3151e5127ac7541cb7521b001a75c897a5c06747947afa7737a5be"
+    },
+    {
+      "target": "src/vendor/maple/presets/artale/layout-locator.js",
+      "sha256": "e31ef2de98f2e4feb85157f9e1b3d8b75dfa157581021a3b87110a67fbb09e8b",
+      "source": "presets/artale/layout-locator.ts",
+      "sourceSha256": "bc079e299f6c3993d90cfc9722378ece4924c4ff039b8c87148da27c4112d9b5"
+    },
+    {
+      "target": "src/vendor/maple/presets/artale/layout-templates.json",
+      "sha256": "0faafc62cca8de73567f25ad14e6eeca8280a696bd4356322ba99aa61d4c15e0",
+      "source": "presets/artale/layout-templates.json",
+      "sourceSha256": "0faafc62cca8de73567f25ad14e6eeca8280a696bd4356322ba99aa61d4c15e0"
+    },
+    {
+      "target": "src/vendor/maple/core/bar-analyzer.js",
+      "sha256": "9810350012a30a9e8be6e204a24e2491a442693135c77406e6ed0606626b615a",
+      "source": "core/bar-analyzer.ts",
+      "sourceSha256": "aec95816ef9a3ef0141cd650e8b6c4cf393cf88f8133663b1c2bc2f389491054"
+    },
+    {
+      "target": "src/vendor/maple/core/job-line.js",
+      "sha256": "c7fe1c74a5f8776f38c0070d1ef28cde6b01190de14748facbb695c1cff93786",
+      "source": "core/job-line.ts",
+      "sourceSha256": "ee90421f8ef211bc2f7f7afe1a0180d25c81246d184323e9f4d27e0eb732787c"
+    },
+    {
+      "target": "src/vendor/maple/core/adaptive-roi.js",
+      "sha256": "e49a4adb73fe065bad18dedd78951f84caefda9224602c0cd1d3e5cb0b7999e7",
+      "source": "core/adaptive-roi.ts",
+      "sourceSha256": "7e06a41212dc6e4fa8c4b3acf796d56eb37f7594136d454e9a9a8e02862a7ad8"
+    },
+    {
+      "target": "src/vendor/maple/core/exp-requirement-estimator.js",
+      "sha256": "ddec0779cea2ce6da143acd73a112dd8f8fb42daf02ebf3114ed0646096124e8",
+      "source": "core/exp-requirement-estimator.ts",
+      "sourceSha256": "2e4cfc279e3df966334c28ecb6d0ab3a229a68702f1a3608c19ac1b1a81af7da"
+    },
+    {
+      "target": "src/vendor/maple/core/ocr-recovery.js",
+      "sha256": "5a6ad894a0e05f746e26941af6b4e53b38008f99a54f8e58814306ba9fab7507",
+      "source": "core/ocr-recovery.ts",
+      "sourceSha256": "d769233a37f074c88ba6629c7778b6bd5634bdd934b382c543b6750c6adad783"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/exp-recovery.js",
+      "sha256": "bbd669ea196ca681413297271661b1e0d28a29aa3cc7410a128457e721d08bf2",
+      "source": "presets/mxdc/exp-recovery.ts",
+      "sourceSha256": "a1c16714fa600ffeb79b09060bf9ae4a8a47b4a37f7af3b2ac69cfe7eba97b0a"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/exp-glyphs.js",
+      "sha256": "f8740a878b76738e77f18f3c82d43a309e46a35589d54a68b92f123482b1c57e",
+      "source": "presets/mxdc/exp-glyphs.ts",
+      "sourceSha256": "3c941ad0c1ce73452c8a3c565153c1cd01e448c79b6548841484df8fe67a77b4"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/layout-regions.js",
+      "sha256": "d1e4989f83145f39d0642d90ef7b47efe7022ce09ed8bbad267f2e3a57d11500",
+      "source": "presets/mxdc/layout-regions.ts",
+      "sourceSha256": "353cee4bc2dbc0d8bb6c7f81f68d4ee625f842419ba0c00f0818df385adc779d"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/layout-locator.js",
+      "sha256": "0d5111c8ac6f9f7f1b02962bc07ea0ef0d8a76edbc43db009b08be6947cfbe9a",
+      "source": "presets/mxdc/layout-locator.ts",
+      "sourceSha256": "7f49f64d560a7f7ad7bacc3bc267ea04bd1cb28d1c0f6c16ea7b2cd182b63b1a"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/layout-templates.json",
+      "sha256": "b0541529e6a51ea23f425e122bc3f212bb1306595fb208b879bddcd7b32cf912",
+      "source": "presets/mxdc/layout-templates.json",
+      "sourceSha256": "b0541529e6a51ea23f425e122bc3f212bb1306595fb208b879bddcd7b32cf912"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/compact-layout-templates.json",
+      "sha256": "fcd037e9e51ee030d7e500e749859b1fcde9753a5e0742bb431288597738050a",
+      "source": "presets/mxdc/compact-layout-templates.json",
+      "sourceSha256": "fcd037e9e51ee030d7e500e749859b1fcde9753a5e0742bb431288597738050a"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/single-row-unit.json",
+      "sha256": "08f51ad1761bf0fd704be755f1f7383bc368f6f2fd0c5187430a6398b49f2c83",
+      "source": "presets/mxdc/single-row-unit.json",
+      "sourceSha256": "08f51ad1761bf0fd704be755f1f7383bc368f6f2fd0c5187430a6398b49f2c83"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/map-name-consensus.js",
+      "sha256": "e4a72a85a8703fd34dbd6a135ebed6e60e4ab28c62dadf6df54d0571cab3de46",
+      "source": "presets/mxdc/map-name-consensus.ts",
+      "sourceSha256": "3fd13d6506e0a4fe6c8d65355fe7009553f06abf143a99f91840f696ad78a7d4"
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/map-suffix.js",
+      "sha256": "53996b547a77d76d9b50241ab12d6f752fedeca1cc5262ffa96987e29cdc660e",
+      "source": "presets/mxdc/map-suffix.ts",
+      "sourceSha256": "fc2f2019142eb9e408b3b38146aa9b9e344c5a6696b7bb9582da29d76660e6f9"
+    },
+    {
+      "target": "src/vendor/maple/presets/ocr-image.js",
+      "sha256": "0f564a34d21cedfa94081f15d58f94f815a8c9125d9c52e16adf0b5cbad7dd2e",
+      "source": "presets/ocr-image.ts",
+      "sourceSha256": "001ea85092c63ee9154f0a922bf7bfa026d1d74f1eb2fc6725830280051f1598"
+    },
+    {
+      "target": "src/vendor/maple/pickups/tracker.js",
+      "sha256": "239b88eb0b934f72fa3f8ce4634c52aa1566fabd8293968194e885bd7d77d1fc",
+      "source": "pickups/tracker.ts",
+      "sourceSha256": "e5c9103890b2fd4f70c0800fc4166b0914960fcc5bf70b8e4aeb31096659ea28"
+    },
+    {
+      "target": "src/vendor/maple/services/auxiliary-ocr.js",
+      "sha256": "b5eefe9741b7a3d74ab214c0bbdab35f1516462ed95bab82efbce3cc5196d3d7",
+      "source": "services/auxiliary-ocr.ts",
+      "sourceSha256": "3c8d67fc5c2756d8dcb7edeac21009f9217c6c583af100dbdaa40acbb94995e8"
+    },
+    {
+      "target": "src/vendor/maple/pickups/item-calibration.js",
+      "sha256": "5ab14728b7445223d9109a858cf52923946b07c239ba0731037cbbaa2b70e2a1",
+      "source": "pickups/item-calibration.ts",
+      "sourceSha256": "8b98824073907501d5c7cc8b3846b7c9eb6624c7c85cda9e3f364a2f510f4f92"
+    },
+    {
+      "target": "src/vendor/maple/pickups/classic-tray.js",
+      "sha256": "61b64308577ebe2e2438c11db265762ff912446d9f071a039396c98c44cfefcb",
+      "source": "pickups/classic-tray.ts",
+      "sourceSha256": "0d83aefacf4931a70b14ba88b066aefcbc064fff89ab0160272d400603997c29"
+    },
+    {
+      "target": "src/vendor/maple/pickups/classic-amount.js",
+      "sha256": "e220813f842d13954022bdd7de8ed9d16040f89dfe3e08ad7790d0e061410611",
+      "source": "pickups/classic-amount.ts",
+      "sourceSha256": "5686570e292e5f9e97e77e1f365c819f9c9b77cb490feaa96cad0bc7b47a38a4"
+    },
+    {
+      "target": "src/vendor/maple/pickups/classic-digits.json",
+      "sha256": "93bbbb5fe601079671929aaf9643be82dddad57c1d2489b85a70ad8ef54e559c",
+      "source": "pickups/classic-digits.json",
+      "sourceSha256": "93bbbb5fe601079671929aaf9643be82dddad57c1d2489b85a70ad8ef54e559c"
+    },
+    {
+      "target": "src/vendor/maple/pickups/classic-five-six.json",
+      "sha256": "30a3456a1dbc92a37daadc71702f8a98d31df948a8fedb5fe0f9afe309b42d6a",
+      "source": "pickups/classic-five-six.json",
+      "sourceSha256": "30a3456a1dbc92a37daadc71702f8a98d31df948a8fedb5fe0f9afe309b42d6a"
+    },
+    {
+      "target": "src/vendor/maple/pickups/classic-experience.json",
+      "sha256": "55cfebd836dc18e0b1749881990fc4ff20dd9aa40d152e4dde308d3766962c43",
+      "source": "pickups/classic-experience.json",
+      "sourceSha256": "55cfebd836dc18e0b1749881990fc4ff20dd9aa40d152e4dde308d3766962c43"
+    },
+    {
+      "target": "src/vendor/maple/pickups/classic-prefixes.json",
+      "sha256": "d73371760f31dca11cde661c5b8eb66d71e620effc9804948ed16e1d2cfc724b",
+      "source": "pickups/classic-prefixes.json",
+      "sourceSha256": "d73371760f31dca11cde661c5b8eb66d71e620effc9804948ed16e1d2cfc724b"
+    },
+    {
+      "target": "src/vendor/maple/core/same-pixels.js",
+      "sha256": "71659d66f1a924786cd7ef6c39a4343119a90f9f6eed0ed6ce4521d7056244e6",
+      "source": "core/same-pixels.ts",
+      "sourceSha256": "a9de940424ed0d8fecea434fc60179f3365c8938c82c27b312f2c8a29f42f99d"
+    },
+    {
+      "target": "src/vendor/maple/pickups/presets.js",
+      "sha256": "f1b1a1fab3479aaf9656a719574f955a430ee423b491bfcb4d99e8c2efbe6624",
+      "source": "pickups/presets.ts",
+      "sourceSha256": "da92ac901ab788a6e7b1d491fcdacf7bb98a714a39f21908dcaff8a1fcea68f1"
+    },
+    {
+      "target": "src/vendor/maple/pickups/ocr-words.js",
+      "sha256": "a9d9e2def1bec00274d8b872744ef4041b9d350783c23dc168f6d514bc7edf42",
+      "source": "pickups/ocr-words.ts",
+      "sourceSha256": "8efc5becd5cb011e7a95c4905e5996ab510055fd3bb1be651fb33adcc69f143d"
+    },
+    {
+      "target": "src/vendor/maple/pickups/gcw-scroll.js",
+      "sha256": "60dbdbd37aa765727d1e8f00995770c86cb8b3862fed6a66b9c048db643972e9",
+      "source": "pickups/gcw-scroll.ts",
+      "sourceSha256": "7649002b7524a9cce362a63169ae4d97a5bdd64788a9dca020daeea11bb5fac3"
+    },
+    {
+      "target": "src/vendor/maple/pickups/catalog-glyphs.js",
+      "sha256": "947bba4380bf0ac96c6ae540fa5630014cf0765cfe4947516c8732184c23b6eb",
+      "source": "pickups/catalog-glyphs.ts",
+      "sourceSha256": "b70abbc4c97ba4289fb9a64064f1971cc7fb92176863270b2cd9414c769ccbe0"
+    },
+    {
+      "target": "src/vendor/maple/pickups/single-notice-review.js",
+      "sha256": "339f460155267b9dbfc44f78e3a106ecca4a4162f4118b7bc7fc598266100113",
+      "source": "pickups/single-notice-review.ts",
+      "sourceSha256": "f94ab0365e16c75cbf0800a168e7ccb9b8ab0b149c02a3279fcff3546c2f0562"
+    },
+    {
+      "target": "src/vendor/maple/pickups/vision.js",
+      "sha256": "1af64aad94056b3f2f5057af944e29cc33dceaca531e6b8f598fd0708b4a04b7",
+      "source": "pickups/vision.ts",
+      "sourceSha256": "64be023fb40f576d16be314ba05ac341d2a74f4680215493eaea71910ae5b619"
+    },
+    {
+      "target": "src/vendor/maple/pickups/summary.js",
+      "sha256": "d07675a62ac605e2cb032d8c1fb0f3fe177e1a9aaf41818347018bbff12e70a8",
+      "source": "pickups/summary.ts",
+      "sourceSha256": "ca2388bab43d5d3a55c9c9e00dcdc4ee5284b513b79c3cc11bb232389c4fcdcb"
+    },
+    {
+      "target": "src/vendor/maple/pickups/types.js",
+      "sha256": "48b161fbf86ed2ccc711d418f33bf9644ba6164fc67cb5b9d09fdc9f387cd082",
+      "source": "pickups/types.ts",
+      "sourceSha256": "d8ef68a22dceb5f926c79d7364bdca168789c57551d1cb00ecc35cce8b1cc2c5"
+    },
+    {
+      "target": "src/vendor/maple/pickups/placement.js",
+      "sha256": "bd09b4aa6b800ec20594c97cb416cd8d11032302227000d832bad006687cd1d9",
+      "source": "pickups/placement.ts",
+      "sourceSha256": "37b80376933e8bbc39f903241b667aa62aca702b6598ac40fa6acc802bd932cb"
+    },
+    {
+      "target": "src/vendor/maple/pickups/map-evidence.js",
+      "sha256": "c855b0940b8b8bd929c65e30898068b8e5769c8614c62604ef52ba44ad86faf9",
+      "source": "pickups/map-evidence.ts",
+      "sourceSha256": "42fc7b5486856c0c44e4b415b426b2450a0ca0c61de8ea71f96fdc36ab025642"
+    },
+    {
+      "target": "src/vendor/maple/chat/vision.js",
+      "sha256": "0242c26e49e74b61cedeb23d66fd54c0b266f43f32cefe461e1eda740c6c7754",
+      "source": "chat/vision.ts",
+      "sourceSha256": "d932ccb1043a1b63eb2c3610332935f43c94a4054542ec42622eb5bd8e6b410e"
+    },
+    {
+      "target": "src/vendor/maple/chat/messages.js",
+      "sha256": "75b7001334c298fc5c20cbe1006d9b325fb888d82011a4384c446d4bdd5891ea",
+      "source": "chat/messages.ts",
+      "sourceSha256": "24de118157848aaa39ad764220a3f2f7b5fdeb8c271c9e84c682737bb60b9e23"
+    },
+    {
+      "target": "src/vendor/maple/chat/locate.worker.js",
+      "sha256": "3f1cf93ba94a5d0a1fc77502900179d219faf5fda435592c708e4bc34344707a",
+      "source": "chat/locate.worker.ts",
+      "sourceSha256": "363c4385992269e2c87989079c625a51df7c0b790ae6b943d1fbcfd9d0a08d8a"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-core.js",
+      "sha256": "873f1fe79f80928e15584ba59a22fa854076a381656879bb1b10ad480455ca9e",
+      "source": "buffs/vision-core.js",
+      "sourceSha256": "9525e10484bae9995c8ac48eafe7a7901e3c3f8fbdc61277241f7b3b01455037"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-identity.js",
+      "sha256": "8fb0d51d637e2fbda287fa762deda91692921833367c4f548b08ee7b8890f6e0",
+      "source": "buffs/vision-identity.js",
+      "sourceSha256": "e7e2d06410afc5a439108cdbee7908231db989b0b1f69c121d82cb85d036b7bd"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-assignment.js",
+      "sha256": "2492f205f1bb49f1e64dc2680841413ae8a03bd177a253c1f717f786a58a954b",
+      "source": "buffs/vision-assignment.js",
+      "sourceSha256": "bbe3bce8b5d7eb56eeb755253c38e3997b3c41b22f574a6fb50d094c0b4e6a3d"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-scale.js",
+      "sha256": "73b250abfca905fef9ca4a85b60eb98edda9147ab699c97b65f7071f1806ca0f",
+      "source": "buffs/vision-scale.js",
+      "sourceSha256": "e607a47232749dd068c20267ac81de690fb1ae41df75508222c22956434df047"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-glyph-resources.js",
+      "sha256": "82043d3263cc5fd84a8c6ef4d3281d7a281813565e35d1336810d07aa3581a7c",
+      "source": "buffs/vision-glyph-resources.js",
+      "sourceSha256": "30f39416d184d7acc6709057c1bb1b737ff91eb8932d36f57137ed3ac4d4f95a"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-glyphs.js",
+      "sha256": "f41da235f561f45a9d8d41e84c2c0b08f21a75e336ad19514cec732082f4988e",
+      "source": "buffs/vision-glyphs.js",
+      "sourceSha256": "ba9806f3be6aa5fc99355fa12139202d9fcf9c70d4c880ba3fbfa6a4c83ddb3f"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-glyph-shape.js",
+      "sha256": "9a8821dbdab637f31d0ee65e1b53a423e52bb87472beed3b85d937b2724e789a",
+      "source": "buffs/vision-glyph-shape.js",
+      "sourceSha256": "4ca5e42a74af3f668330b3fb316713f0763e75528879858c8aa10a14ef000080"
+    },
+    {
+      "target": "src/vendor/maple/buffs/glyph-bank.json",
+      "sha256": "be332044cf1b8aae5bcf5b132af8320e221c0a1a3b33d359f58a04e28bf8c498",
+      "source": "buffs/glyph-bank.json",
+      "sourceSha256": "be332044cf1b8aae5bcf5b132af8320e221c0a1a3b33d359f58a04e28bf8c498"
+    },
+    {
+      "target": "src/vendor/maple/buffs/gcw-glyph-bank.json",
+      "sha256": "c39fc0bf75807e3ec24366e3029bbd7fd8bb288663962d73ac965b0f534231c4",
+      "source": "buffs/gcw-glyph-bank.json",
+      "sourceSha256": "c39fc0bf75807e3ec24366e3029bbd7fd8bb288663962d73ac965b0f534231c4"
+    },
+    {
+      "target": "src/vendor/maple/buffs/gcw-compressed-glyph-bank.json",
+      "sha256": "2c3c26756ef3edb54222905f3170dd057991aa118d7a73d55de8446ebbacfb02",
+      "source": "buffs/gcw-compressed-glyph-bank.json",
+      "sourceSha256": "2c3c26756ef3edb54222905f3170dd057991aa118d7a73d55de8446ebbacfb02"
+    },
+    {
+      "target": "src/vendor/maple/buffs/shared-glyph-additions.json",
+      "sha256": "5a5f101d70ebec03d8dc05fd91f0a2678c5560c1fc106b4324cdbeab4d31cceb",
+      "source": "buffs/shared-glyph-additions.json",
+      "sourceSha256": "5a5f101d70ebec03d8dc05fd91f0a2678c5560c1fc106b4324cdbeab4d31cceb"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-central.js",
+      "sha256": "06ca4140d164b6a952391151f7d07122cbf03a904c3205e5e4c8e43647eea7fd",
+      "source": "buffs/vision-central.js",
+      "sourceSha256": "9a9e3cd50dd2a8c58931ac042b7c0b23c137bcd3c775445a344e47e54ad9dd34"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-gcw-border.js",
+      "sha256": "35f800bb9dc1753c48bd4776be1f1b173730e960fc3837c0967f6fb1709af2cc",
+      "source": "buffs/vision-gcw-border.js",
+      "sourceSha256": "e3507703b307634c5a7453a8a32182434bc2ca5ebb09d2180867beb3e2011c9e"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-central-glyphs.js",
+      "sha256": "2f9cb3c654a0f04d45c4f8feee938061dc90759e3c99fbc21fb0d9df40f6c607",
+      "source": "buffs/vision-central-glyphs.js",
+      "sourceSha256": "a162869c8ef6c4c72ecc0c962f63faef827a5fd3493def5aa33a80430723ed47"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-numbers.js",
+      "sha256": "e0179802d3d8168d73db975fa5c51bdae794ecca8f27f29255d8dcbdc61fb901",
+      "source": "buffs/vision-numbers.js",
+      "sourceSha256": "fca31b469d9fcacccb5abcf94267d8e1953357d69993bc829c79c474055736af"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-number-regions.js",
+      "sha256": "618bfafcf5772ecc56f745d2eec05a6495c9fdd853a8793f5cc903fc3e90c5e0",
+      "source": "buffs/vision-number-regions.js",
+      "sourceSha256": "df580929c3ba49073b4a81ed4ecb66116cd93d305e50576de5ae056fd3641b42"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-gradient-digits.js",
+      "sha256": "7f5345859ff7a0794165b38eb55c060940e6edad3c94d7b53af63e6618ff4b02",
+      "source": "buffs/vision-gradient-digits.js",
+      "sourceSha256": "7148b658b28175361fafc81b46eb2cce2aa1af2b78dac174d539bd1f646979bb"
+    },
+    {
+      "target": "src/vendor/maple/buffs/gradient-digit-bank.json",
+      "sha256": "5762754b0a2613838d5ec658c51a8e937cde848a3345b2739d35c10f6b36f329",
+      "source": "buffs/gradient-digit-bank.json",
+      "sourceSha256": "5762754b0a2613838d5ec658c51a8e937cde848a3345b2739d35c10f6b36f329"
+    },
+    {
+      "target": "src/vendor/maple/buffs/vision-gcw-sparse.js",
+      "sha256": "97210501e2db3a85a82ab65f6efbe48181abb5755f01861586a3bfb14694fea4",
+      "source": "buffs/vision-gcw-sparse.js",
+      "sourceSha256": "7780fd38031cee654038a14b9fd85f53bbee81181666bfad9eb68045d651751b"
+    },
+    {
+      "target": "src/vendor/maple/buffs/tracker.js",
+      "sha256": "bd9ff57afd3a4e2fcc59f6903fb1bda40ea9a0da2d232858b8f31c278b83b3f1",
+      "source": "buffs/tracker.ts",
+      "sourceSha256": "45aa2a5191b403d53769a6118e8e2bc5b0dcb34b603f3413eddd512d20c300ec"
+    },
+    {
+      "target": "src/vendor/maple/buffs/timer.js",
+      "sha256": "017d57f15ace9ba8ae1a69b08f9b4d48229b0f9b37d33b37680a0a700451c85c",
+      "source": "buffs/timer.ts",
+      "sourceSha256": "6988ee0bbd2b95a45aadc789007a09d97098027236106eee8b988808d5c4e05f"
+    },
+    {
+      "target": "src/vendor/maple/buffs/number-bank.json",
+      "sha256": "bbd6fd7d62f486f792487196cfb59c682d1dc1bd03cdb1f3a15a8f0dbce22702",
+      "source": "buffs/number-bank.json",
+      "sourceSha256": "bbd6fd7d62f486f792487196cfb59c682d1dc1bd03cdb1f3a15a8f0dbce22702"
+    },
+    {
+      "target": "src/vendor/maple/consumables/vision.js",
+      "sha256": "dae58518f6e8fdb1affb61928303e8e416402b6c79d8de710eba981920875734",
+      "source": "consumables/vision.ts",
+      "sourceSha256": "8e02c19d3b948aa3d634f461465ea60ef23ab24975083107eaca833137799be3"
+    },
+    {
+      "target": "src/vendor/maple/consumables/digits.js",
+      "sha256": "4c217aceb0e9a5c7cce1e885bbe1002aade1e2ed7c20ed36a87787e6b6c2a067",
+      "source": "consumables/digits.ts",
+      "sourceSha256": "6648afb39966a22ad81e7358392d0295bedfcd74c4d1b332ceef075782b71b27"
+    },
+    {
+      "target": "src/vendor/maple/consumables/compressed-glyphs.json",
+      "sha256": "55bf81aac775a90464f625b12c0d970c092a3a5c53b2f79d278d2dbf7f7e27ce",
+      "source": "consumables/compressed-glyphs.json",
+      "sourceSha256": "55bf81aac775a90464f625b12c0d970c092a3a5c53b2f79d278d2dbf7f7e27ce"
+    },
+    {
+      "target": "src/vendor/maple/core/session-engine.js",
+      "sha256": "cd72968f6c16e87b2f1805479592b076211f1824796d85a5c25cff2a4d771488",
+      "source": "core/session-engine.ts",
+      "sourceSha256": "c8b65cea30b846cef1dbde0f4984431c633e8c6ab29bc3c86f7859dabbb4c126"
+    },
+    {
+      "target": "src/vendor/maple/core/percentage-exp-progress.js",
+      "sha256": "81fad72e609dcbbeb916ac9d5c2ffcc2ecd94fac1d9bed598d38e8320e7e2446",
+      "source": "core/percentage-exp-progress.ts",
+      "sourceSha256": "a753fb691585dc81a815c5fb893a8fa9e0b0a2c441866ec098ec4c1dd115d7e5"
+    },
+    {
+      "target": "src/vendor/maple/core/session-exp-history.js",
+      "sha256": "c370114c2cf64d783c7c93d1708c914cddbc2a8687a096b7ec6f9aa01513bb90",
+      "source": "core/session-exp-history.ts",
+      "sourceSha256": "dd6b46d5d9f1e03ef3c8cec2f8e7cc793389974974f7b4dfa2465436a9e9dd70"
+    },
+    {
+      "target": "src/vendor/maple/core/exp-transition.js",
+      "sha256": "f8e30b79bb674d1aef39747a302dc239c0feacae2c5651cc925ef32823622711",
+      "source": "core/exp-transition.ts",
+      "sourceSha256": "2216df40f8ba3bec59bd54c0210749fa1dfd71f038dcc5e0664355d99bacf01f"
+    },
+    {
+      "target": "src/vendor/maple/core/exp-rate-window.js",
+      "sha256": "52c78b6180a50dd914db06b313e2a689888693234a3082c07565e00bc124608c",
+      "source": "core/exp-rate-window.ts",
+      "sourceSha256": "2fbd687a98767469f40b33715b1d9bb510e98aa1bb9d2f4687f5204a947e7089"
+    },
+    {
+      "target": "src/vendor/maple/consumables/ledger.js",
+      "sha256": "93ee340fa1970e1be48cf678388809570e6400cf930da0ff393b23062b77779d",
+      "source": "consumables/ledger.ts",
+      "sourceSha256": "68487937d4f4f64af7d263eb3404bf6f8aa094cd213b0fcb88415c795d760739"
+    },
+    {
+      "target": "src/vendor/maple/core/unknown-level-exp.js",
+      "sha256": "ae08783a4ab0e6d968d583d327a562252ab2b2a6870ac9965f9193c363752b17",
+      "source": "core/unknown-level-exp.ts",
+      "sourceSha256": "1ed345c84bed85a2d276c37b5c2631ce4ac050fcdbaefdc7e563af17d94ff670"
+    },
+    {
+      "target": "src/vendor/maple/core/session-start-baseline.js",
+      "sha256": "6bf5c3b0ee6349a016ce71e488b9baf90a6c294c86aeade93f7aa097b4375b16",
+      "source": "core/session-start-baseline.ts",
+      "sourceSha256": "9c6b4467a717c15944607ab1b12e969a45f670beb6659d9da4b4424f361211c3"
+    },
+    {
+      "target": "src/vendor/maple/core/session-exp-counter.js",
+      "sha256": "0f48f53687f13048966f98bd29aacbca9775d29a19938611c33d6ed47989480a",
+      "source": "core/session-exp-counter.ts",
+      "sourceSha256": "52abe13540cbc5e6224bb09b578accdf6b5b36bcf5e979b3f49d93d221a8a673"
+    },
+    {
+      "target": "src/vendor/maple/core/gcw-exp-estimator.js",
+      "sha256": "b2b460b452a60ac4a637e476c8e3cddcfb6cdfc4d59119708ab0557a72cb75e6",
+      "source": "core/gcw-exp-estimator.ts",
+      "sourceSha256": "0f983b05d867a3ef632e6217824774315df4700557015d74b5affcefd538e365"
+    },
+    {
+      "target": "src/vendor/maple/presets/gcw/exp-table.js",
+      "sha256": "adad4fff657a15f97c5ee2744171cd2252783dd7ed5bf3f77ac7023b724fba7d",
+      "source": "presets/gcw/exp-table.ts",
+      "sourceSha256": "2d3c4f4c9528cffdb44e2b44cae11c4bdb292c2aae43e7d997845953512711df"
+    },
+    {
+      "target": "src/vendor/maple/core/session-map.js",
+      "sha256": "7f4029f939bbc879f39560d89c3d24044d03aaf7b93200f0240dc838f5cd1205",
+      "source": "core/session-map.ts",
+      "sourceSha256": "2ddf3366f01b73eca9b887e31c388202bcb8574011a243f47eaf23d51e1cd544"
+    },
+    {
+      "target": "src/vendor/maple/core/efficiency-segment-tracker.js",
+      "sha256": "a47e68f5a552dab9e3b0088ebad6f40ede86c9039f40c8c20724c02996168ce8",
+      "source": "core/efficiency-segment-tracker.ts",
+      "sourceSha256": "d5ddb54803f7bcd08c6b8cfb0ee1e3ec34efd10efdf14aef85b7b66139147ab9"
+    },
+    {
+      "target": "src/vendor/maple/core/rank-job.js",
+      "sha256": "ba68029dc27164e4a12610e0e98fd5563def9628e0525e66db3732d2f5dd8b23",
+      "source": "core/rank-job.ts",
+      "sourceSha256": "4362e835f31da2c439000ffbba76f9606a1cdcba9b13430a36a014904b597cbb"
+    },
+    {
+      "target": "src/vendor/maple/core/session-exp-rate.js",
+      "sha256": "b1af079cd1c18199b958e4ca38b81e30705ad9913751d2cd2deb0f5d01d82541",
+      "source": "core/session-exp-rate.ts",
+      "sourceSha256": "1e71d7435c2b1d68cc0668f01e38ef4027b9ca0a5d3e965aa600a2853cb32db4"
+    },
+    {
+      "target": "src/vendor/maple/core/session-exp-readout.js",
+      "sha256": "17f9eea9236b11d797a0672efc50c916b5b2c103eb2d3e5e5fab04993ca57a50",
+      "source": "core/session-exp-readout.ts",
+      "sourceSha256": "20ed3094e6551aeff536919d1fa873feda046ce36a0a6f38cf21e0f4fe66465b"
+    },
+    {
+      "target": "src/vendor/maple/core/session-journey.js",
+      "sha256": "80e8eebe32759dd0528a9ddec7393fb1fe4e1e9ae28e45925d04ef1dfba35d6e",
+      "source": "core/session-journey.ts",
+      "sourceSha256": "66490fd52158823f7ff796f21f0e1d13f7e9db6b816b31a8b817fa7c9b9f81f1"
+    },
+    {
+      "target": "src/vendor/maple/core/trusted-metric-ledger.js",
+      "sha256": "96ab2b0ef2867d72c539b04f4939a6b3e116263d7eb36fdd1a5054d1ad15d267",
+      "source": "core/trusted-metric-ledger.ts",
+      "sourceSha256": "dc69a156f1d1021e399908a128263cb5ded4f4cd6b994f849b5a3cf02dcdfdd2"
+    },
+    {
+      "target": "src/vendor/maple/core/source-continuity.js",
+      "sha256": "8915af66c879f9b43ac265852c3779372a654465123b27dbc016ee6b8914df8a",
+      "source": "core/source-continuity.ts",
+      "sourceSha256": "946c027de7613357da2e25d0b63c6543ab45f657fdc8d7a993e076e0c71c6ab1"
+    },
+    {
+      "target": "src/vendor/maple/core/session-mesos.js",
+      "sha256": "90515475d3100ee248d2ab2eb07967f020fc3037d56b2b0166e63284f2c251b8",
+      "source": "core/session-mesos.ts",
+      "sourceSha256": "cb95bec7c9614c9ab6043b8e2445f732a00e6a5a035a8f7b2b82376f95ed3403"
+    },
+    {
+      "target": "src/vendor/maple/core/trusted-exp-ledger.js",
+      "sha256": "9deae91785192e02ee8b3c2cc80931bf643d1ef4d9beca37ef697233b4cb8759",
+      "source": "core/trusted-exp-ledger.ts",
+      "sourceSha256": "4dec7706bbfd916c59cfe8305bd38c1e07dd44b683180799d59e6da8804dc37c"
+    },
+    {
+      "target": "src/vendor/maple/core/game-state-engine.js",
+      "sha256": "0d38fe180a4ba07ef6595ccc16b634174c5e1cfe0416c8f7b0331b73f6236a0c",
+      "source": "core/game-state-engine.ts",
+      "sourceSha256": "bb5e7c70a656055139bc48f3ab44bc039bd2b486f384d48bfab5d527f5df7afc"
+    },
+    {
+      "target": "src/vendor/maple/core/reading-validator.js",
+      "sha256": "cf75de2afaefdb0f5587bec888ebb77e68a0a790fb8eda83295e8b03d6552bcd",
+      "source": "core/reading-validator.ts",
+      "sourceSha256": "0ee8f1ce7c929b7adab895b60ef0cbc7966355ba3d7d21df93d330e1ce5fa00d"
+    },
+    {
+      "target": "src/vendor/maple/presets/gcw/parsers.js",
+      "sha256": "3a4263f0cbe9b5b4b9c69745309b22a61fcf36690d118a4f8ccde4b3c0771bc3",
+      "source": "presets/gcw/parsers.ts",
+      "sourceSha256": "94d900f15b02278426fc7926a25d47363f20d39573a9728d6577b4aea21a256f"
+    },
+    {
+      "target": "src/vendor/maple/core/exp-admission.js",
+      "sha256": "be2c390be9f88c12eb6325a81b0c376b86bf00c8107749be952182fca8e7700c",
+      "source": "core/exp-admission.ts",
+      "sourceSha256": "5020ef8ebc0e55a3ff6e1279334f4d3ea487fb6bd177a92d75316b71e02aa0f0"
+    },
+    {
+      "target": "src/vendor/maple/services/frame-scheduler.js",
+      "sha256": "49f9c042a2d8be6adfd63d669a3197ba5e69de47b06523854767a2928755f6b0",
+      "source": "services/frame-scheduler.ts",
+      "sourceSha256": "0e20417fc346553affcd2d33623a8e0a44c27faa44f6aa88c5302fe6344af938"
+    },
+    {
+      "target": "src/vendor/maple/services/video-frame-source.js",
+      "sha256": "c87db207b0572c993ccd973726d7664437570625dbf47998ef46899cedd76fbd",
+      "source": "services/video-frame-source.ts",
+      "sourceSha256": "63ea8efcdb79034c6c7f6aba64fb1d3ad7da3cf71feeb4a24ac78996c3f77969"
+    },
+    {
+      "target": "src/vendor/maple/ui/experience-readout.js",
+      "sha256": "8db841fa64066182602f33116381cf1c76a00a7f620eb3fe0c58e5cb10b0c06a",
+      "source": "ui/experience-readout.ts",
+      "sourceSha256": "af02d24de3e16f87b645f0d9c6c82c9bd1bebff4e37ad2a65929912a79802d4a"
+    },
+    {
+      "target": "src/vendor/maple/ui/exp-rate-chart.js",
+      "sha256": "d6a0355d91c9eb522037f3c77de85337802eb93cdf5538b2cc779ab09f82878a",
+      "source": "ui/exp-rate-chart.ts",
+      "sourceSha256": "c9f7108e41748877dfe2ef884636af98479b87bd19557fb1ff7ff52111015aa7"
+    },
+    {
+      "target": "src/vendor/maple/ui/journey-chart-navigation.js",
+      "sha256": "da244e2d86e9cb5c7edc1be165d68209a46c2f3dbdaee006503ae01e54903069",
+      "source": "ui/journey-chart-navigation.ts",
+      "sourceSha256": "b56415647ae53a18d8acd5108eaa6d62753ddae73c1b212a08165272d6dcf5a3"
+    },
+    {
+      "target": "src/vendor/maple/ui/journey-chart-presentation.js",
+      "sha256": "43372910d355b72a5aeacc83fb2cdb7836f6642c4bfc3187d7d938199e46e389",
+      "source": "ui/journey-chart-presentation.ts",
+      "sourceSha256": "227efbbdc725eb460e4e699ebe0666d3cd6cd4728debfdfc9cac4fb728a5c124"
+    },
+    {
+      "target": "src/vendor/maple/core/live-insights.js",
+      "sha256": "5fe10e7cfc50e98e1d63c9779ecc3348cb64b7d72998780e52d585c85f031eed",
+      "source": "core/live-insights.ts",
+      "sourceSha256": "eccacf1ad9b37bb40718979819efe06a2dc015261a2d2da37eeb1c180d0766a8"
+    },
+    {
+      "target": "src/vendor/maple/core/performance-settings.js",
+      "sha256": "7f5cfeb07fd4664fbb6a0e7c494f72784a21a702b239a59a36aa868254dd349e",
+      "source": "core/performance-settings.ts",
+      "sourceSha256": "b9731be14992a23861bc6e1b30475bb4db37ec1f2fd93b0a0bf9b54713c1e134"
+    },
+    {
+      "target": "src/vendor/paddleocr/index.mjs",
+      "sha256": "632041ab1c42d9458dbdb5eb34607baa46e8ca1ec0c8b6944cd4a14e1d2b31cd",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/vendor/maple/services/ocr-engine.js",
+      "sha256": "f5004fc92f51f6bed77b42373f08d2f94a06555e141c41b747a71228d98d07fb",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/vision/ocr.worker.js",
+      "sha256": "2c0b628c03b83a3d55215249957fca2955a69b1e52f9995555db32019683d4c4",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/vision/worker.ts",
+      "sha256": "7da55e7ce14d2c7d256fcf6f6ca7f59d4e75fd47a92b4c97bac45fdb3c5fd9e8",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/vision/maple-engine.js",
+      "sha256": "9315caeb914b527f3844d9e0acf4c81c33123a1e90aed2d4db1cd3ab1ae74fae",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/services/buff-playback.ts",
+      "sha256": "576936a997167418067a97e445aef39011a14e7c1e251adc069eb1de4ae4e142",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/vendor/maple/services/performance-diagnostics.js",
+      "sha256": "59cd9a0d6a8ea28c8e37d319a18fb7a6b5aad0781b882be13005c1ec72b66d8b",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/vendor/maple/services/ocr-resource-manifest.js",
+      "sha256": "894b60ed639ae1b7755bbad255b68b0c29118eb41e6042dbb34f5d66db3f0ee5",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/vendor/maple/services/debug-capture.js",
+      "sha256": "2512d9e6265c3553c462132574859f84af41bd47d0687202364199acf99683cc",
+      "hostAdapter": true
+    },
+    {
+      "target": "src/vendor/maple/presets/mxdc/layout-worker-client.js",
+      "sha256": "84d130d114bdfee1d12d92fdae8c1af7f8306e278094068d81b2b361ced1b2ac",
+      "hostAdapter": true
+    },
+    {
+      "target": "public/models/detection.tar",
+      "sha256": "ff6ab415b0a6e0c488550f2fb5d5046f1719848df220b2dc21b56402a65bc05d",
+      "hostAdapter": false
+    },
+    {
+      "target": "public/models/recognition.tar",
+      "sha256": "d267ab077a44a0eedb1ea8f8c542d263f211de8e9d7a029bf9fcfff7e5a88fb1",
+      "hostAdapter": false
+    },
+    {
+      "target": "public/templates/lie-detector.png",
+      "sha256": "fc326468518a1e7310711ada4d788a9b282e6d620a355c12d608d58776ad3410",
+      "hostAdapter": false
+    },
+    {
+      "target": "src/services/maple-pickup-catalog.js",
+      "source": "services/pickup-catalog.ts",
+      "hostAdapter": true,
+      "sha256": "405931cc307848bd99c371cf702cabfe426368bf2cf43f179b20a2301cd2cb7e",
+      "sourceSha256": "5afc2b1029021258e148e678556652133806b38c297ad0aae2f8e1156994c848"
+    },
+    {
+      "target": "src/services/pickup-data.ts",
+      "source": "services/pickup-catalog.ts",
+      "hostAdapter": true,
+      "sha256": "1ec7d8b59df0bd402cffc951353c5310125fb1b2a50cc2246d5c9761ae05c802",
+      "sourceSha256": "5afc2b1029021258e148e678556652133806b38c297ad0aae2f8e1156994c848"
+    },
+    {
+      "target": "src/services/catalog.ts",
+      "source": "buffs/images.ts",
+      "hostAdapter": true,
+      "sha256": "260c017b6b983fd82b06ec4386db8f02a7accfd9ab706cd22015e55a466b4b12",
+      "sourceSha256": "ba1a88f586ad438d6646573bf0567c8687a402b4b3d49f44c4bc4ecc5fe42e72"
+    },
+    {
+      "target": "src/vision/maple-consumables.js",
+      "source": "consumables/monitor.ts",
+      "hostAdapter": true,
+      "sha256": "832b4fd619c9297a814636ec11ba6962977be631e246f4cb474d8290cd4bbd0f",
+      "sourceSha256": "06f2fb97e39acec3eb7ca3b9747788f8166423b43cf1113977282d3eb936c41d"
+    },
+    {
+      "target": "src/vision/maple-pickups.js",
+      "source": "pickups/monitor.ts",
+      "hostAdapter": true,
+      "sha256": "b2ba59ae74ec6eb63297b78fc61ea6722c8990b64f7020143b02459ddda26d77",
+      "sourceSha256": "170581881c437e5c3526b735ab8ea3214df7b3a673deab30e1606d222eda243b"
+    },
+    {
+      "target": "src/vision/maple-extras.js",
+      "source": "buffs/monitor.ts",
+      "hostAdapter": true,
+      "sha256": "74dcf0f7ce16084e4120baf13330bf609c2007f71b1989e43d605e979b8fd739",
+      "sourceSha256": "83639eb3dd789a2cb82877d6afe0c4bbbd265208c4d96b7c9032c20d507e9316"
+    },
+    {
+      "target": "src/vision/maple-chat-monitor.js",
+      "source": "chat/monitor.ts",
+      "hostAdapter": true,
+      "sha256": "37032576cf09c392be297aa2489b9ef5cd1b0c63c47e02f93c49ee8aeda6fe39",
+      "sourceSha256": "30793c99614582358cf7b1499d4d1b74d182e536eafaf60f2e89820d18cbf389"
+    },
+    {
+      "target": "src/vision/maple-journey.js",
+      "source": "components/LevelingJourney.vue",
+      "hostAdapter": true,
+      "sha256": "7a01d853b001ecd5c570a89f3a0415b210d569463819ef3b702356101bc35e0c",
+      "sourceSha256": "493227fb8fe5d1799dba466221ff6195f7ffad0f8cee5af87ed410dc884b2df4"
+    },
+    {
+      "target": "src/vision/maple-buff-rules.js",
+      "sha256": "1366be6f80a5b063f52023806397fbddfd205b844f7cf2d21b5f68bc9fdd6f30",
+      "sources": [
+        {
+          "source": "buffs/types.ts",
+          "sha256": "9478233df2673103f6e40d50b652c15a34fd8825d3b9fa1d8b470bcc528cd033"
+        },
+        {
+          "source": "buffs/reminders.ts",
+          "sha256": "840489b0b40d7593333072f615497df268e8f5811d9188af581cfdb1ab0ee678"
+        },
+        {
+          "source": "buffs/manual-timer.ts",
+          "sha256": "da4b844752231fc8c90a5a04547e8e8a412a1758c97dd0e06c53dc08568114d2"
+        }
+      ]
+    },
+    {
+      "target": "src/services/maple-buff-speech.js",
+      "sha256": "c727a26f8e7fac82d64945e858136df54042b900aac57917785c841fcf81f923",
+      "sources": [
+        {
+          "source": "buffs/types.ts",
+          "sha256": "9478233df2673103f6e40d50b652c15a34fd8825d3b9fa1d8b470bcc528cd033"
+        },
+        {
+          "source": "buffs/reminders.ts",
+          "sha256": "840489b0b40d7593333072f615497df268e8f5811d9188af581cfdb1ab0ee678"
+        },
+        {
+          "source": "buffs/system-voices.ts",
+          "sha256": "0a18fc823655d83af7384a42a07dcc6e74f376703691e226cdac69acfdeb6867"
+        },
+        {
+          "source": "buffs/speech-text.ts",
+          "sha256": "ff28f21de80df76e81c7a91fd70fa0a911834736b1192bd9945af9d208cb4bda"
+        },
+        {
+          "source": "i18n/buffs.ts",
+          "sha256": "5d706f33b940615df8457e37edec24abf682e560c3fb227a4de9e79d357ff2ef"
+        }
+      ]
+    },
+    {
+      "target": "src/components/MapCard.original.css",
+      "sha256": "21180c60bf66a209b49d0e4ef46caba61b1246f73f149a41eb86914b21d1150a",
+      "source": "https://fj.need.run/assets/DashboardPanel-BM4D2-PJ.css",
+      "sourceSha256": "6eeef3b63c1ca6e3c6fade69f7a05c6dd3ed4366ca9b594357dd7829c737902f"
+    },
+    {
+      "target": "src/components/MapDossier.original.css",
+      "sha256": "568ad6055d0255324bca5f1d18bc6b30986dc82a62d61d37163fb8990cd1557c",
+      "source": "https://fj.need.run/assets/rank-CR3ImnGG.css",
+      "sourceSha256": "171bcd4c34ba1c211a3154aeaa92096a2ac366fa196fd0f89de192a2cb3bcbf7"
+    },
+    {
+      "target": "src/components/ConsumableStrip.original.css",
+      "sha256": "b4c429d643fd71b31db64906557d1bd4b7ca4bb8439da8854687dc57b8eab659",
+      "source": "components/ConsumablePanel.vue",
+      "sourceSha256": "59e5a14819636a5ce6f94daf48d8b280223bf691649d2c31d5ea720142b48f20"
+    },
+    {
+      "target": "src/domain/maple-loot.js",
+      "sha256": "dfbd453d09c02a6a1c8f4b01f1c2f59f84e38309a47984b60ecae81ae873d16d",
+      "source": "ui/session-items.ts",
+      "sourceSha256": "61f4aaaac752361cc875a08bce78184d32d6a245b1be8c528bb3c8e189623b77"
+    },
+    {
+      "target": "src/components/PickupCard.original.css",
+      "sha256": "55c9a89b2f05351eb10cebfcaec4442c1c44930631291f19cc7d0f1030886a41",
+      "sources": [
+        {
+          "source": ".reference/source/components/PickupStats.vue",
+          "sha256": "daee999701b02c4195f4f7264cbcf2b128183c8925129cdefa9d6de4340a22b2"
+        },
+        {
+          "source": ".reference/source/components/LootTable.vue",
+          "sha256": "c5d4e05315d301724c289aa1b4d9ff1ab2a899f303985d14703dc83f36c8ed13"
+        },
+        {
+          "source": ".reference/styles/255e5520a65af2cf.css",
+          "sha256": "435260d0996fb28111b42fe2f65ec065f21fc8db2e37312580865ab970e0bf66"
+        }
+      ]
+    },
+    {
+      "target": "public/images/chat-megaphone.png",
+      "source": "https://fj.need.run/stream-assets/chat-megaphone.png",
+      "sha256": "eca88cb62e1ba3c29a25bca547d8b497fef417ab69b44441c63e0d82241b1a32"
+    },
+    {
+      "target": "public/images/map.png",
+      "source": "https://maplestory.io/api/GMS/214/item/2030000/icon",
+      "sha256": "bee3de8bd3742ee0aa8f257f5735198d8829c8092b33fdcb47eba9ab579c2b8f"
+    }
+  ]
+}

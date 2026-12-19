@@ -1,0 +1,40 @@
+.metrics-grid>.metric-card{min-height:256px;height:auto}
+.experience-card{overflow:visible}
+.experience-card .metric-title{min-width:0;flex:1}
+.experience-card .metric-title>div{min-width:0}
+.player-identity{display:flex;align-items:center;gap:6px;font-size:16px;line-height:22px;font-weight:720;white-space:nowrap;margin-top:3px}
+.identity-separator{color:#89958e;font-weight:500}
+.identity-job{overflow:hidden;text-overflow:ellipsis;color:#66736f}
+.experience-rate-summary{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:end;gap:12px;margin-top:8px;font-variant-numeric:tabular-nums}
+.experience-rate-label{display:flex;align-items:center;gap:5px;min-height:16px;color:#89958e;font-size:11px;font-weight:650}
+.experience-reading-status{color:#a17a31;font-size:10px;font-weight:500}
+.experience-rate-value{display:block;margin-top:4px;font-size:24px;line-height:30px;font-weight:720}
+.experience-rate-value small{font-size:12px;font-weight:500}
+.experience-live{text-align:right;color:#66736f}
+.experience-live>span{display:block;font-size:11px}
+.experience-live strong{font-size:19px;font-weight:650;line-height:28px}
+.experience-live small{font-size:11px;font-weight:500}
+.experience-chart{height:64px;margin-top:6px;flex:none;min-width:0}
+.experience-progress-heading{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:6px;color:#456f52;font-size:11px;font-variant-numeric:tabular-nums}
+.experience-progress-heading>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.experience-progress-heading b{font-weight:500}
+.experience-progress-heading strong{font-size:12px}
+.experience-progress-heading small{font-size:inherit}
+.experience-progress .ant-progress{display:block;line-height:1;margin:3px 0 8px}
+.experience-insights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:auto 0 0;padding-top:6px;border-top:1px solid #e6eae8}
+.experience-insights dt{font-size:11px;color:#89958e;line-height:1.35}
+.experience-insights dd{margin:0;font-size:15px;line-height:22px;font-weight:650}
+.experience-gained{display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.experience-gained dd{color:#456f52}
+.experience-card.is-preview .experience-progress{flex:1;padding:16px 0 12px}
+.experience-preview-label{color:#66736f;font-size:12px;font-weight:600;margin-bottom:6px}
+.is-preview .experience-progress-heading{margin:0;min-height:32px}
+.is-preview .experience-progress-heading b{font-size:22px;font-weight:720}
+.is-preview .experience-progress-heading small{font-size:12px;color:#66736f;font-weight:550}
+.is-preview .experience-progress-heading strong{font-size:20px;font-weight:720}
+.is-preview .experience-progress .ant-progress{margin:8px 0 0}
+.experience-remaining{display:flex;justify-content:space-between;margin-top:10px;color:#89958e;font-size:11px}
+.experience-remaining strong{font-weight:650;color:#66736f}
+.experience-preview-hint{display:flex;align-items:flex-start;gap:8px;margin:auto 0 0;padding-top:12px;border-top:1px solid #e6eae8;color:#66736f;font-size:11px;line-height:1.5}
+.experience-preview-hint svg{flex:none;color:#89958e;margin-top:2px}
+@media(max-width:760px){.metric-card.experience-card{height:auto;min-height:268px}.player-identity{font-size:14px}}

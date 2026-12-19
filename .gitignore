@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-validation/
+.tools/
+.vite/
+*.log
+.env.local
+.env
+*.tsbuildinfo
+.DS_Store
+validation-output/
+tests/fixtures/sequences/*.png
+public/runtime/
+.reference/

@@ -1,0 +1,2465 @@
+{
+  "createdAt": "2026-12-18T20:53:58.343Z",
+  "sequence": {
+    "name": "pickups",
+    "source": "2026-12-16_23-56-40.avi",
+    "sourceStartMs": 75000,
+    "frames": [
+      {
+        "file": "pickups-000.png",
+        "offsetMs": 0,
+        "sha256": "8f9d980ce627d015b926a4119147f71ee96bc11e1eafc672867f28d584e1bb1e"
+      },
+      {
+        "file": "pickups-001.png",
+        "offsetMs": 250,
+        "sha256": "c7f1c2022db60429ed55f2035abdd5ce0f8e65707fbbb3430836e0c3b8ad6072"
+      },
+      {
+        "file": "pickups-002.png",
+        "offsetMs": 500,
+        "sha256": "a96d94ce3676b0ffc653a75e478518568741783c49c6a52c1dd89dcc96e505eb"
+      },
+      {
+        "file": "pickups-003.png",
+        "offsetMs": 750,
+        "sha256": "739785d8a50cf444cf1d673942e4e7f263a0ac6304b1f0a461f0d7264ccb5f65"
+      },
+      {
+        "file": "pickups-004.png",
+        "offsetMs": 1000,
+        "sha256": "7ea34b93b6afbec4318020a364a240f894da0017fbc99a1db6e3db94f77a142b"
+      },
+      {
+        "file": "pickups-005.png",
+        "offsetMs": 1250,
+        "sha256": "503b96aeca81bfb9f9ce11b9e83cf9e0ba14414b43f2a4877daaf40b17ae6186"
+      },
+      {
+        "file": "pickups-006.png",
+        "offsetMs": 1500,
+        "sha256": "ec39df5ae6c3a498b25c23468010b9c5de80a1245ca7dcc182569a38ab72bbb6"
+      },
+      {
+        "file": "pickups-007.png",
+        "offsetMs": 1750,
+        "sha256": "c704fb4a7a0fa4772d7fccfc34dd83d21c7120c14c64325ade63814bdda36be6"
+      },
+      {
+        "file": "pickups-008.png",
+        "offsetMs": 2000,
+        "sha256": "1502d71b2a62d5f1e348136656b3d0c83e04c876aa70bdb589361a402b5ea1b4"
+      },
+      {
+        "file": "pickups-009.png",
+        "offsetMs": 2250,
+        "sha256": "5e9f6cfddf79a6c62229b3fef9dad6130904258f85fa9e78d81d5bb1d1a08ce5"
+      },
+      {
+        "file": "pickups-010.png",
+        "offsetMs": 2500,
+        "sha256": "609ff5e6af10a7f888498227a72a3bb912d8603fe03a38578e40c924deff0d08"
+      },
+      {
+        "file": "pickups-011.png",
+        "offsetMs": 2750,
+        "sha256": "354fe32b136edb71177ac88f392f7711857f48ee1560694616d07f975923dcf2"
+      },
+      {
+        "file": "pickups-012.png",
+        "offsetMs": 3000,
+        "sha256": "9b7d8305ec785e60c5807331327ca5b90850eb1a0db6de24482d480899fa88c2"
+      },
+      {
+        "file": "pickups-013.png",
+        "offsetMs": 3250,
+        "sha256": "7d3f83ced561d8e31def299be34d40bddce3485378ddc669108826a9debb805e"
+      },
+      {
+        "file": "pickups-014.png",
+        "offsetMs": 3500,
+        "sha256": "cd53ba14b9a3f26a80eb0213a4654c15d671918d346f63fc8498d1664f56c78d"
+      },
+      {
+        "file": "pickups-015.png",
+        "offsetMs": 3750,
+        "sha256": "3fbd2f203f665389413401cbae507e11594a26420e3a5467a7a544259e9876cd"
+      },
+      {
+        "file": "pickups-016.png",
+        "offsetMs": 4000,
+        "sha256": "b5c6cd37bb63885c9795ded658bb7774f1cfcd41103250502745222751f1161c"
+      },
+      {
+        "file": "pickups-017.png",
+        "offsetMs": 4250,
+        "sha256": "0dee53963df136111353c9fd9a83421dec321810953f43ca7b6f96aaee12a773"
+      },
+      {
+        "file": "pickups-018.png",
+        "offsetMs": 4500,
+        "sha256": "92c9a184c3b0f7b801b78c79fa5a68f35beea455c4bf71a05bb1377b49e9154f"
+      },
+      {
+        "file": "pickups-019.png",
+        "offsetMs": 4750,
+        "sha256": "76e211cc85b6a45518cb0166df2420a27b8fd664b007c0051a7bca516a2ee100"
+      },
+      {
+        "file": "pickups-020.png",
+        "offsetMs": 5000,
+        "sha256": "47338c6b56761f6248e4c82e92c9f3506a26266b4a951b71e1d62ba77684e2d8"
+      },
+      {
+        "file": "pickups-021.png",
+        "offsetMs": 5250,
+        "sha256": "a264db261a1e22c36ec3985e9f96e839c1417436880e9f1aa444df88591aaa9c"
+      },
+      {
+        "file": "pickups-022.png",
+        "offsetMs": 5500,
+        "sha256": "e61c7157becb579f2d111cd2408a462fa9a74cc9d0f61b98bfe0708c529e7764"
+      },
+      {
+        "file": "pickups-023.png",
+        "offsetMs": 5750,
+        "sha256": "333decf60038ca95fb18c04d331e02b6d2d7961337596bb34ea28f1c97629c78"
+      },
+      {
+        "file": "pickups-024.png",
+        "offsetMs": 6000,
+        "sha256": "26204815303967ec165100b8ad2dc250384317e3e5851af5e09430c3d1f616e2"
+      },
+      {
+        "file": "pickups-025.png",
+        "offsetMs": 6250,
+        "sha256": "a4335cdd27885ae2ad32caa9b9367c1f304f4f85c13388a5ff1fd1efa5efa7b9"
+      },
+      {
+        "file": "pickups-026.png",
+        "offsetMs": 6500,
+        "sha256": "ddc7c1e705be227e3caaa6ee61567282014258a528cd96fa12be55797fd3b48a"
+      },
+      {
+        "file": "pickups-027.png",
+        "offsetMs": 6750,
+        "sha256": "2508a6c51ca6942df275e44d3f3c8eda48f19b7e2a101c71858f9708bb65eb41"
+      },
+      {
+        "file": "pickups-028.png",
+        "offsetMs": 7000,
+        "sha256": "7ce288d7cf18bef469b8b9029de9a9ca1eedd19c9198498dba467d17f821e701"
+      },
+      {
+        "file": "pickups-029.png",
+        "offsetMs": 7250,
+        "sha256": "0460f1e6105ab797866d3ad4e7854f467cda43020079640b02250ddf364c9a28"
+      },
+      {
+        "file": "pickups-030.png",
+        "offsetMs": 7500,
+        "sha256": "92bfd9c2c94a230e0ab01a6f7aede873ef51c9f44c93e27ef2a9b2e41149e78b"
+      },
+      {
+        "file": "pickups-031.png",
+        "offsetMs": 7750,
+        "sha256": "095636553d6f676ea18811056b6846f8634d081f10765b3bc95ca37fcac4b316"
+      },
+      {
+        "file": "pickups-032.png",
+        "offsetMs": 8000,
+        "sha256": "821d9f3b50899db89335878a9c23a4acbe06fe7844dea56c0a89e1d498b05c32"
+      },
+      {
+        "file": "pickups-033.png",
+        "offsetMs": 8250,
+        "sha256": "b03bc81ede666610d90a65f0fcade9e6287d16e0e79b2e63f37a44fa045ddb46"
+      },
+      {
+        "file": "pickups-034.png",
+        "offsetMs": 8500,
+        "sha256": "ac4372baae7f250e39d5d871c0ea7136fc44cd77b4fab3ba04949b39814734e3"
+      },
+      {
+        "file": "pickups-035.png",
+        "offsetMs": 8750,
+        "sha256": "7556d57e9b0daaed6f113afd9fb4cda399251a84109a5121d926d20c9acd1200"
+      },
+      {
+        "file": "pickups-036.png",
+        "offsetMs": 9000,
+        "sha256": "f21151e6e98c97098ac67b4bb232a4339d73d4ab439f3f60d4646254779e4e30"
+      },
+      {
+        "file": "pickups-037.png",
+        "offsetMs": 9250,
+        "sha256": "63b6603c75fe27706826b4bfea3cd4e18b5a8a561a40a2952062dae916158f18"
+      },
+      {
+        "file": "pickups-038.png",
+        "offsetMs": 9500,
+        "sha256": "2de1adfa23592abd4451152ac544b11609b4b9431ebab798ad0ed10ee5398f79"
+      },
+      {
+        "file": "pickups-039.png",
+        "offsetMs": 9750,
+        "sha256": "d8df077a11c105f2263e16e9c114dddf63f3ef0e640f0922008d0367ffa89de1"
+      },
+      {
+        "file": "pickups-040.png",
+        "offsetMs": 10000,
+        "sha256": "eb9ce9101963344d531dff78c7d63ec119a4a5aac18d925d73711c1539d6fc8e"
+      },
+      {
+        "file": "pickups-041.png",
+        "offsetMs": 10250,
+        "sha256": "f0885197ae2526efad186706b3740492c56cac63b9b8c2dd6b07eb507e91bfab"
+      },
+      {
+        "file": "pickups-042.png",
+        "offsetMs": 10500,
+        "sha256": "d5b722bc05736c27e14f759580c0126b82e58bdca3ab8754b52c0194c285be4a"
+      },
+      {
+        "file": "pickups-043.png",
+        "offsetMs": 10750,
+        "sha256": "12fa268a997f0fc65132d22f40053bce77fa68f7676f24848fc9d74315217496"
+      },
+      {
+        "file": "pickups-044.png",
+        "offsetMs": 11000,
+        "sha256": "1f83c7168ad074270686086753f30de697e5734f1c73579e8b34ed9a604fa45a"
+      },
+      {
+        "file": "pickups-045.png",
+        "offsetMs": 11250,
+        "sha256": "4c7ff4dc82ef2238dc835377c8879ff4d219748e955028abfa344a2f471c41ec"
+      },
+      {
+        "file": "pickups-046.png",
+        "offsetMs": 11500,
+        "sha256": "400e5a00615df94bcb283cafe7c0bfc6da2059dbe776e860baebbf3054222c68"
+      },
+      {
+        "file": "pickups-047.png",
+        "offsetMs": 11750,
+        "sha256": "96af4676518817de8cf1ff5326a6c64a26f8b436e92004035ad8fd2bb68260c0"
+      },
+      {
+        "file": "pickups-048.png",
+        "offsetMs": 12000,
+        "sha256": "ff5a7b82125374f54b1a2fdf5a75a8191eaa97efc3125ce5abc4f6341101c047"
+      },
+      {
+        "file": "pickups-049.png",
+        "offsetMs": 12250,
+        "sha256": "b06a4f6bf33baf33d380edaf1be4ac8841e517cea02f2b8c41182d30791d066d"
+      },
+      {
+        "file": "pickups-050.png",
+        "offsetMs": 12500,
+        "sha256": "7c42152c29bab62a5973735f1f9a859d77a4e0ddc41160cd5ac53c2322523a44"
+      },
+      {
+        "file": "pickups-051.png",
+        "offsetMs": 12750,
+        "sha256": "84c5989d949336f2bb47f98281de63fa613c0a773dfccbc67c734f1d66393e81"
+      },
+      {
+        "file": "pickups-052.png",
+        "offsetMs": 13000,
+        "sha256": "73d754f5ceedbc9158c8897601b50175e62ed56a6f33b0101d3a7f354b1ecef2"
+      },
+      {
+        "file": "pickups-053.png",
+        "offsetMs": 13250,
+        "sha256": "c14accd8d57d7d9562a624efcdd89ff3b62566a3a5207ecf8868a9af17a49c08"
+      },
+      {
+        "file": "pickups-054.png",
+        "offsetMs": 13500,
+        "sha256": "5880c2f1c8537b8eb1850607988f3397a47fab3077cfac9ec7b922f4b2c11981"
+      },
+      {
+        "file": "pickups-055.png",
+        "offsetMs": 13750,
+        "sha256": "ff2999187a489df722504296c89843a75e6c1eeadb993e3ff376cb18084c8a71"
+      },
+      {
+        "file": "pickups-056.png",
+        "offsetMs": 14000,
+        "sha256": "d846076f943f4289991bd37cf0fff0ed74ab9434f8025eb95c0e3941ccaad70a"
+      },
+      {
+        "file": "pickups-057.png",
+        "offsetMs": 14250,
+        "sha256": "3ace6eabe144a7b6de614bb85a7381c282353f0b5d5c19b3cca7d28ddffe36c8"
+      },
+      {
+        "file": "pickups-058.png",
+        "offsetMs": 14500,
+        "sha256": "902a88c49a750849a63e5ca1218fcead34fee4963aea21e7b3cad21ac77335fd"
+      },
+      {
+        "file": "pickups-059.png",
+        "offsetMs": 14750,
+        "sha256": "f02dd3ea45b62e510ac413766431211a6e78a54f3c023c25a48e70550d2525da"
+      },
+      {
+        "file": "pickups-060.png",
+        "offsetMs": 15000,
+        "sha256": "529df4a8d461d0523caa9c88f63ac0a38c621236eda4f818a17192f90179f960"
+      },
+      {
+        "file": "pickups-061.png",
+        "offsetMs": 15250,
+        "sha256": "9e81fd2bd02c6fbc5bdaa96332899bd17bfd0469e136b413b26ce1af3f47b1d8"
+      },
+      {
+        "file": "pickups-062.png",
+        "offsetMs": 15500,
+        "sha256": "8ccdb5260498e7b6c4a1542fea1019da390735e161529642600e7bbf45a5ef9c"
+      },
+      {
+        "file": "pickups-063.png",
+        "offsetMs": 15750,
+        "sha256": "c19630b8b304ffc044178d63a6c337230a36542e7abecd16f6a66a0624f55920"
+      },
+      {
+        "file": "pickups-064.png",
+        "offsetMs": 16000,
+        "sha256": "c9fad8f29d4a958153391f749edbfe340b22fb62a75f0877922ac52d83f03577"
+      },
+      {
+        "file": "pickups-065.png",
+        "offsetMs": 16250,
+        "sha256": "2cb91aa5c342cf0d235a1501a65fe3a35d95301a78b02c12844e14ab30c294fe"
+      },
+      {
+        "file": "pickups-066.png",
+        "offsetMs": 16500,
+        "sha256": "c7a5e16ea88fe7b18ee6969a557903d6f477295b07f30aecf52f56ea28ddbd31"
+      },
+      {
+        "file": "pickups-067.png",
+        "offsetMs": 16750,
+        "sha256": "2f24c381ec320311a795f4dab79d1004e3af212f1d3ac5e7c3be40efb5e9cf62"
+      },
+      {
+        "file": "pickups-068.png",
+        "offsetMs": 17000,
+        "sha256": "726f1dfaa5b84cd3ad5437fee3ffbb64bec23ba73f0dec2c015b5d0aebeed2d8"
+      },
+      {
+        "file": "pickups-069.png",
+        "offsetMs": 17250,
+        "sha256": "7c9013cfdef92cdb4af3c9f35a6e26d12ebba58562c54b75fe61610b13a6da44"
+      },
+      {
+        "file": "pickups-070.png",
+        "offsetMs": 17500,
+        "sha256": "56f1aa50d6926719c80a63fa6af444115f1d7bc30205bb945ccea0b313c141fd"
+      },
+      {
+        "file": "pickups-071.png",
+        "offsetMs": 17750,
+        "sha256": "a7e10adf803b7d6b2054f9928290d466590142b6137cc267560b75a681e192c7"
+      },
+      {
+        "file": "pickups-072.png",
+        "offsetMs": 18000,
+        "sha256": "f687af3c1973b97361308bb69bbdab177722e15c8cda994e17a75df035690c1d"
+      },
+      {
+        "file": "pickups-073.png",
+        "offsetMs": 18250,
+        "sha256": "f9bf6562eb7238325f2d9223eba212b085ad8af8668419f1cec535eec9614e22"
+      },
+      {
+        "file": "pickups-074.png",
+        "offsetMs": 18500,
+        "sha256": "b636edac542e3e0dd07def993ce4c12492bc8eb64c98f1b7a823508dd906de86"
+      },
+      {
+        "file": "pickups-075.png",
+        "offsetMs": 18750,
+        "sha256": "a7ba1285a9107690e140dbdde52ffc089cfa7783b18386b38a9222474ff6311b"
+      },
+      {
+        "file": "pickups-076.png",
+        "offsetMs": 19000,
+        "sha256": "705d8f212c66affd3b6d373b81e845f9f1652a669cfcc2939c0b0f2273cc9bc5"
+      },
+      {
+        "file": "pickups-077.png",
+        "offsetMs": 19250,
+        "sha256": "4f19a9531383cc6e51466a11bea3cd1187ffd8a20db3013b7eec362118282788"
+      },
+      {
+        "file": "pickups-078.png",
+        "offsetMs": 19500,
+        "sha256": "e513b9ad8634413d7e6e04043dbf99c21e364e2b5712b3aaf3543f7edecb1a9e"
+      },
+      {
+        "file": "pickups-079.png",
+        "offsetMs": 19750,
+        "sha256": "f3e7c1134628ce6e19a251b6ba2abee20bb92b22f5a8e1bb0f5df551e4aa6a87"
+      },
+      {
+        "file": "pickups-080.png",
+        "offsetMs": 20000,
+        "sha256": "3a754179e20a9ed73450f3850942cc3f0bf4d799cc070a011a670037472ae2b0"
+      },
+      {
+        "file": "pickups-081.png",
+        "offsetMs": 20250,
+        "sha256": "5f6e34efd03f5cd5477e4aa8c5b393a5e5a1c245b3246934821d7538754bd0ef"
+      },
+      {
+        "file": "pickups-082.png",
+        "offsetMs": 20500,
+        "sha256": "8d7cc0fa2efb4040c8b4020c83401b2def0aebe6a72ec4e7940c507fd9a6f751"
+      },
+      {
+        "file": "pickups-083.png",
+        "offsetMs": 20750,
+        "sha256": "4a0994eb76ffc36452b7dffbbb158643237bd84cc66eda1926d316f90bed7c52"
+      },
+      {
+        "file": "pickups-084.png",
+        "offsetMs": 21000,
+        "sha256": "a2c60a738735de156bd19cf253f330bcee96817426131fefa6546715ad05f9e9"
+      },
+      {
+        "file": "pickups-085.png",
+        "offsetMs": 21250,
+        "sha256": "796ca41fda95ef363b421420181edfe8211e374ee9003aab22e67b3584972e12"
+      },
+      {
+        "file": "pickups-086.png",
+        "offsetMs": 21500,
+        "sha256": "df4a39cdf4d94a4265f75586ef344a5cc054dcbb22aef584741e1a63edfbb155"
+      },
+      {
+        "file": "pickups-087.png",
+        "offsetMs": 21750,
+        "sha256": "8ae17045ff616ed083dbbb49142506985baf38fb5792a305a158479110466d76"
+      },
+      {
+        "file": "pickups-088.png",
+        "offsetMs": 22000,
+        "sha256": "0845fe567d7ce58a77f084120ce5546f84425f18fec9903d09a63d8a39a1bb34"
+      },
+      {
+        "file": "pickups-089.png",
+        "offsetMs": 22250,
+        "sha256": "82f51d5a699e2d87fae84740733658902c5cdebe8723870a961af7f54d9132b8"
+      },
+      {
+        "file": "pickups-090.png",
+        "offsetMs": 22500,
+        "sha256": "266d8c1723c01c305ef6f2dba8c754078291573e667f5cc44a2636d121f88713"
+      },
+      {
+        "file": "pickups-091.png",
+        "offsetMs": 22750,
+        "sha256": "27a1202ea08fd40b2ead4f6bf0492b6131c9c921d87151fc1de4b656725eb740"
+      },
+      {
+        "file": "pickups-092.png",
+        "offsetMs": 23000,
+        "sha256": "b98fba4c918c0a137b66b477879ca5b120c40949b5627aeaf611dcef1d4080b4"
+      },
+      {
+        "file": "pickups-093.png",
+        "offsetMs": 23250,
+        "sha256": "b8ab04c894f87de2a7f259d24d06c67dfcb3a5584dc7c891e20ad8dc15c720ab"
+      },
+      {
+        "file": "pickups-094.png",
+        "offsetMs": 23500,
+        "sha256": "ae8e34ebea677b159b61b400bb52878410d3c25c7e8e7e8b2a49fa0595a1f750"
+      },
+      {
+        "file": "pickups-095.png",
+        "offsetMs": 23750,
+        "sha256": "fd7db27e85a9cb7c00c22dc236abc7f7cb85942875b61e4e5d68e86954e59f06"
+      },
+      {
+        "file": "pickups-096.png",
+        "offsetMs": 24000,
+        "sha256": "3ee950cf57b2c431102ec280a7df8a868846f5bc6ef145085de1c20e70930ebc"
+      },
+      {
+        "file": "pickups-097.png",
+        "offsetMs": 24250,
+        "sha256": "1fccb6edefb1fe29582463d391087534a08e50e25e1541a226036fa93d3d4d63"
+      },
+      {
+        "file": "pickups-098.png",
+        "offsetMs": 24500,
+        "sha256": "bd4b9a44e9ad0f0b158022a7ac1e748453b782d92451aa5d57127866c4382fc8"
+      },
+      {
+        "file": "pickups-099.png",
+        "offsetMs": 24750,
+        "sha256": "6f8f02797becdc6388cb147a52029a042dc4e30d66911cc11f0ad5edce2aca34"
+      }
+    ]
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "at": 0,
+      "durationMs": 34,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "loot": {
+        "version": 1,
+        "acceptedCount": 0,
+        "initialized": false,
+        "mesos": 0,
+        "items": [],
+        "gaps": [],
+        "recent": []
+      }
+    },
+    {
+      "frame": 1,
+      "at": 250,
+      "durationMs": 16,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 2,
+      "at": 500,
+      "durationMs": 9,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 3,
+      "at": 750,
+      "durationMs": 37,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "loot": {
+        "version": 1,
+        "acceptedCount": 0,
+        "initialized": false,
+        "mesos": 0,
+        "items": [],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627239972,
+            "endedAt": 1797627240665
+          }
+        ],
+        "recent": []
+      }
+    },
+    {
+      "frame": 4,
+      "at": 1000,
+      "durationMs": 48,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "loot": {
+        "version": 1,
+        "acceptedCount": 0,
+        "initialized": true,
+        "mesos": 0,
+        "items": [],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627239972,
+            "endedAt": 1797627240665
+          }
+        ],
+        "recent": []
+      }
+    },
+    {
+      "frame": 5,
+      "at": 1250,
+      "durationMs": 14,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 6,
+      "at": 1500,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 7,
+      "at": 1750,
+      "durationMs": 16,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 8,
+      "at": 2000,
+      "durationMs": 15,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 9,
+      "at": 2250,
+      "durationMs": 13,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 10,
+      "at": 2500,
+      "durationMs": 9,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 11,
+      "at": 2750,
+      "durationMs": 17,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 12,
+      "at": 3000,
+      "durationMs": 28,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 13,
+      "at": 3250,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 14,
+      "at": 3500,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 15,
+      "at": 3750,
+      "durationMs": 11,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 16,
+      "at": 4000,
+      "durationMs": 12,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 17,
+      "at": 4250,
+      "durationMs": 9,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 18,
+      "at": 4500,
+      "durationMs": 15,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 19,
+      "at": 4750,
+      "durationMs": 11,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 20,
+      "at": 5000,
+      "durationMs": 21,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 21,
+      "at": 5250,
+      "durationMs": 9,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 22,
+      "at": 5500,
+      "durationMs": 11,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 23,
+      "at": 5750,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 24,
+      "at": 6000,
+      "durationMs": 31,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 25,
+      "at": 6250,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 26,
+      "at": 6500,
+      "durationMs": 14,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 27,
+      "at": 6750,
+      "durationMs": 31,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 28,
+      "at": 7000,
+      "durationMs": 22,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 29,
+      "at": 7250,
+      "durationMs": 16,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 30,
+      "at": 7500,
+      "durationMs": 13,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 31,
+      "at": 7750,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 32,
+      "at": 8000,
+      "durationMs": 13,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 33,
+      "at": 8250,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 34,
+      "at": 8500,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 35,
+      "at": 8750,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 36,
+      "at": 9000,
+      "durationMs": 24,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 37,
+      "at": 9250,
+      "durationMs": 12,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 38,
+      "at": 9500,
+      "durationMs": 18,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 39,
+      "at": 9750,
+      "durationMs": 23,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 40,
+      "at": 10000,
+      "durationMs": 19,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 41,
+      "at": 10250,
+      "durationMs": 14,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 42,
+      "at": 10500,
+      "durationMs": 16,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 43,
+      "at": 10750,
+      "durationMs": 24,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 44,
+      "at": 11000,
+      "durationMs": 22,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 45,
+      "at": 11250,
+      "durationMs": 20,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 46,
+      "at": 11500,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 47,
+      "at": 11750,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 48,
+      "at": 12000,
+      "durationMs": 13,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 49,
+      "at": 12250,
+      "durationMs": 13,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 50,
+      "at": 12500,
+      "durationMs": 29,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 51,
+      "at": 12750,
+      "durationMs": 18,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 52,
+      "at": 13000,
+      "durationMs": 29,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 53,
+      "at": 13250,
+      "durationMs": 12,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 54,
+      "at": 13500,
+      "durationMs": 12,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 55,
+      "at": 13750,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 56,
+      "at": 14000,
+      "durationMs": 15,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 57,
+      "at": 14250,
+      "durationMs": 12,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 58,
+      "at": 14500,
+      "durationMs": 13,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。",
+      "loot": {
+        "version": 1,
+        "acceptedCount": 1,
+        "initialized": true,
+        "mesos": 61,
+        "items": [],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627239972,
+            "endedAt": 1797627240665
+          }
+        ],
+        "recent": [
+          {
+            "kind": "mesos",
+            "amount": 61,
+            "sequence": 2,
+            "capturedAt": 1797627252165
+          }
+        ]
+      }
+    },
+    {
+      "frame": 59,
+      "at": 14750,
+      "durationMs": 11,
+      "exp": {
+        "current": 67095,
+        "percent": 13.15,
+        "total": 510228
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。",
+      "loot": {
+        "version": 1,
+        "acceptedCount": 2,
+        "initialized": true,
+        "mesos": 106,
+        "items": [],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627239972,
+            "endedAt": 1797627240665
+          }
+        ],
+        "recent": [
+          {
+            "kind": "mesos",
+            "amount": 45,
+            "sequence": 4,
+            "capturedAt": 1797627254415
+          },
+          {
+            "kind": "mesos",
+            "amount": 61,
+            "sequence": 2,
+            "capturedAt": 1797627252165
+          }
+        ]
+      }
+    },
+    {
+      "frame": 60,
+      "at": 15000,
+      "durationMs": 14,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 61,
+      "at": 15250,
+      "durationMs": 12,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 62,
+      "at": 15500,
+      "durationMs": 15,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。",
+      "loot": {
+        "version": 1,
+        "acceptedCount": 3,
+        "initialized": true,
+        "mesos": 161,
+        "items": [],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627239972,
+            "endedAt": 1797627240665
+          }
+        ],
+        "recent": [
+          {
+            "kind": "mesos",
+            "amount": 55,
+            "sequence": 7,
+            "capturedAt": 1797627255165
+          },
+          {
+            "kind": "mesos",
+            "amount": 45,
+            "sequence": 4,
+            "capturedAt": 1797627254415
+          },
+          {
+            "kind": "mesos",
+            "amount": 61,
+            "sequence": 2,
+            "capturedAt": 1797627252165
+          }
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "at": 15750,
+      "durationMs": 11,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 64,
+      "at": 16000,
+      "durationMs": 12,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 65,
+      "at": 16250,
+      "durationMs": 10,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 66,
+      "at": 16500,
+      "durationMs": 19,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 67,
+      "at": 16750,
+      "durationMs": 33,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 68,
+      "at": 17000,
+      "durationMs": 16,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 69,
+      "at": 17250,
+      "durationMs": 13,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 70,
+      "at": 17500,
+      "durationMs": 13,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "recognitionIssue": "自动定位超时，请在识别校准中框选游戏内容区。"
+    },
+    {
+      "frame": 71,
+      "at": 17750,
+      "durationMs": 10,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "loot": {
+        "version": 1,
+        "acceptedCount": 6,
+        "initialized": true,
+        "mesos": 161,
+        "items": [
+          {
+            "firstAt": 1797627252165,
+            "firstSequence": 3,
+            "name": "野猪尖牙",
+            "truncated": false,
+            "quantity": 3,
+            "unknownQuantity": 0
+          }
+        ],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627239972,
+            "endedAt": 1797627240665
+          }
+        ],
+        "recent": [
+          {
+            "kind": "mesos",
+            "amount": 55,
+            "sequence": 7,
+            "capturedAt": 1797627255165
+          },
+          {
+            "kind": "item",
+            "name": "野猪尖牙",
+            "quantity": 1,
+            "truncated": false,
+            "sequence": 6,
+            "capturedAt": 1797627254915
+          },
+          {
+            "kind": "item",
+            "name": "野猪尖牙",
+            "quantity": 1,
+            "truncated": false,
+            "sequence": 5,
+            "capturedAt": 1797627254415
+          },
+          {
+            "kind": "mesos",
+            "amount": 45,
+            "sequence": 4,
+            "capturedAt": 1797627254415
+          },
+          {
+            "kind": "item",
+            "name": "野猪尖牙",
+            "quantity": 1,
+            "truncated": false,
+            "sequence": 3,
+            "capturedAt": 1797627252165
+          },
+          {
+            "kind": "mesos",
+            "amount": 61,
+            "sequence": 2,
+            "capturedAt": 1797627252165
+          }
+        ]
+      }
+    },
+    {
+      "frame": 72,
+      "at": 18000,
+      "durationMs": 22,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 73,
+      "at": 18250,
+      "durationMs": 10,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 74,
+      "at": 18500,
+      "durationMs": 9,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 75,
+      "at": 18750,
+      "durationMs": 9,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 76,
+      "at": 19000,
+      "durationMs": 28,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 77,
+      "at": 19250,
+      "durationMs": 10,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 78,
+      "at": 19500,
+      "durationMs": 9,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 79,
+      "at": 19750,
+      "durationMs": 9,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": null,
+      "jobName": null,
+      "loot": {
+        "version": 1,
+        "acceptedCount": 7,
+        "initialized": true,
+        "mesos": 161,
+        "items": [
+          {
+            "firstAt": 1797627252165,
+            "firstSequence": 3,
+            "name": "野猪尖牙",
+            "truncated": false,
+            "quantity": 4,
+            "unknownQuantity": 0
+          }
+        ],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627239972,
+            "endedAt": 1797627240665
+          }
+        ],
+        "recent": [
+          {
+            "kind": "item",
+            "name": "野猪尖牙",
+            "truncated": false,
+            "quantity": 1,
+            "sequence": 8,
+            "capturedAt": 1797627258665
+          },
+          {
+            "kind": "mesos",
+            "amount": 55,
+            "sequence": 7,
+            "capturedAt": 1797627255165
+          },
+          {
+            "kind": "item",
+            "name": "野猪尖牙",
+            "quantity": 1,
+            "truncated": false,
+            "sequence": 6,
+            "capturedAt": 1797627254915
+          },
+          {
+            "kind": "item",
+            "name": "野猪尖牙",
+            "quantity": 1,
+            "truncated": false,
+            "sequence": 5,
+            "capturedAt": 1797627254415
+          },
+          {
+            "kind": "mesos",
+            "amount": 45,
+            "sequence": 4,
+            "capturedAt": 1797627254415
+          },
+          {
+            "kind": "item",
+            "name": "野猪尖牙",
+            "quantity": 1,
+            "truncated": false,
+            "sequence": 3,
+            "capturedAt": 1797627252165
+          },
+          {
+            "kind": "mesos",
+            "amount": 61,
+            "sequence": 2,
+            "capturedAt": 1797627252165
+          }
+        ]
+      }
+    },
+    {
+      "frame": 80,
+      "at": 20000,
+      "durationMs": 29,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 81,
+      "at": 20250,
+      "durationMs": 24,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 82,
+      "at": 20500,
+      "durationMs": 16,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 83,
+      "at": 20750,
+      "durationMs": 17,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 84,
+      "at": 21000,
+      "durationMs": 19,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 85,
+      "at": 21250,
+      "durationMs": 10,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 86,
+      "at": 21500,
+      "durationMs": 10,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 87,
+      "at": 21750,
+      "durationMs": 14,
+      "exp": {
+        "current": 67259,
+        "percent": 13.18,
+        "total": 510311
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 88,
+      "at": 22000,
+      "durationMs": 12,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 89,
+      "at": 22250,
+      "durationMs": 9,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 90,
+      "at": 22500,
+      "durationMs": 15,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 91,
+      "at": 22750,
+      "durationMs": 9,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 92,
+      "at": 23000,
+      "durationMs": 24,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 93,
+      "at": 23250,
+      "durationMs": 9,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 94,
+      "at": 23500,
+      "durationMs": 11,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 95,
+      "at": 23750,
+      "durationMs": 10,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 96,
+      "at": 24000,
+      "durationMs": 13,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 97,
+      "at": 24250,
+      "durationMs": 11,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 98,
+      "at": 24500,
+      "durationMs": 15,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    },
+    {
+      "frame": 99,
+      "at": 24750,
+      "durationMs": 11,
+      "exp": {
+        "current": 67385,
+        "percent": 13.200000000000001,
+        "total": 510361
+      },
+      "level": 46,
+      "mapName": "野猪的领土",
+      "jobName": null
+    }
+  ],
+  "chats": [
+    {
+      "stage": "locating"
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-1",
+        "preset": "mxdc",
+        "at": 1797627240165,
+        "order": 1,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-1",
+        "preset": "mxdc",
+        "at": 1797627240165,
+        "order": 1,
+        "status": "read",
+        "type": "megaphone",
+        "text": "55x结冰平原2来个死花来个打手刷通宵",
+        "author": "陈晨橙成"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-2",
+        "preset": "mxdc",
+        "at": 1797627241665,
+        "order": 2,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-2",
+        "preset": "mxdc",
+        "at": 1797627241665,
+        "order": 2,
+        "status": "read",
+        "type": "megaphone",
+        "text": "恭喜关羽老板满级",
+        "author": "温辞月"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-3",
+        "preset": "mxdc",
+        "at": 1797627246415,
+        "order": 3,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-3",
+        "preset": "mxdc",
+        "at": 1797627246415,
+        "order": 3,
+        "status": "read",
+        "type": "unknown",
+        "text": "当毛石量携时，幼唐精贝露出癌苦的神情拌且全部都消失了。"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-4",
+        "preset": "mxdc",
+        "at": 1797627253665,
+        "order": 4,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-4",
+        "preset": "mxdc",
+        "at": 1797627253665,
+        "order": 4,
+        "status": "read",
+        "type": "megaphone",
+        "text": "恭喜关羽老板满级",
+        "author": "温辞月"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-5",
+        "preset": "mxdc",
+        "at": 1797627260665,
+        "order": 5,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-6",
+        "preset": "mxdc",
+        "at": 1797627261665,
+        "order": 6,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-5",
+        "preset": "mxdc",
+        "at": 1797627260665,
+        "order": 5,
+        "status": "read",
+        "type": "megaphone",
+        "text": "【军营】【10w-15w】【到维1护】收挂绳老板包天优惠",
+        "author": "楠姝i"
+      }
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-6",
+        "preset": "mxdc",
+        "at": 1797627261665,
+        "order": 6,
+        "status": "read",
+        "type": "megaphone",
+        "text": "雪人谷有需要顶班的吗》",
+        "author": "神经叭叭"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "23d75b52-91c6-4d74-ab2e-4fa4f3261704-7",
+        "preset": "mxdc",
+        "at": 1797627264415,
+        "order": 7,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    }
+  ],
+  "loot": {
+    "version": 1,
+    "acceptedCount": 7,
+    "initialized": true,
+    "mesos": 161,
+    "items": [
+      {
+        "firstAt": 1797627252165,
+        "firstSequence": 3,
+        "name": "野猪尖牙",
+        "truncated": false,
+        "quantity": 4,
+        "unknownQuantity": 0
+      }
+    ],
+    "gaps": [
+      {
+        "reason": "location",
+        "startedAt": 1797627239972,
+        "endedAt": 1797627240665
+      },
+      {
+        "reason": "ocr-wait",
+        "startedAt": 1797627264665,
+        "endedAt": 1797627264665
+      }
+    ],
+    "recent": [
+      {
+        "kind": "item",
+        "name": "野猪尖牙",
+        "truncated": false,
+        "quantity": 1,
+        "sequence": 8,
+        "capturedAt": 1797627258665
+      },
+      {
+        "kind": "mesos",
+        "amount": 55,
+        "sequence": 7,
+        "capturedAt": 1797627255165
+      },
+      {
+        "kind": "item",
+        "name": "野猪尖牙",
+        "quantity": 1,
+        "truncated": false,
+        "sequence": 6,
+        "capturedAt": 1797627254915
+      },
+      {
+        "kind": "item",
+        "name": "野猪尖牙",
+        "quantity": 1,
+        "truncated": false,
+        "sequence": 5,
+        "capturedAt": 1797627254415
+      },
+      {
+        "kind": "mesos",
+        "amount": 45,
+        "sequence": 4,
+        "capturedAt": 1797627254415
+      },
+      {
+        "kind": "item",
+        "name": "野猪尖牙",
+        "quantity": 1,
+        "truncated": false,
+        "sequence": 3,
+        "capturedAt": 1797627252165
+      },
+      {
+        "kind": "mesos",
+        "amount": 61,
+        "sequence": 2,
+        "capturedAt": 1797627252165
+      }
+    ]
+  },
+  "session": {
+    "statistics": {
+      "elapsed": 24781,
+      "gained": 290,
+      "average": 42129.05048222429,
+      "realtime": null,
+      "approximate": false,
+      "status": "ready",
+      "levels": 0,
+      "chart": {
+        "from": 1797626964690,
+        "to": 1797627264690,
+        "points": [
+          {
+            "at": 1797627239909,
+            "value": null,
+            "segment": -1,
+            "approximate": false,
+            "windowMs": 10000
+          },
+          {
+            "at": 1797627249909,
+            "value": null,
+            "segment": -1,
+            "approximate": false,
+            "windowMs": 10000
+          },
+          {
+            "at": 1797627259909,
+            "value": 61410.56843591856,
+            "segment": 0,
+            "windowMs": 16994,
+            "approximate": true
+          }
+        ],
+        "gaps": [
+          {
+            "from": 1797627242915,
+            "to": 1797627252915,
+            "reason": "warming",
+            "windowMs": 10000
+          }
+        ],
+        "average": 42129.05048222429,
+        "recent": {
+          "value": 61411.76470588235,
+          "at": 1797627259915,
+          "windowMs": 17000,
+          "continuousMs": 17000,
+          "approximate": false,
+          "windowStartAt": 1797627242915,
+          "status": "ready"
+        },
+        "approximate": false
+      },
+      "view": {
+        "realtime": {
+          "approximate": false,
+          "unit": "exp",
+          "etaMs": 25967558.620689657,
+          "value": 42129.05048222429,
+          "etaRate": 61411.76470588235,
+          "etaRateSource": "realtime",
+          "held": false,
+          "hidden": false,
+          "recovery": false,
+          "pending": false,
+          "point": {
+            "level": 46,
+            "absolute": 67385,
+            "ratio": 0.132,
+            "requiredExp": 510361,
+            "requiredExpApproximate": true,
+            "percentagePrecision": 2
+          },
+          "level": 46,
+          "netGain": 290,
+          "allowTrend": false
+        },
+        "average": {
+          "approximate": false,
+          "unit": "exp",
+          "etaMs": 37853062.951724134,
+          "value": 42129.05048222429,
+          "etaRate": 42129.05048222429,
+          "etaRateSource": "average",
+          "held": false,
+          "hidden": false,
+          "recovery": false,
+          "pending": false,
+          "point": {
+            "level": 46,
+            "absolute": 67385,
+            "ratio": 0.132,
+            "requiredExp": 510361,
+            "requiredExpApproximate": true,
+            "percentagePrecision": 2
+          },
+          "level": 46,
+          "netGain": 290,
+          "allowTrend": false
+        }
+      },
+      "mesos": {
+        "start": null,
+        "current": null,
+        "change": null,
+        "gained": null,
+        "perHour": null
+      }
+    },
+    "loot": {
+      "version": 1,
+      "acceptedCount": 7,
+      "initialized": true,
+      "mesos": 161,
+      "items": [
+        {
+          "firstAt": 1797627252165,
+          "firstSequence": 3,
+          "name": "野猪尖牙",
+          "truncated": false,
+          "quantity": 4,
+          "unknownQuantity": 0
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "location",
+          "startedAt": 1797627239972,
+          "endedAt": 1797627240665
+        },
+        {
+          "reason": "ocr-wait",
+          "startedAt": 1797627264665,
+          "endedAt": 1797627264665
+        }
+      ],
+      "recent": [
+        {
+          "kind": "item",
+          "name": "野猪尖牙",
+          "truncated": false,
+          "quantity": 1,
+          "sequence": 8,
+          "capturedAt": 1797627258665
+        },
+        {
+          "kind": "mesos",
+          "amount": 55,
+          "sequence": 7,
+          "capturedAt": 1797627255165
+        },
+        {
+          "kind": "item",
+          "name": "野猪尖牙",
+          "quantity": 1,
+          "truncated": false,
+          "sequence": 6,
+          "capturedAt": 1797627254915
+        },
+        {
+          "kind": "item",
+          "name": "野猪尖牙",
+          "quantity": 1,
+          "truncated": false,
+          "sequence": 5,
+          "capturedAt": 1797627254415
+        },
+        {
+          "kind": "mesos",
+          "amount": 45,
+          "sequence": 4,
+          "capturedAt": 1797627254415
+        },
+        {
+          "kind": "item",
+          "name": "野猪尖牙",
+          "quantity": 1,
+          "truncated": false,
+          "sequence": 3,
+          "capturedAt": 1797627252165
+        },
+        {
+          "kind": "mesos",
+          "amount": 61,
+          "sequence": 2,
+          "capturedAt": 1797627252165
+        }
+      ]
+    },
+    "consumption": []
+  }
+}

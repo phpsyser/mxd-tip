@@ -1,0 +1,3024 @@
+{
+  "createdAt": "2026-12-18T18:19:59.546Z",
+  "samples": [
+    {
+      "fixture": "game.png",
+      "frame": 1,
+      "roundTripMs": 109,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "level": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "jobName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "hp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "exp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 2,
+      "roundTripMs": 53,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "level": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "jobName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "hp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "exp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 3,
+      "roundTripMs": 112,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "confirming"
+          },
+          "level": {
+            "status": "running"
+          },
+          "jobName": {
+            "status": "no-result"
+          },
+          "hp": {
+            "status": "no-result"
+          },
+          "mp": {
+            "status": "no-result"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 4,
+      "roundTripMs": 585,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "confirming"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 5,
+      "roundTripMs": 966,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "running"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 6,
+      "roundTripMs": 564,
+      "exp": null,
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 7,
+      "roundTripMs": 910,
+      "exp": null,
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "running"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 8,
+      "roundTripMs": 101,
+      "exp": null,
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 9,
+      "roundTripMs": 593,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 10,
+      "roundTripMs": 1309,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mapName": {
+            "status": "running"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 11,
+      "roundTripMs": 573,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mapName": {
+            "status": "running"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 12,
+      "roundTripMs": 819,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "running"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 13,
+      "roundTripMs": 553,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 14,
+      "roundTripMs": 785,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 15,
+      "roundTripMs": 197,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "running"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 16,
+      "roundTripMs": 542,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 17,
+      "roundTripMs": 788,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 18,
+      "roundTripMs": 545,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 19,
+      "roundTripMs": 899,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "running"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 20,
+      "roundTripMs": 575,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "running"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 21,
+      "roundTripMs": 548,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 22,
+      "roundTripMs": 808,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 23,
+      "roundTripMs": 541,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 24,
+      "roundTripMs": 737,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 25,
+      "roundTripMs": 197,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "running"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 26,
+      "roundTripMs": 536,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 27,
+      "roundTripMs": 805,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 28,
+      "roundTripMs": 542,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 29,
+      "roundTripMs": 877,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "running"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 30,
+      "roundTripMs": 557,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "running"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 31,
+      "roundTripMs": 549,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "game.png",
+      "frame": 32,
+      "roundTripMs": 779,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.13998021185398102,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 1,
+      "roundTripMs": 58,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "level": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "jobName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "hp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "exp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 2,
+      "roundTripMs": 49,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "level": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "jobName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "hp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "exp": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 3,
+      "roundTripMs": 101,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "confirming"
+          },
+          "level": {
+            "status": "running"
+          },
+          "jobName": {
+            "status": "no-result"
+          },
+          "hp": {
+            "status": "no-result"
+          },
+          "mp": {
+            "status": "no-result"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 4,
+      "roundTripMs": 541,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "confirming"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 5,
+      "roundTripMs": 885,
+      "exp": null,
+      "hp": null,
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "running"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 6,
+      "roundTripMs": 538,
+      "exp": null,
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 7,
+      "roundTripMs": 858,
+      "exp": null,
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "running"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 8,
+      "roundTripMs": 98,
+      "exp": null,
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 9,
+      "roundTripMs": 587,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 10,
+      "roundTripMs": 1683,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "running"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 11,
+      "roundTripMs": 727,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "queued"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 12,
+      "roundTripMs": 861,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          },
+          "mapName": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 13,
+      "roundTripMs": 570,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "running"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 14,
+      "roundTripMs": 571,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": null,
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "running"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 15,
+      "roundTripMs": 555,
+      "exp": {
+        "current": 448573,
+        "percent": 95.75757575757575,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 16,
+      "roundTripMs": 917,
+      "exp": {
+        "current": 448573,
+        "percent": 95.75757575757575,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "running"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 17,
+      "roundTripMs": 193,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "running"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 18,
+      "roundTripMs": 551,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 19,
+      "roundTripMs": 815,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 20,
+      "roundTripMs": 558,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 21,
+      "roundTripMs": 773,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 22,
+      "roundTripMs": 50,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 23,
+      "roundTripMs": 548,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 24,
+      "roundTripMs": 815,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 25,
+      "roundTripMs": 544,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "queued"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 26,
+      "roundTripMs": 1285,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "queued"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "running"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 27,
+      "roundTripMs": 220,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "running"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 28,
+      "roundTripMs": 546,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 29,
+      "roundTripMs": 817,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "queued"
+          },
+          "level": {
+            "status": "running"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 30,
+      "roundTripMs": 542,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "running"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "queued"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 31,
+      "roundTripMs": 904,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "running"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "lie-scene.png",
+      "frame": 32,
+      "roundTripMs": 51,
+      "exp": {
+        "current": 448303,
+        "percent": 95.7,
+        "total": 468446
+      },
+      "hp": {
+        "current": 972,
+        "max": 1380
+      },
+      "mp": {
+        "current": 2945,
+        "max": 2945
+      },
+      "level": 45,
+      "mapName": "北部森林训练场Ⅲ",
+      "jobName": null,
+      "lieScore": 0.961035430431366,
+      "diagnostics": {
+        "metrics": {
+          "exp": {
+            "status": "ready"
+          },
+          "level": {
+            "status": "ready"
+          },
+          "hp": {
+            "status": "ready"
+          },
+          "mp": {
+            "status": "ready"
+          },
+          "jobName": {
+            "status": "parse-failed",
+            "failureReason": "parse-failed"
+          },
+          "mapName": {
+            "status": "ready"
+          },
+          "mesos": {
+            "status": "no-result",
+            "failureReason": "layout-unavailable"
+          }
+        }
+      }
+    }
+  ]
+}

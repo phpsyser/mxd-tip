@@ -1,0 +1,3081 @@
+{
+  "createdAt": "2026-12-18T21:00:55.534Z",
+  "sequence": {
+    "name": "chat",
+    "source": "2026-12-18_23-03-19.avi",
+    "sourceStartMs": 40000,
+    "frames": [
+      {
+        "file": "chat-000.png",
+        "offsetMs": 0,
+        "sha256": "8deb7bda2abe8fcc38fa2e1a18b0781dcbc0f357843d2b25f6848b1545767ca9"
+      },
+      {
+        "file": "chat-001.png",
+        "offsetMs": 250,
+        "sha256": "bf30a47a150ef49c5f5df7c42cf044eb55db8ef675d6d10d20e5eb9a970e153e"
+      },
+      {
+        "file": "chat-002.png",
+        "offsetMs": 500,
+        "sha256": "a5e53c0c08af016302ba2ac2b7fc7230a308367d72e70b34b28a46e01b568f24"
+      },
+      {
+        "file": "chat-003.png",
+        "offsetMs": 750,
+        "sha256": "f1428c96ebd6798d4142004081147479b202e4fc93ce9bf91e303dcd49797b63"
+      },
+      {
+        "file": "chat-004.png",
+        "offsetMs": 1000,
+        "sha256": "a2ef168ab671282c7d836f507e7cca4715d3df55118977017b754b087780529e"
+      },
+      {
+        "file": "chat-005.png",
+        "offsetMs": 1250,
+        "sha256": "6d6ccffa174d924f2f4c141269ae7e6b7ecfa832c8043b06fa1153f5f373becc"
+      },
+      {
+        "file": "chat-006.png",
+        "offsetMs": 1500,
+        "sha256": "7b38567cfcca3e1e480db1bc03d04473c297aaadd16c110c2b95a6464f9a999e"
+      },
+      {
+        "file": "chat-007.png",
+        "offsetMs": 1750,
+        "sha256": "a6a519a22c75aab33276e63426f4b12f6990da5a058e240314e0f87de216a469"
+      },
+      {
+        "file": "chat-008.png",
+        "offsetMs": 2000,
+        "sha256": "60988b974e1a4d39234aff7f0d1e53752bbab051accbff23d09e6903fef6d9f0"
+      },
+      {
+        "file": "chat-009.png",
+        "offsetMs": 2250,
+        "sha256": "3372c409bd0c89eaad85561e4e2de5bcb9a5c5d2395e306eade2699a9499af07"
+      },
+      {
+        "file": "chat-010.png",
+        "offsetMs": 2500,
+        "sha256": "c6a20870d78812631a379264b500a31b01013010fa1f15c89bd8f3afbaffba70"
+      },
+      {
+        "file": "chat-011.png",
+        "offsetMs": 2750,
+        "sha256": "64588aa1fc8d0a6ce32f0e0d1846312ae3deb332e170b2de942969f1148c36f6"
+      },
+      {
+        "file": "chat-012.png",
+        "offsetMs": 3000,
+        "sha256": "394d618409a1c127dd21ff4a7ce11be970ea8b6d5f5c1bd384cec810b5ce8db8"
+      },
+      {
+        "file": "chat-013.png",
+        "offsetMs": 3250,
+        "sha256": "4f49689311cb6d97a157873527b66a9879fd02348b8823bba78dd6f23b6fd539"
+      },
+      {
+        "file": "chat-014.png",
+        "offsetMs": 3500,
+        "sha256": "1abbdaec4bb95e3bd586ebd8b3d693a9380be09afdbc5aac37e380314f1ceb0d"
+      },
+      {
+        "file": "chat-015.png",
+        "offsetMs": 3750,
+        "sha256": "6578df96f0e3625d1f2f250cc936ef49a871acc43b4d8b749ad74f11b6622025"
+      },
+      {
+        "file": "chat-016.png",
+        "offsetMs": 4000,
+        "sha256": "36b4014e150806fa92c772573f1ac9cb90a2ccb05e2a5085dffa2ffcb22c0bbc"
+      },
+      {
+        "file": "chat-017.png",
+        "offsetMs": 4250,
+        "sha256": "a101c6e8938d43d429334a70d8fca564255fab21ea69ad535bee02f5a8317026"
+      },
+      {
+        "file": "chat-018.png",
+        "offsetMs": 4500,
+        "sha256": "c0138b5c0b875916203e04a68ee1e7ca14ff304759c525e138e0843c309a3134"
+      },
+      {
+        "file": "chat-019.png",
+        "offsetMs": 4750,
+        "sha256": "3db8076505a69f4d271697822de58a6779d00efc650374ff57f15fbfb4d48416"
+      },
+      {
+        "file": "chat-020.png",
+        "offsetMs": 5000,
+        "sha256": "19cfb80bcf00ffd03c01d2875778b0b1736f21c696b088a8ee11325f4262d575"
+      },
+      {
+        "file": "chat-021.png",
+        "offsetMs": 5250,
+        "sha256": "353fdd891d5d04a770e5680e8d86cd4aadd5129924c40040be763f4e6eb67ae3"
+      },
+      {
+        "file": "chat-022.png",
+        "offsetMs": 5500,
+        "sha256": "ed04d0a74074ff38a8821c92a59937c0ce60b5d3a29484f625524c39e0497bcb"
+      },
+      {
+        "file": "chat-023.png",
+        "offsetMs": 5750,
+        "sha256": "fb3523c0faab14e971395cd67d10b85b5fc8424e4df27a495623aab709212bc2"
+      },
+      {
+        "file": "chat-024.png",
+        "offsetMs": 6000,
+        "sha256": "6d104b7188143cf6905c40100a571128e4fc0a517267e883de30bd2644946ca8"
+      },
+      {
+        "file": "chat-025.png",
+        "offsetMs": 6250,
+        "sha256": "290f953b8b670a67f6d4d4ce8c8e7d844855eff82227cf51a5ad67ba45a0fee6"
+      },
+      {
+        "file": "chat-026.png",
+        "offsetMs": 6500,
+        "sha256": "906bab9e55e835f43c0c1bea39c886e7a01bdf3262f0a331a40ebc0e529a9543"
+      },
+      {
+        "file": "chat-027.png",
+        "offsetMs": 6750,
+        "sha256": "b6ef52e39ef5a68405efccae24ea6eb63cd20416209704baad3be17d91f4f967"
+      },
+      {
+        "file": "chat-028.png",
+        "offsetMs": 7000,
+        "sha256": "ac52d4a5219dbaa6e190c98099426ebc32d9afe8ede4a74e072edf5549e20c19"
+      },
+      {
+        "file": "chat-029.png",
+        "offsetMs": 7250,
+        "sha256": "6aee8eb6107142f899fdd8e3dcaf1d0ecca48125b767b31ebdfa4c8caa328d41"
+      },
+      {
+        "file": "chat-030.png",
+        "offsetMs": 7500,
+        "sha256": "cfbbf743f8847d2ff0c3cdb4c91bbe5302aec63ba30200fdf728a045dc19a8b8"
+      },
+      {
+        "file": "chat-031.png",
+        "offsetMs": 7750,
+        "sha256": "81aac3cbb9c36a2fb959a990e082378dc2445c8abb713eebdca4756a0d5a2ae3"
+      },
+      {
+        "file": "chat-032.png",
+        "offsetMs": 8000,
+        "sha256": "6af819de8629b79f8c8d216a7fceb5ad8d6039451f0b73b3c3a44335bca9d16e"
+      },
+      {
+        "file": "chat-033.png",
+        "offsetMs": 8250,
+        "sha256": "967e4f73bc6c25d97a71c53895f66afb9db8b3edb2a5dcbf6b08b135b27dc1dd"
+      },
+      {
+        "file": "chat-034.png",
+        "offsetMs": 8500,
+        "sha256": "f004cabacf0b4a5b41cde6e4e43bf0118bdbe866789f9f666ead4cba50f57d02"
+      },
+      {
+        "file": "chat-035.png",
+        "offsetMs": 8750,
+        "sha256": "433373ff25a03b392227d9747c309bd448bb29469207f3ad3a8d0b97866566e2"
+      },
+      {
+        "file": "chat-036.png",
+        "offsetMs": 9000,
+        "sha256": "e07e5cbf0ddfd53c85fa7132dac81ed2b656c1127810edd50ab84e7b4d59fdd9"
+      },
+      {
+        "file": "chat-037.png",
+        "offsetMs": 9250,
+        "sha256": "30127ac718f6029d3556fc37eee841d1a8b20a55411182b75e1cc102673627a0"
+      },
+      {
+        "file": "chat-038.png",
+        "offsetMs": 9500,
+        "sha256": "3c9cde2915ed951eebc43f5be04a71dacdcafb46770852128cdfcae638ad4dee"
+      },
+      {
+        "file": "chat-039.png",
+        "offsetMs": 9750,
+        "sha256": "7b08dc07ef8b5667109595c4b5d0f72d0f4b69bcac67b698d69c23ce61cf30ed"
+      },
+      {
+        "file": "chat-040.png",
+        "offsetMs": 10000,
+        "sha256": "9d54693612cedae4fd9359bb79338650daa7912c6aa7ba54f8a401c56e2ce358"
+      },
+      {
+        "file": "chat-041.png",
+        "offsetMs": 10250,
+        "sha256": "9fa58c49fb31c1f86da1521d46b862349ae800b90767adacdae09985528d29f6"
+      },
+      {
+        "file": "chat-042.png",
+        "offsetMs": 10500,
+        "sha256": "2be37369212cc57e4a952a641d3b2e96c2e9c3f966a96f24f63b45dc29e313e2"
+      },
+      {
+        "file": "chat-043.png",
+        "offsetMs": 10750,
+        "sha256": "31e5bee3e71c371ebeecb23019aadf1dbb207ddcb46b98d4ee07f93a8a9ea5ac"
+      },
+      {
+        "file": "chat-044.png",
+        "offsetMs": 11000,
+        "sha256": "fb03c58087a2b5a141f397f2e73ae2c477887ad0a9742004701fd82a64afd236"
+      },
+      {
+        "file": "chat-045.png",
+        "offsetMs": 11250,
+        "sha256": "4109ef00c37789d9672d775e660654db3fdb00b4548018046bc8dacc80fcba31"
+      },
+      {
+        "file": "chat-046.png",
+        "offsetMs": 11500,
+        "sha256": "8cd134b2cdcb27c03e086463d3d821c2342a71329e5f428665b7d38271e8afe7"
+      },
+      {
+        "file": "chat-047.png",
+        "offsetMs": 11750,
+        "sha256": "8f361823ebb94eef92597201b205288ddf9095e5d7bd1a6b41c4f1690482f79c"
+      },
+      {
+        "file": "chat-048.png",
+        "offsetMs": 12000,
+        "sha256": "cc59086d1b61bcd1039979e62adf01b88a2b5da07251d6a3d2a9dfd198e063f4"
+      },
+      {
+        "file": "chat-049.png",
+        "offsetMs": 12250,
+        "sha256": "11e30b903e7aa4be5a4955b18b0d409f53d7c7a5546096983fd5612dfc14dee4"
+      },
+      {
+        "file": "chat-050.png",
+        "offsetMs": 12500,
+        "sha256": "e567c0486f57e2b60ec7692fea8dc6c5f46de0415ae442e980f9d358c4bd02cb"
+      },
+      {
+        "file": "chat-051.png",
+        "offsetMs": 12750,
+        "sha256": "0c8df6a70efc6b8d58991ae4293598bf8d0a0622692b7b00b67f1d29360cd4ac"
+      },
+      {
+        "file": "chat-052.png",
+        "offsetMs": 13000,
+        "sha256": "bdfbb2c19017e2b9e0215919d01b6372773f8b7ec45e10953f9004acc4ad4962"
+      },
+      {
+        "file": "chat-053.png",
+        "offsetMs": 13250,
+        "sha256": "7d68532f7104d785ba91bbc31531de1cb2cb0ceb3bd5cfe33d02f0e27493af09"
+      },
+      {
+        "file": "chat-054.png",
+        "offsetMs": 13500,
+        "sha256": "110177023bd83e04754128294ea2334de22cdae538523d800e843c00c6721c4f"
+      },
+      {
+        "file": "chat-055.png",
+        "offsetMs": 13750,
+        "sha256": "10a40cea322ffeb1f3a31fe5c21ca2d445918cc0a7b2368585292295d4612bfa"
+      },
+      {
+        "file": "chat-056.png",
+        "offsetMs": 14000,
+        "sha256": "1658614d946e3a33b9c54b01b1d3d6aaa1427325c597ede6117e00d017259508"
+      },
+      {
+        "file": "chat-057.png",
+        "offsetMs": 14250,
+        "sha256": "bc4b925a09a673bbd1dd80653d5298509e422d56dce54c8165dfc0e0636fdf84"
+      },
+      {
+        "file": "chat-058.png",
+        "offsetMs": 14500,
+        "sha256": "22461c8d682376de901f88aa1efe7f17ad5ad4c818567efa50204656ef0a198b"
+      },
+      {
+        "file": "chat-059.png",
+        "offsetMs": 14750,
+        "sha256": "6392e31f46b7da0c2ea1dd4981cc73e1079f1fc017c491537ebb557b0ea0e1f9"
+      },
+      {
+        "file": "chat-060.png",
+        "offsetMs": 15000,
+        "sha256": "ee750836637be8b7cb7ebc1614072a2a88a342defa0c5d6726795362c8fa313a"
+      },
+      {
+        "file": "chat-061.png",
+        "offsetMs": 15250,
+        "sha256": "729ce7cc0a56645b71827a463a53f9f8eb4ed03d69ebced727b1641f244150d3"
+      },
+      {
+        "file": "chat-062.png",
+        "offsetMs": 15500,
+        "sha256": "d9c1bdcba982b9ba08311b184178d434266895fb2563a4b7484a8c64c8354f59"
+      },
+      {
+        "file": "chat-063.png",
+        "offsetMs": 15750,
+        "sha256": "1fabdf3cf45662f829f317ec7427cd1a8dc0be325c7e01856da9747a828d3524"
+      },
+      {
+        "file": "chat-064.png",
+        "offsetMs": 16000,
+        "sha256": "07dc1db7b539c6d9c51c1088805b6896890a8a1ac2559c4b24e978350b933a7f"
+      },
+      {
+        "file": "chat-065.png",
+        "offsetMs": 16250,
+        "sha256": "2e2bd93a5a5db76b8e3f713aa442ad7f394cc267613e2b6e1996248718934033"
+      },
+      {
+        "file": "chat-066.png",
+        "offsetMs": 16500,
+        "sha256": "a2107aa70475ee5ffd92f14c7defd3ac2b473b6bb0b919ff39fce25c5f507d09"
+      },
+      {
+        "file": "chat-067.png",
+        "offsetMs": 16750,
+        "sha256": "b162a3636b1b30305d09b415d90394b8f81e6d58778953f0b2594d3f428a0b53"
+      },
+      {
+        "file": "chat-068.png",
+        "offsetMs": 17000,
+        "sha256": "421d69c4c0e45bafc10387cbb746e71d7addb0c6f80987034064a44db255d1c0"
+      },
+      {
+        "file": "chat-069.png",
+        "offsetMs": 17250,
+        "sha256": "40e137255950409dc141888917fec29f3ed1a0844184c309d82399cb902ed566"
+      },
+      {
+        "file": "chat-070.png",
+        "offsetMs": 17500,
+        "sha256": "6b951f2084fa5f6ecc55c046a5473495860e12cfbfb5bc7c8030268c9eb65112"
+      },
+      {
+        "file": "chat-071.png",
+        "offsetMs": 17750,
+        "sha256": "a075ff319acd1d0c4ad632599bb9044b8c278ffbfeb526bb027b229a9a48b8c8"
+      },
+      {
+        "file": "chat-072.png",
+        "offsetMs": 18000,
+        "sha256": "5cb6c7a9934eefd4a8295669df74d1cc5b264c5ea00853cb98f61b67545eff95"
+      },
+      {
+        "file": "chat-073.png",
+        "offsetMs": 18250,
+        "sha256": "85f53f0e3bd8d4ad7fed3c45654a9f6824c1c2af82a2a124e5eb41ff70c987eb"
+      },
+      {
+        "file": "chat-074.png",
+        "offsetMs": 18500,
+        "sha256": "f506f9c666cab44bb44d7486bef6f9c336ee49e5dce5c6691524f6aa0ce330df"
+      },
+      {
+        "file": "chat-075.png",
+        "offsetMs": 18750,
+        "sha256": "3767f0d5737f0381846f2953644c4672ec16d236bbcc986dbec90e6c82d17941"
+      },
+      {
+        "file": "chat-076.png",
+        "offsetMs": 19000,
+        "sha256": "c9d4be72a955bab5f929018ea8c4eab2be9d8c0fd25b0aebd8450d7928899e38"
+      },
+      {
+        "file": "chat-077.png",
+        "offsetMs": 19250,
+        "sha256": "df0d163167daf9d49984933799add041950aa8f6b5de5730bdd6b3c98cf3bb37"
+      },
+      {
+        "file": "chat-078.png",
+        "offsetMs": 19500,
+        "sha256": "ab7cdc6cf52204ffec04f6b0388ddc8d1ebe6ff6f3d5ab69cbecd640399509a4"
+      },
+      {
+        "file": "chat-079.png",
+        "offsetMs": 19750,
+        "sha256": "ea3ff29425d742dada4025ffb63fc9519cf9a41f00e9e2b1d5dd7c9e3032f58c"
+      },
+      {
+        "file": "chat-080.png",
+        "offsetMs": 20000,
+        "sha256": "0d690336daad03c72b292c8519a0909c0f5823d70474561dd5faf1e42975e049"
+      },
+      {
+        "file": "chat-081.png",
+        "offsetMs": 20250,
+        "sha256": "04227237adea318c490c08a007799e05acc027f5585c489543d22d7ea330adb2"
+      },
+      {
+        "file": "chat-082.png",
+        "offsetMs": 20500,
+        "sha256": "9802642494a0931fc6cb543b407b5c40498775cba9717a51981c45feb1613a16"
+      },
+      {
+        "file": "chat-083.png",
+        "offsetMs": 20750,
+        "sha256": "714f17367084dc971637c10244427948510be285f9e6b5dd4b845a97757a84b5"
+      },
+      {
+        "file": "chat-084.png",
+        "offsetMs": 21000,
+        "sha256": "ff34d59292f8d90f2b9b9f2ad63f922958fa3b8d083812efdbe52bfb28357c4f"
+      },
+      {
+        "file": "chat-085.png",
+        "offsetMs": 21250,
+        "sha256": "84726092b18d117cad55f19e602b0c0efa8fb89836ff1cc4f99c27396b6175d8"
+      },
+      {
+        "file": "chat-086.png",
+        "offsetMs": 21500,
+        "sha256": "7cdaacf471f45ff8a003adf191b52e6ff15af6944df7d3c9190f0655f439e38f"
+      },
+      {
+        "file": "chat-087.png",
+        "offsetMs": 21750,
+        "sha256": "ef220f5c230fd9240c80b99c64bdf703a0df18f7b3f10a78408acba16f6f2151"
+      },
+      {
+        "file": "chat-088.png",
+        "offsetMs": 22000,
+        "sha256": "7397dd58b3ed67e36eb3f7526e107e5bea4fab1289b7039e8912c875fe9381d5"
+      },
+      {
+        "file": "chat-089.png",
+        "offsetMs": 22250,
+        "sha256": "5074dd67d95834d7d5233a6f887975f0a50ef391dfabeaa58fe0d6491efa00ee"
+      },
+      {
+        "file": "chat-090.png",
+        "offsetMs": 22500,
+        "sha256": "585a9b22125c811f84da82198317c90672b9ed008064cfb0b8082d1e8627cece"
+      },
+      {
+        "file": "chat-091.png",
+        "offsetMs": 22750,
+        "sha256": "d7360d74ac6d76778ea1e034dfcbf2ecac3e85d6a10f2b327e12577541f2a63f"
+      },
+      {
+        "file": "chat-092.png",
+        "offsetMs": 23000,
+        "sha256": "af6e2fd4a10fa356ee32ce819684f79ff1afd712184a3b8f8a76908559655491"
+      },
+      {
+        "file": "chat-093.png",
+        "offsetMs": 23250,
+        "sha256": "56dd2438dab028aa4c5bb303d93e2932dcd3b7644c38fce38e0d2e33d6d23cc0"
+      },
+      {
+        "file": "chat-094.png",
+        "offsetMs": 23500,
+        "sha256": "22191ce7feda14a8c4d62525278f4939ae891c54be7a1bea194266c67d504072"
+      },
+      {
+        "file": "chat-095.png",
+        "offsetMs": 23750,
+        "sha256": "893ab76ca8c8e00a5a0194977a44ea59dcf58b6a863b173dbc95a17dbc32df0f"
+      },
+      {
+        "file": "chat-096.png",
+        "offsetMs": 24000,
+        "sha256": "34af2a343de8a5ad179b1f6a70af9324fe9d8d764756375231ce1d2277bbbb6e"
+      },
+      {
+        "file": "chat-097.png",
+        "offsetMs": 24250,
+        "sha256": "3712adfa2bb726da860f9bd1274d0026f5cd878c650a507b691f1c5776e18a2c"
+      },
+      {
+        "file": "chat-098.png",
+        "offsetMs": 24500,
+        "sha256": "f89ab9b03d2fec5b6b345c59852f48453e90c2e878c793361e6c56ba6720c5de"
+      },
+      {
+        "file": "chat-099.png",
+        "offsetMs": 24750,
+        "sha256": "c2d26a618a7afbe9376d8a33b71be4ec9929e03ac5502fc73ea2413387fe2c7a"
+      },
+      {
+        "file": "chat-100.png",
+        "offsetMs": 25000,
+        "sha256": "5f7df2b15480120dd6f736957553677a9b2d11dd25672ef5fb2aaa16891f000b"
+      },
+      {
+        "file": "chat-101.png",
+        "offsetMs": 25250,
+        "sha256": "ec8df9efc8bd36f90481280211e6c26102a9b9c81c5e799a30995199b206934c"
+      },
+      {
+        "file": "chat-102.png",
+        "offsetMs": 25500,
+        "sha256": "5929f066dcadc45a932d24129b559cb031defc2c2e6b6e6bb6b5d898c1c16bcd"
+      },
+      {
+        "file": "chat-103.png",
+        "offsetMs": 25750,
+        "sha256": "2e1b2e2fb08cc004268c503c370f5a339c18df4793e07500076b9dbae06274ef"
+      },
+      {
+        "file": "chat-104.png",
+        "offsetMs": 26000,
+        "sha256": "f97b8a55bda0ca6f809f08623c989e12d44287709d72c75855246fabff0f5b3d"
+      },
+      {
+        "file": "chat-105.png",
+        "offsetMs": 26250,
+        "sha256": "cb3f853e44122823d8b8d0e1b6e867f9052e60daa84a50ed6a805262564ac820"
+      },
+      {
+        "file": "chat-106.png",
+        "offsetMs": 26500,
+        "sha256": "c540a9c7903a91e67bd54560548356a96b2c539bae4b90fb17de30e88cdc9295"
+      },
+      {
+        "file": "chat-107.png",
+        "offsetMs": 26750,
+        "sha256": "1407d399819b6a82efd50ef673bc7f51c523625ec83808e22efef3792f17abfb"
+      },
+      {
+        "file": "chat-108.png",
+        "offsetMs": 27000,
+        "sha256": "0923305caf6a887d87949423e6cd8612fdc6dc384e5113419ac5b2f7d31f1e1f"
+      },
+      {
+        "file": "chat-109.png",
+        "offsetMs": 27250,
+        "sha256": "9b267c706b7fe0a8ddb00e661e155033012964b84a55c4eb2e0a3d4f6ac7fdd5"
+      },
+      {
+        "file": "chat-110.png",
+        "offsetMs": 27500,
+        "sha256": "e1cac655658cfb7e21a1f74b6b4850cbc77c7971eff502d3b63b3ec89c0e74ac"
+      },
+      {
+        "file": "chat-111.png",
+        "offsetMs": 27750,
+        "sha256": "fa490b3d62419260b194b15b667024b944910b2c6dc6c77e2c591dc88b5664a0"
+      },
+      {
+        "file": "chat-112.png",
+        "offsetMs": 28000,
+        "sha256": "2dee18ca984b4c2df130a575bdd6693caca6bac79df40750ff35b24bd85792b8"
+      },
+      {
+        "file": "chat-113.png",
+        "offsetMs": 28250,
+        "sha256": "0fd7e1e1024068f169189a745e040a025a109e326f84c89fd4f3695529142373"
+      },
+      {
+        "file": "chat-114.png",
+        "offsetMs": 28500,
+        "sha256": "ea99a286c20a0846213f700a09cf870acf6ace366c2f819748af3e2cfe9d153d"
+      },
+      {
+        "file": "chat-115.png",
+        "offsetMs": 28750,
+        "sha256": "683f5dcf4b56f01f7ff39e435f1477acb5dc98440201ebd0bb641f9eed9ad18d"
+      },
+      {
+        "file": "chat-116.png",
+        "offsetMs": 29000,
+        "sha256": "5dbf3d03b156c613584e5e338bcc82438605b88708e6383782d93ccc10be2fa3"
+      },
+      {
+        "file": "chat-117.png",
+        "offsetMs": 29250,
+        "sha256": "6d6b12b8f76072ada38cc4461a31924bebe19e994fb38b4f8ae4b05f2b2d1b8b"
+      },
+      {
+        "file": "chat-118.png",
+        "offsetMs": 29500,
+        "sha256": "535d9e3026152b8614e5ee76022adc67718ba5b1ea0598873e33e18287456a5b"
+      },
+      {
+        "file": "chat-119.png",
+        "offsetMs": 29750,
+        "sha256": "6a099ca869d896680f68eae64a0637a0c66dff41447c9c442965912b3fd47f35"
+      },
+      {
+        "file": "chat-120.png",
+        "offsetMs": 30000,
+        "sha256": "6929bd407f6168812d62e16e775da32534dd5bd6913af6a47584f6bb0e9df7cb"
+      },
+      {
+        "file": "chat-121.png",
+        "offsetMs": 30250,
+        "sha256": "9869c1509f04300d698bcbc1ced3256031354af09aa8388dcaf4e829a02e1c22"
+      },
+      {
+        "file": "chat-122.png",
+        "offsetMs": 30500,
+        "sha256": "9154c87b91291fe793a9c27b29c38485a29dd8a1b0c540548cdb25332a54a162"
+      },
+      {
+        "file": "chat-123.png",
+        "offsetMs": 30750,
+        "sha256": "71904aec275155bcda8a34b7ce5e0995882f49c466d43387d5fb69c4d1b0d728"
+      },
+      {
+        "file": "chat-124.png",
+        "offsetMs": 31000,
+        "sha256": "4c85de1350afedb77c2fcfa7ce83081e0100289979283174593d654b0412ac58"
+      },
+      {
+        "file": "chat-125.png",
+        "offsetMs": 31250,
+        "sha256": "259d4ad79717676fba1ed79631a2ccce08af883b2ac64b845ae96c0877681256"
+      },
+      {
+        "file": "chat-126.png",
+        "offsetMs": 31500,
+        "sha256": "b8b17e17628138024d88f08b0eaaf300b8aea5091af80316c7fc5956c2cec549"
+      },
+      {
+        "file": "chat-127.png",
+        "offsetMs": 31750,
+        "sha256": "c1ce8d66f598de3e7fd365c7abe0ae80eedc1f4ef5ccf68cca1dbde588ce2410"
+      },
+      {
+        "file": "chat-128.png",
+        "offsetMs": 32000,
+        "sha256": "2681132a2c5fb2a19b48622e39299ee7ac8c81060560e3cdb4a128354c7ad6be"
+      },
+      {
+        "file": "chat-129.png",
+        "offsetMs": 32250,
+        "sha256": "dbebf487bb98bc9b5ad07cadade58e94463379094740a70083756f383ea84607"
+      },
+      {
+        "file": "chat-130.png",
+        "offsetMs": 32500,
+        "sha256": "6156cbab8b14f251f485a67437f00740083ba4cc910931f82c372212a8a1face"
+      },
+      {
+        "file": "chat-131.png",
+        "offsetMs": 32750,
+        "sha256": "41d4fb0fbcec1bbb807cbb5c76294026dd3c8ba61362f1b88815593c6e111590"
+      },
+      {
+        "file": "chat-132.png",
+        "offsetMs": 33000,
+        "sha256": "e018bea56a84367c287acf868fa42346d4576c73336d567599db081c9f856b6e"
+      },
+      {
+        "file": "chat-133.png",
+        "offsetMs": 33250,
+        "sha256": "6698bc1a575e0135b2187b1b494ac08d95d60016410ccc46ffea9967bef00813"
+      },
+      {
+        "file": "chat-134.png",
+        "offsetMs": 33500,
+        "sha256": "8adbb1b6962789c56f80fd4a3f41151608854f28b1101bc3ae04eb5ed4d1176a"
+      },
+      {
+        "file": "chat-135.png",
+        "offsetMs": 33750,
+        "sha256": "eef656dd797a29338045973ecb8eb750c39bd2041229765d72f2f859bb78b51d"
+      },
+      {
+        "file": "chat-136.png",
+        "offsetMs": 34000,
+        "sha256": "1e1237cab40399536b1a46d543245cee9e3b1d8e0366c26b25fe300dc5752dbf"
+      },
+      {
+        "file": "chat-137.png",
+        "offsetMs": 34250,
+        "sha256": "836c85296e2b3ae6e957c91278876646ca23a4c0dab1ca19aed8eee6a6ddd500"
+      },
+      {
+        "file": "chat-138.png",
+        "offsetMs": 34500,
+        "sha256": "ecdb57b0fe4cddcba9e7bceda46b83287a0435af6862a6ac27584ad977073182"
+      },
+      {
+        "file": "chat-139.png",
+        "offsetMs": 34750,
+        "sha256": "739f0973764d575873c9d3d8242f0f6f00e30fa1accfe55b318a48f0c729dc4b"
+      },
+      {
+        "file": "chat-140.png",
+        "offsetMs": 35000,
+        "sha256": "aad9df475d1ca5f0034b58282d99dfb0fe4ef8af22672d6c83b7da73e6d32422"
+      },
+      {
+        "file": "chat-141.png",
+        "offsetMs": 35250,
+        "sha256": "c4ac873caef0ec46ce7b7e956f785016c9e5932c63fd30c76014af9a6f376f27"
+      },
+      {
+        "file": "chat-142.png",
+        "offsetMs": 35500,
+        "sha256": "f0d482380431bc3a7868529fd76d5b5f235c81b1dd5cee4dd165590ba596a663"
+      },
+      {
+        "file": "chat-143.png",
+        "offsetMs": 35750,
+        "sha256": "39d3f3308ea4544ef6e463cb4b8ac1ec73161a47f570c3eb3edf396e2e7ea807"
+      }
+    ]
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "at": 0,
+      "durationMs": 40,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "loot": {
+        "version": 1,
+        "acceptedCount": 0,
+        "initialized": false,
+        "mesos": 0,
+        "items": [],
+        "gaps": [],
+        "recent": []
+      }
+    },
+    {
+      "frame": 1,
+      "at": 250,
+      "durationMs": 7,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 2,
+      "at": 500,
+      "durationMs": 6,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 3,
+      "at": 750,
+      "durationMs": 31,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "loot": {
+        "version": 1,
+        "acceptedCount": 0,
+        "initialized": false,
+        "mesos": 0,
+        "items": [],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627657654,
+            "endedAt": 1797627658337
+          }
+        ],
+        "recent": []
+      }
+    },
+    {
+      "frame": 4,
+      "at": 1000,
+      "durationMs": 39,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null,
+      "loot": {
+        "version": 1,
+        "acceptedCount": 0,
+        "initialized": true,
+        "mesos": 0,
+        "items": [],
+        "gaps": [
+          {
+            "reason": "location",
+            "startedAt": 1797627657654,
+            "endedAt": 1797627658337
+          }
+        ],
+        "recent": []
+      }
+    },
+    {
+      "frame": 5,
+      "at": 1250,
+      "durationMs": 15,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 6,
+      "at": 1500,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 7,
+      "at": 1750,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 8,
+      "at": 2000,
+      "durationMs": 28,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 9,
+      "at": 2250,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 10,
+      "at": 2500,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 11,
+      "at": 2750,
+      "durationMs": 19,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 12,
+      "at": 3000,
+      "durationMs": 14,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 13,
+      "at": 3250,
+      "durationMs": 12,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 14,
+      "at": 3500,
+      "durationMs": 24,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 15,
+      "at": 3750,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 16,
+      "at": 4000,
+      "durationMs": 14,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 17,
+      "at": 4250,
+      "durationMs": 11,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 18,
+      "at": 4500,
+      "durationMs": 19,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 19,
+      "at": 4750,
+      "durationMs": 11,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 20,
+      "at": 5000,
+      "durationMs": 32,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 21,
+      "at": 5250,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 22,
+      "at": 5500,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 23,
+      "at": 5750,
+      "durationMs": 10,
+      "exp": null,
+      "level": null,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 24,
+      "at": 6000,
+      "durationMs": 33,
+      "exp": null,
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 25,
+      "at": 6250,
+      "durationMs": 13,
+      "exp": null,
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 26,
+      "at": 6500,
+      "durationMs": 15,
+      "exp": null,
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 27,
+      "at": 6750,
+      "durationMs": 12,
+      "exp": null,
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 28,
+      "at": 7000,
+      "durationMs": 14,
+      "exp": null,
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 29,
+      "at": 7250,
+      "durationMs": 10,
+      "exp": null,
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 30,
+      "at": 7500,
+      "durationMs": 23,
+      "exp": null,
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 31,
+      "at": 7750,
+      "durationMs": 11,
+      "exp": null,
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 32,
+      "at": 8000,
+      "durationMs": 13,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 33,
+      "at": 8250,
+      "durationMs": 16,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 34,
+      "at": 8500,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 35,
+      "at": 8750,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 36,
+      "at": 9000,
+      "durationMs": 12,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 37,
+      "at": 9250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 38,
+      "at": 9500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 39,
+      "at": 9750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 40,
+      "at": 10000,
+      "durationMs": 31,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 41,
+      "at": 10250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 42,
+      "at": 10500,
+      "durationMs": 13,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 43,
+      "at": 10750,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 44,
+      "at": 11000,
+      "durationMs": 14,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 45,
+      "at": 11250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 46,
+      "at": 11500,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 47,
+      "at": 11750,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223471,
+        "percent": 47.91,
+        "total": 2553822
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 48,
+      "at": 12000,
+      "durationMs": 17,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 49,
+      "at": 12250,
+      "durationMs": 13,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 50,
+      "at": 12500,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 51,
+      "at": 12750,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 52,
+      "at": 13000,
+      "durationMs": 23,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 53,
+      "at": 13250,
+      "durationMs": 15,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 54,
+      "at": 13500,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 55,
+      "at": 13750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": null,
+      "jobName": null
+    },
+    {
+      "frame": 56,
+      "at": 14000,
+      "durationMs": 31,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 57,
+      "at": 14250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 58,
+      "at": 14500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 59,
+      "at": 14750,
+      "durationMs": 19,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 60,
+      "at": 15000,
+      "durationMs": 27,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 61,
+      "at": 15250,
+      "durationMs": 15,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 62,
+      "at": 15500,
+      "durationMs": 21,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 63,
+      "at": 15750,
+      "durationMs": 15,
+      "exp": {
+        "current": 1223852,
+        "percent": 47.92,
+        "total": 2553948
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 64,
+      "at": 16000,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 65,
+      "at": 16250,
+      "durationMs": 13,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 66,
+      "at": 16500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 67,
+      "at": 16750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 68,
+      "at": 17000,
+      "durationMs": 13,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 69,
+      "at": 17250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 70,
+      "at": 17500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 71,
+      "at": 17750,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 72,
+      "at": 18000,
+      "durationMs": 25,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 73,
+      "at": 18250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 74,
+      "at": 18500,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 75,
+      "at": 18750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": null
+    },
+    {
+      "frame": 76,
+      "at": 19000,
+      "durationMs": 36,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 77,
+      "at": 19250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 78,
+      "at": 19500,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 79,
+      "at": 19750,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 80,
+      "at": 20000,
+      "durationMs": 15,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 81,
+      "at": 20250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 82,
+      "at": 20500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 83,
+      "at": 20750,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224106,
+        "percent": 47.93,
+        "total": 2553945
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 84,
+      "at": 21000,
+      "durationMs": 21,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 85,
+      "at": 21250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 86,
+      "at": 21500,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 87,
+      "at": 21750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 88,
+      "at": 22000,
+      "durationMs": 29,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 89,
+      "at": 22250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 90,
+      "at": 22500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 91,
+      "at": 22750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 92,
+      "at": 23000,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 93,
+      "at": 23250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 94,
+      "at": 23500,
+      "durationMs": 15,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 95,
+      "at": 23750,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224487,
+        "percent": 47.95,
+        "total": 2553816
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 96,
+      "at": 24000,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 97,
+      "at": 24250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 98,
+      "at": 24500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 99,
+      "at": 24750,
+      "durationMs": 9,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 100,
+      "at": 25000,
+      "durationMs": 27,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 101,
+      "at": 25250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 102,
+      "at": 25500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 103,
+      "at": 25750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 104,
+      "at": 26000,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 105,
+      "at": 26250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 106,
+      "at": 26500,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 107,
+      "at": 26750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224614,
+        "percent": 47.95,
+        "total": 2553940
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 108,
+      "at": 27000,
+      "durationMs": 13,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 109,
+      "at": 27250,
+      "durationMs": 9,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 110,
+      "at": 27500,
+      "durationMs": 9,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 111,
+      "at": 27750,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 112,
+      "at": 28000,
+      "durationMs": 13,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 113,
+      "at": 28250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 114,
+      "at": 28500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 115,
+      "at": 28750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 116,
+      "at": 29000,
+      "durationMs": 13,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 117,
+      "at": 29250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 118,
+      "at": 29500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 119,
+      "at": 29750,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 120,
+      "at": 30000,
+      "durationMs": 15,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 121,
+      "at": 30250,
+      "durationMs": 13,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 122,
+      "at": 30500,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 123,
+      "at": 30750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 124,
+      "at": 31000,
+      "durationMs": 30,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 125,
+      "at": 31250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 126,
+      "at": 31500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 127,
+      "at": 31750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 128,
+      "at": 32000,
+      "durationMs": 14,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 129,
+      "at": 32250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 130,
+      "at": 32500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 131,
+      "at": 32750,
+      "durationMs": 11,
+      "exp": {
+        "current": 1224741,
+        "percent": 47.96,
+        "total": 2553815
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 132,
+      "at": 33000,
+      "durationMs": 22,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 133,
+      "at": 33250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 134,
+      "at": 33500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 135,
+      "at": 33750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 136,
+      "at": 34000,
+      "durationMs": 31,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 137,
+      "at": 34250,
+      "durationMs": 10,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 138,
+      "at": 34500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 139,
+      "at": 34750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 140,
+      "at": 35000,
+      "durationMs": 15,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 141,
+      "at": 35250,
+      "durationMs": 11,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 142,
+      "at": 35500,
+      "durationMs": 10,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    },
+    {
+      "frame": 143,
+      "at": 35750,
+      "durationMs": 10,
+      "exp": {
+        "current": 1225249,
+        "percent": 47.98,
+        "total": 2553812
+      },
+      "level": 74,
+      "mapName": "散步路Ⅱ",
+      "jobName": "无影人"
+    }
+  ],
+  "chats": [
+    {
+      "stage": "locating"
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-1",
+        "preset": "mxdc",
+        "at": 1797627660337,
+        "order": 1,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-2",
+        "preset": "mxdc",
+        "at": 1797627660837,
+        "order": 2,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-1",
+        "preset": "mxdc",
+        "at": 1797627660337,
+        "order": 1,
+        "status": "read",
+        "type": "megaphone",
+        "text": "AME南京父亲你M舍利子也烧好了品相一般快来领取别飘绿字",
+        "author": "总之"
+      }
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-2",
+        "preset": "mxdc",
+        "at": 1797627660837,
+        "order": 2,
+        "status": "read",
+        "type": "megaphone",
+        "text": "感恋58：58蓝2左上缺打手"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-3",
+        "preset": "mxdc",
+        "at": 1797627662087,
+        "order": 3,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-3",
+        "preset": "mxdc",
+        "at": 1797627662087,
+        "order": 3,
+        "status": "read",
+        "type": "megaphone",
+        "text": "1X明珠港郊外今日-4E 感谢冒险岛全体人员！",
+        "author": "龙凤呈祥03"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-4",
+        "preset": "mxdc",
+        "at": 1797627663837,
+        "order": 4,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-5",
+        "preset": "mxdc",
+        "at": 1797627665087,
+        "order": 5,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-4",
+        "preset": "mxdc",
+        "at": 1797627663837,
+        "order": 4,
+        "status": "read",
+        "type": "megaphone",
+        "text": "勒一o5：找女角色AA结婚要金血戒指有人吗？"
+      }
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-5",
+        "preset": "mxdc",
+        "at": 1797627665087,
+        "order": 5,
+        "status": "read",
+        "type": "megaphone",
+        "text": "都退游了呜大佬们",
+        "author": "呃酱"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-6",
+        "preset": "mxdc",
+        "at": 1797627665837,
+        "order": 6,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-6",
+        "preset": "mxdc",
+        "at": 1797627665837,
+        "order": 6,
+        "status": "read",
+        "type": "megaphone",
+        "text": "AME南京父亲你M舍利子也烧好了品相一般快来领取别飘绿字",
+        "author": "总之"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-7",
+        "preset": "mxdc",
+        "at": 1797627670837,
+        "order": 7,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-7",
+        "preset": "mxdc",
+        "at": 1797627670837,
+        "order": 7,
+        "status": "read",
+        "type": "megaphone",
+        "text": "恶人家族妖怪*，*，*",
+        "author": "槐沐"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-8",
+        "preset": "mxdc",
+        "at": 1797627672337,
+        "order": 8,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-9",
+        "preset": "mxdc",
+        "at": 1797627673337,
+        "order": 9,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-8",
+        "preset": "mxdc",
+        "at": 1797627672337,
+        "order": 8,
+        "status": "read",
+        "type": "megaphone",
+        "text": "AME南京父亲你M舍利子也烧好了品相一般快来领取别飘绿字",
+        "author": "总之"
+      }
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-10",
+        "preset": "mxdc",
+        "at": 1797627673837,
+        "order": 10,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-9",
+        "preset": "mxdc",
+        "at": 1797627673337,
+        "order": 9,
+        "status": "read",
+        "type": "megaphone",
+        "text": "接军营1接挂绳2.5R/h，包天50，经验10-16w+，加微信dddddxj0730",
+        "author": "该睡觉了Zz"
+      }
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-10",
+        "preset": "mxdc",
+        "at": 1797627673837,
+        "order": 10,
+        "status": "read",
+        "type": "unknown",
+        "text": "[C性史和能唱菲注心字本性认.，有可薩告有管查号的地尬"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-11",
+        "preset": "mxdc",
+        "at": 1797627680837,
+        "order": 11,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-11",
+        "preset": "mxdc",
+        "at": 1797627680837,
+        "order": 11,
+        "status": "read",
+        "type": "megaphone",
+        "text": "28扎昆来远程职业需要A金币",
+        "author": "Nickweiwei"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-12",
+        "preset": "mxdc",
+        "at": 1797627683337,
+        "order": 12,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-12",
+        "preset": "mxdc",
+        "at": 1797627683337,
+        "order": 12,
+        "status": "read",
+        "type": "megaphone",
+        "text": "来个通宵王冠打顶进组有补贴，持久点++有P",
+        "author": "王安安"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-13",
+        "preset": "mxdc",
+        "at": 1797627685337,
+        "order": 13,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-13",
+        "preset": "mxdc",
+        "at": 1797627685337,
+        "order": 13,
+        "status": "read",
+        "type": "megaphone",
+        "text": "13X公园5来进组的龙牧中间下面都有人打",
+        "author": "幸运哥哥"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-14",
+        "preset": "mxdc",
+        "at": 1797627687337,
+        "order": 14,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-14",
+        "preset": "mxdc",
+        "at": 1797627687337,
+        "order": 14,
+        "status": "read",
+        "type": "megaphone",
+        "text": "组我！！！！",
+        "author": "京都鞠少"
+      }
+    },
+    {
+      "stage": "compact"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-15",
+        "preset": "mxdc",
+        "at": 1797627687837,
+        "order": 15,
+        "status": "reading",
+        "type": "unknown",
+        "text": ""
+      }
+    },
+    {
+      "stage": "reading"
+    },
+    {
+      "row": {
+        "id": "ef7d7039-af40-4788-a6b7-cdc01094684b-15",
+        "preset": "mxdc",
+        "at": 1797627687837,
+        "order": 15,
+        "status": "read",
+        "type": "megaphone",
+        "text": "21线绝壁1来血包和花",
+        "author": "矜持无常"
+      }
+    },
+    {
+      "stage": "compact"
+    }
+  ],
+  "loot": {
+    "version": 1,
+    "acceptedCount": 0,
+    "initialized": true,
+    "mesos": 0,
+    "items": [],
+    "gaps": [
+      {
+        "reason": "location",
+        "startedAt": 1797627657654,
+        "endedAt": 1797627658337
+      }
+    ],
+    "recent": []
+  },
+  "session": {
+    "statistics": {
+      "elapsed": 35769,
+      "gained": 2159,
+      "average": 217294.3051245492,
+      "realtime": null,
+      "approximate": false,
+      "status": "ready",
+      "levels": 0,
+      "chart": {
+        "from": 1797627393348,
+        "to": 1797627693348,
+        "points": [
+          {
+            "at": 1797627657579,
+            "value": null,
+            "segment": -1,
+            "approximate": false,
+            "windowMs": 10000
+          },
+          {
+            "at": 1797627667579,
+            "value": null,
+            "segment": -1,
+            "approximate": false,
+            "windowMs": 10000
+          },
+          {
+            "at": 1797627677579,
+            "value": 287926.9008448199,
+            "segment": 0,
+            "windowMs": 17992,
+            "approximate": true
+          },
+          {
+            "at": 1797627687579,
+            "value": 266689.1111746213,
+            "segment": 0,
+            "windowMs": 27992,
+            "approximate": true
+          }
+        ],
+        "gaps": [
+          {
+            "from": 1797627659587,
+            "to": 1797627669587,
+            "reason": "warming",
+            "windowMs": 10000
+          }
+        ],
+        "average": 217294.3051245492,
+        "recent": {
+          "value": 268013.7931034483,
+          "at": 1797627688587,
+          "windowMs": 29000,
+          "continuousMs": 29000,
+          "approximate": false,
+          "windowStartAt": 1797627659587,
+          "status": "ready"
+        },
+        "approximate": false
+      },
+      "view": {
+        "realtime": {
+          "approximate": false,
+          "unit": "exp",
+          "etaMs": 17845450.20842983,
+          "value": 217294.3051245492,
+          "etaRate": 268013.7931034483,
+          "etaRateSource": "realtime",
+          "held": false,
+          "hidden": false,
+          "recovery": false,
+          "pending": false,
+          "point": {
+            "level": 74,
+            "absolute": 1225249,
+            "ratio": 0.47979999999999995,
+            "requiredExp": 2553812,
+            "requiredExpApproximate": true,
+            "percentagePrecision": 2
+          },
+          "level": 74,
+          "netGain": 2159,
+          "allowTrend": false
+        },
+        "average": {
+          "approximate": false,
+          "unit": "exp",
+          "etaMs": 22010824.431218155,
+          "value": 217294.3051245492,
+          "etaRate": 217294.3051245492,
+          "etaRateSource": "average",
+          "held": false,
+          "hidden": false,
+          "recovery": false,
+          "pending": false,
+          "point": {
+            "level": 74,
+            "absolute": 1225249,
+            "ratio": 0.47979999999999995,
+            "requiredExp": 2553812,
+            "requiredExpApproximate": true,
+            "percentagePrecision": 2
+          },
+          "level": 74,
+          "netGain": 2159,
+          "allowTrend": false
+        }
+      },
+      "mesos": {
+        "start": null,
+        "current": null,
+        "change": null,
+        "gained": null,
+        "perHour": null
+      }
+    },
+    "loot": {
+      "version": 1,
+      "acceptedCount": 0,
+      "initialized": true,
+      "mesos": 0,
+      "items": [],
+      "gaps": [
+        {
+          "reason": "location",
+          "startedAt": 1797627657654,
+          "endedAt": 1797627658337
+        }
+      ],
+      "recent": []
+    },
+    "consumption": []
+  }
+}

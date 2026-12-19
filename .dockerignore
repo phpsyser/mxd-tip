@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-validation
+.tools
+.reference
+.git
+validation-output
+docs/validation
+tests
+validation.html
+ui-validation.html
+replay-validation.html
+public/runtime
+*.log

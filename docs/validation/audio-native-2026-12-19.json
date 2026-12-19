@@ -1,0 +1,24 @@
+{
+  "createdAt": "2026-12-18T21:11:24.254Z",
+  "manualBinding": true,
+  "checks": [],
+  "audioChecks": [
+    {
+      "name": "浏览器原生语音：Microsoft Huihui - Chinese (Simplified, PRC)",
+      "passed": false,
+      "detail": "{\"voice\":\"Microsoft Huihui - Chinese (Simplified, PRC)\",\"localService\":true,\"userActivation\":true} · 结束前没有开始事件",
+      "events": [
+        {
+          "event": "requested",
+          "at": 1797628269512
+        },
+        {
+          "event": "ended (elapsed=6.800000190734863)",
+          "at": 1797628269519
+        }
+      ]
+    }
+  ],
+  "chatUpdates": [],
+  "samples": []
+}

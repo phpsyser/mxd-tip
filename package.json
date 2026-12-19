@@ -1,0 +1,45 @@
+{
+  "name": "fjweb",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/runtime.mjs",
+    "predev": "node scripts/runtime.mjs",
+    "prebuild": "node scripts/runtime.mjs && node scripts/verify-assets.mjs",
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "build:validation": "npm run prebuild && tsc -b && vite build --mode validation",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run --maxWorkers=1",
+    "check": "tsc -b && vitest run --maxWorkers=1",
+    "verify:assets": "node scripts/verify-assets.mjs"
+  },
+  "dependencies": {
+    "@techstark/opencv-js": "4.10.0-release.1",
+    "antd": "6.7.4",
+    "clipper-lib": "6.4.2",
+    "idb": "^8.0.3",
+    "js-yaml": "4.3.3",
+    "lucide-react": "^0.577.0",
+    "onnxruntime-web": "1.29.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "uplot": "1.6.32",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "@types/pngjs": "6.0.5",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "5.1.4",
+    "esbuild": "0.28.1",
+    "happy-dom": "21.0.4",
+    "pngjs": "7.0.0",
+    "postcss": "8.5.35",
+    "typescript": "~5.9.3",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}
