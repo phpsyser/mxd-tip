@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { BuffPlayback } from '../src/services/buff-playback'
 import { decodeAudio, deleteAudio, importAudio, listAudio, releaseAudioCache } from '../src/services/custom-audio'
-import { unlockAudio } from '../src/services/notifications'
+import { unlockAudio } from '../src/services/audio-context'
 import { chineseVoiceKind, matchingVoices, voiceId } from '../src/services/maple-buff-speech'
 
 export type AudioCheck = { name: string; passed: boolean; detail?: string; events?: Array<{ event: string; at: number }> }

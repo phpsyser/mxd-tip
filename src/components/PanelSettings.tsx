@@ -1,7 +1,8 @@
-import { App, Button, InputNumber, Modal, Radio, Slider, Switch, Tooltip } from 'antd'
+import { Button, Modal, Radio, Switch, Tooltip } from 'antd'
 import { Bell, CircleHelp, Clock3, Link2, MessageSquareText, TrendingUp, X } from 'lucide-react'
 import type { Settings } from '../domain/types'
 import { assetUrl } from '../services/assets'
+import { AlertSettings } from './AlertSettings'
 import './PanelSettings.css'
 
 export type SettingsPanel = 'experience' | 'loot' | 'vitals' | 'alerts' | 'chat'
@@ -9,10 +10,9 @@ const titles = { experience: '经验设置', loot: '战利品设置', vitals: '�
 const icons = { experience: 'exp', loot: 'mesos', vitals: 'hp' }
 const frequencies = [4, 8, 10, 20, 30] as const
 
-export function PanelSettings({ panel, settings, onChange, onClose }: {
-  panel: SettingsPanel | null; settings: Settings; onChange: (settings: Settings) => Promise<void>; onClose: () => void
+export function PanelSettings({ panel, settings, onChange, onClose, onTestSound }: {
+  panel: SettingsPanel | null; settings: Settings; onChange: (settings: Settings) => Promise<void>; onClose: () => void; onTestSound: () => Promise<void>
 }) {
-  const { message } = App.useApp()
   function toggle(key: 'lootEnabled' | 'mesosEnabled' | 'vitalsEnabled' | 'sound' | 'chatEnabled', title: string, hint: string) {
     return <div className="panel-setting-toggle"><div><strong>{title}</strong><p>{hint}</p></div><Switch aria-label={title} checked={settings[key]} onChange={checked => void onChange({ ...settings, [key]: checked })} /></div>
   }
@@ -25,11 +25,6 @@ export function PanelSettings({ panel, settings, onChange, onClose }: {
     {panel === 'chat' && toggle('chatEnabled', '聊天记录识别', '读取游戏内新消息')}
     {panel === 'vitals' && toggle('vitalsEnabled', 'HP / MP 识别', '实时读取血量与蓝量')}
     {(panel === 'loot' || panel === 'vitals' || panel === 'chat') && <div className="frequency-setting"><div className="frequency-heading"><strong id="frequency-label">识别频率</strong><span>{settings.captureFps} FPS{settings.captureFps === 30 ? ' · 默认' : ''}</span><Tooltip title="30 FPS 为原版默认事件采样。降低频率可减少 CPU 占用，但可能漏过密集拾取或快速消息。主 OCR 每秒最多一次，新提醒扫描每秒最多四次。"><Button type="text" aria-label="了解识别频率" icon={<CircleHelp size={14} />} /></Tooltip></div><Radio.Group aria-labelledby="frequency-label" className="setting-segments frequency-segments" value={settings.captureFps} onChange={event => void onChange({ ...settings, captureFps: event.target.value })} options={frequencies.map(fps => ({ value: fps, label: <><b>{fps}</b><small> FPS</small></> }))} /><p><Link2 size={14} />拾取、聊天、快捷消耗与异常提醒共用</p></div>}
-    {panel === 'alerts' && <>
-      {toggle('sound', '声音提醒', '检测到事件时播放提示音')}
-      <Slider aria-label="提醒音量" value={settings.volume} onChange={volume => void onChange({ ...settings, volume })} />
-      <div className="panel-setting-toggle"><div><strong>桌面通知</strong><p>需要浏览器通知权限</p></div><Switch aria-label="桌面通知" checked={settings.notifications} onChange={async checked => { if (checked) { if (!('Notification' in window)) { void message.warning('当前浏览器不支持桌面通知'); return } if (await Notification.requestPermission() !== 'granted') { void message.warning('未获得通知权限，仍可使用声音提醒'); return } } await onChange({ ...settings, notifications: checked }) }} /></div>
-      <div className="panel-setting-toggle"><div><strong>掉台距离</strong><p>黄点低于校准台面的像素数</p></div><InputNumber aria-label="掉台距离" min={1} max={30} value={settings.fallMargin} onChange={value => { if (value !== null) void onChange({ ...settings, fallMargin: value }) }} suffix="px" style={{ width: 90 }} /></div>
-    </>}
+    {panel === 'alerts' && <AlertSettings settings={settings} onChange={onChange} onTestSound={onTestSound} />}
   </Modal>
 }

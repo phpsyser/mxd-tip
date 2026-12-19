@@ -35,4 +35,15 @@
 .frequency-segments small{font-size:9px;font-weight:600}
 .frequency-segments b{font-size:13px;font-weight:650}
 .frequency-setting>p{display:flex;align-items:center;gap:6px;margin:12px 0 6px;font-size:11px;color:#7d8983}
+.alert-settings .panel-setting-toggle{padding:16px 0}
+.alert-volume{display:flex;align-items:center;gap:8px;font-size:12px;color:#66736f}
+.alert-volume strong{color:#1b2422;font-variant-numeric:tabular-nums}
+.alert-volume .ant-btn{margin-left:auto}
+.alert-channel{border-top:1px solid #dce3e1;padding-bottom:16px}
+.alert-channel-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.alert-channel-actions>span{font-size:11px;color:#66736f}
+.alert-channel .ant-input-password+.alert-channel-actions{margin-top:10px}
+.alert-setting-note,.alert-setting-status{margin:9px 0 0;font-size:12px;line-height:1.6;color:#66736f;overflow-wrap:anywhere}
+.alert-setting-status{color:#1b2422}
+.alert-channel+.panel-setting-toggle{border-top:1px solid #dce3e1}
 @media(max-width:399px){.experience-setting{grid-template-columns:minmax(0,1fr);gap:10px}.panel-settings .ant-modal-body{padding-inline:20px}.panel-settings .ant-modal-header{padding-left:20px}}

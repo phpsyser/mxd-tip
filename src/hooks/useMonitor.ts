@@ -5,7 +5,8 @@ import { emptyLoot, type Loot } from '../domain/loot'
 import { ChatHistory } from '../domain/chat-history'
 import type { Journey } from '../domain/journey'
 import { VisionClient } from '../services/vision-client'
-import { notify, unlockAudio } from '../services/notifications'
+import { NotificationDelivery } from '../services/notifications'
+import { unlockAudio } from '../services/audio-context'
 import { BuffAudio } from '../services/buff-audio'
 import { releaseAudioCache } from '../services/custom-audio'
 import type { BuffNoticeKind } from '../domain/buff-audio'
@@ -36,11 +37,15 @@ export function useMonitor(settings: Settings) {
   const [journey, setJourney] = useState<Journey | null>(null)
   const [captureInterrupted, setCaptureInterrupted] = useState(false), interruptedRef = useRef(false)
   const buffAudio = useRef<BuffAudio | null>(null)
-  useEffect(() => { settingsRef.current = settings; buffAudio.current?.queue.reconcile() }, [settings])
+  const notifications = useRef<NotificationDelivery | null>(null)
+  useEffect(() => { settingsRef.current = settings; notifications.current?.reconcile(); buffAudio.current?.queue.reconcile() }, [settings])
   useEffect(() => {
     const audio = new BuffAudio(() => settingsRef.current, reason => setError(`BUFF 语音：${reason}`))
+    const delivery = new NotificationDelivery(() => settingsRef.current, setError, busy => audio.setSuspended(busy))
     buffAudio.current = audio
-    return () => { audio.stop(); buffAudio.current = null; releaseAudioCache() }
+    notifications.current = delivery
+    if (typeof speechSynthesis !== 'undefined') speechSynthesis.getVoices()
+    return () => { delivery.stop(); audio.stop(); notifications.current = null; buffAudio.current = null; releaseAudioCache() }
   }, [])
   useEffect(() => {
     scheduler.current?.setInterval(1000 / settings.captureFps)
@@ -58,7 +63,7 @@ export function useMonitor(settings: Settings) {
     setState('idle'); setReading(null); setLastFrame(0)
     interruptedRef.current = false; setCaptureInterrupted(false)
     setChatStage('waiting')
-    buffAudio.current?.stop(); releaseAudioCache()
+    notifications.current?.stop(); buffAudio.current?.stop(); releaseAudioCache()
   }, [])
   useEffect(() => () => stop(), [stop])
   useEffect(() => {
@@ -76,6 +81,7 @@ export function useMonitor(settings: Settings) {
     if (!window.isSecureContext || !navigator.mediaDevices?.getDisplayMedia) { setError('窗口共享需要 HTTPS，以及支持屏幕共享的桌面版 Chrome 或 Edge。'); return }
     connecting.current = true
     const requestedAt = generation.current
+    if (settingsRef.current.sound) void unlockAudio().catch(cause => { if (requestedAt === generation.current) setError(`声音启用失败：${cause.message}`) })
     let selected: MediaStream
     try { selected = await navigator.mediaDevices.getDisplayMedia({ video: { frameRate: { ideal: settingsRef.current.captureFps, max: settingsRef.current.captureFps }, displaySurface: 'window' }, audio: false }) }
     catch (cause) { connecting.current = false; if (!(cause instanceof DOMException && cause.name === 'NotAllowedError')) setError(cause instanceof Error ? cause.message : String(cause)); return }
@@ -90,7 +96,6 @@ export function useMonitor(settings: Settings) {
       void disconnect()
     }
     try {
-      await unlockAudio()
       if (current !== generation.current) return
       if (track.readyState === 'ended') throw new Error('窗口共享已结束，请重新选择窗口')
       const player = document.createElement('video'); player.muted = true; player.playsInline = true; player.srcObject = selected; video.current = player
@@ -134,13 +139,14 @@ export function useMonitor(settings: Settings) {
           if (signal.aborted || current !== generation.current || epoch !== captureEpoch) return false
           if (interruptedRef.current && !track.muted) { interruptedRef.current = false; setCaptureInterrupted(false); lastTick.current = Date.now() }
           setReading(result); setLastFrame(Date.now())
+          notifications.current?.audio.checkPlayback()
           if (result.buffAudio) buffAudio.current?.update(result.buffAudio)
           if (result.statistics) { setStatistics(result.statistics); elapsedRef.current = result.statistics.elapsed; setElapsed(result.statistics.elapsed) }
           if (recordingRef.current === 'recording') { if (result.loot) setLoot(result.loot); setConsumption(result.consumption) }
           const received = result.events.filter(event => !(event.kind in settingsRef.current.alerts) || settingsRef.current.alerts[event.kind as keyof Settings['alerts']]).map(event => ({ ...event, id: crypto.randomUUID(), time: Date.now() }))
           if (received.length) {
             setEvents(previous => [...received, ...previous].slice(0, 200))
-            received.forEach(event => notify(event, settingsRef.current))
+            received.forEach(event => notifications.current?.send(event))
           }
           return true
         } catch (cause) {
@@ -223,13 +229,19 @@ export function useMonitor(settings: Settings) {
     }, cancel: async () => { if (current === generation.current && !disconnectTask.current) await worker.cancelLootEdit(edit.token) } }
   }, [])
   async function previewBuff(itemId: string, kind: BuffNoticeKind) {
+    if (notifications.current?.audio.busy) throw new Error('正在播报异常提醒，请稍后试听 BUFF')
     await unlockAudio()
+    if (notifications.current?.audio.busy) throw new Error('正在播报异常提醒，请稍后试听 BUFF')
     const item = settingsRef.current.buffs.find(item => item.id === itemId)
     if (!item) throw new Error('该 BUFF 已移除')
     const audioId = item.customAudioEnabled ? (kind === 'missing' ? item.missingCustomAudioId : item.customAudioId) ?? '' : undefined
     await buffAudio.current?.queue.preview(item.name, audioId, kind)
   }
-  async function testSound() { await unlockAudio(); notify({ id: 'test', kind: 'lie', message: '提醒测试成功', time: Date.now() }, { ...settingsRef.current, sound: true }) }
+  async function testSound() {
+    if (!settingsRef.current.volume) throw new Error('请先调高提醒音量')
+    await unlockAudio()
+    notifications.current?.audio.enqueue({ id: 'test', kind: 'lie', message: '提醒声音测试', time: Date.now() }, true)
+  }
   return { state, progress, error, setError, reading, recording, controlling, elapsed, events, setEvents, loot, setLootPrice, beginLootEdit, consumption, setConsumed, previewBuff, chatMessages, chatStage, lastFrame, statistics, journey, captureInterrupted, connect, stop: disconnect, start, pause, end, snapshot, calibrate, testSound }
 }
 export type Monitor = ReturnType<typeof useMonitor>

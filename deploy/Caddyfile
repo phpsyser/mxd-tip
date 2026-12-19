@@ -7,7 +7,7 @@
 		Permissions-Policy "camera=(), microphone=(), geolocation=()"
 	}
 	@page not path /assets/worker-*.js /assets/ocr.worker-*.js
-	header @page Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+	header @page Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https:; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
 	# OpenCV's Emscripten bindings compile functions. Keep that permission inside
 	# the two inference workers; the document does not allow JavaScript eval.
 	@visionWorkers path /assets/worker-*.js /assets/ocr.worker-*.js

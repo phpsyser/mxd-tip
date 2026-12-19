@@ -28,6 +28,7 @@ export type Settings = {
   volume: number
   speech: import('./buff-audio').SpeechPreferences
   notifications: boolean
+  bark: { enabled: boolean; link: string }
   alerts: Record<'lie' | 'fall' | 'disconnect' | 'scroll', boolean>
   fallMargin: number
   regions: Partial<Record<RegionKey, Rect>>
@@ -108,7 +109,8 @@ export type WorkerResult = Reading | SessionResult | import('./loot').Loot | imp
 export type WorkerResponse = { id: number; result?: WorkerResult; error?: string; progress?: string; chat?: ChatUpdate; journey?: import('./journey').Journey | null }
 export const defaults: Settings = {
   version: 1, unit: 'hour', eta: 'realtime', lootEnabled: true, mesosEnabled: true, chatEnabled: true, vitalsEnabled: true, captureFps: 30,
-  sound: true, volume: 70, speech: { voice: '', rate: 1.5, volume: 100 }, notifications: false,
+  sound: true, volume: 100, speech: { voice: '', rate: 1.5, volume: 100 }, notifications: false,
+  bark: { enabled: false, link: '' },
   alerts: { lie: true, fall: false, disconnect: true, scroll: true },
   fallMargin: 3, regions: {}, buffs: [], consumables: [],
 }

@@ -1,10 +1,11 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { BuffAudio } from '../src/services/buff-audio'
+import { AlertAudio } from '../src/services/alert-audio'
 import { defaults, defaultBuffReminders, type Settings } from '../src/domain/types'
 import type { BuffAudioUpdate, BuffNotice, BuffObservation } from '../src/domain/buff-audio'
 
 vi.mock('../src/services/custom-audio', () => ({ decodeAudio: vi.fn() }))
-vi.mock('../src/services/notifications', () => ({ audioContext: vi.fn() }))
+vi.mock('../src/services/audio-context', () => ({ audioContext: vi.fn() }))
 const voice = { voiceURI: 'local-zh', name: '中文', lang: 'zh-CN', localService: true } as SpeechSynthesisVoice
 const spoken: SpeechSynthesisUtterance[] = []
 let audio: BuffAudio, settings: Settings, failure: ReturnType<typeof vi.fn<(reason: string) => void>>, synthesis: { speaking: boolean; pending: boolean; getVoices: ReturnType<typeof vi.fn>; speak: ReturnType<typeof vi.fn>; cancel: ReturnType<typeof vi.fn> }
@@ -29,6 +30,18 @@ beforeEach(() => {
 afterEach(() => { audio.stop(); vi.restoreAllMocks(); vi.unstubAllGlobals() })
 
 describe('原版 BUFF 语音队列与浏览器播放适配', () => {
+  it('测谎打断 BUFF，播报期间不抢占测谎，结束后可继续新 BUFF 提醒', async () => {
+    const alerts = new AlertAudio(() => settings, failure, busy => audio.setSuspended(busy))
+    try {
+      audio.update(update([notice('A', 0)])); await flush()
+      alerts.enqueue({ id: 'lie', kind: 'lie', message: '测谎', time: 1000 }); await flush()
+      audio.update(update([notice('B', 1)])); await flush()
+      expect(spoken.map(row => row.text)).toEqual(['A即将结束', '测谎来了'])
+      finish(); await flush(); audio.update(update([notice('B', 1)])); await flush()
+      expect(spoken.map(row => row.text)).toEqual(['A即将结束', '测谎来了', 'B即将结束'])
+      expect(failure).not.toHaveBeenCalled()
+    } finally { alerts.stop() }
+  })
   it('按 BUFF 顺序串行播报；同一周期重复事件只进入一次队列', async () => {
     audio.update(update([notice('B', 1), notice('A', 0)])); await flush()
     expect(spoken.map(row => row.text)).toEqual(['A即将结束'])

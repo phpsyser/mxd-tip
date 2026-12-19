@@ -1,5 +1,5 @@
 import { openDB } from 'idb'
-import { audioContext } from './notifications'
+import { audioContext } from './audio-context'
 
 export const audioAccept = '.mp3,.wav,.m4a,.ogg,.webm'
 export type AudioClip = { id: string; name: string; size: number; duration: number; blob: Blob }

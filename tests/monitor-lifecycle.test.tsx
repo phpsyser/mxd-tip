@@ -11,9 +11,10 @@ const fake = vi.hoisted(() => ({
   init: vi.fn<() => Promise<void>>(),
   order: [] as string[],
 }))
-vi.mock('../src/services/notifications', () => ({ unlockAudio: async () => {}, notify: vi.fn() }))
+vi.mock('../src/services/audio-context', () => ({ unlockAudio: async () => {} }))
+vi.mock('../src/services/notifications', () => ({ NotificationDelivery: class { audio = { busy: false, enqueue: vi.fn(), checkPlayback: vi.fn() }; send = vi.fn(); stop = vi.fn(); reconcile = vi.fn() } }))
 vi.mock('../src/services/custom-audio', () => ({ releaseAudioCache: vi.fn() }))
-vi.mock('../src/services/buff-audio', () => ({ BuffAudio: class { queue = { reconcile: vi.fn(), preview: vi.fn() }; update = vi.fn(); stop = vi.fn() } }))
+vi.mock('../src/services/buff-audio', () => ({ BuffAudio: class { queue = { reconcile: vi.fn(), preview: vi.fn() }; update = vi.fn(); stop = vi.fn(); setSuspended = vi.fn() } }))
 vi.mock('../src/services/vision-client', () => ({ VisionClient: class {
   init = fake.init
   session = vi.fn(async (action: string) => { fake.order.push(action); return { statistics: null, loot: emptyLoot, consumption: [] } })

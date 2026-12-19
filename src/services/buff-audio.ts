@@ -6,6 +6,7 @@ import { BuffSpeechQueue } from './maple-buff-speech'
 export class BuffAudio {
   private evidence: BuffAudioUpdate = { observations: [], raw: [], notices: [] }
   private settings: () => Settings
+  private suspended = false
   readonly queue: BuffSpeechQueue
   constructor(settings: () => Settings, failed: (reason: string) => void) {
     this.settings = settings
@@ -16,8 +17,14 @@ export class BuffAudio {
   }
   update(update: BuffAudioUpdate) {
     this.evidence = update
+    if (this.suspended) return
     this.queue.reconcile()
     if (this.settings().sound) this.queue.enqueue(update.notices)
+  }
+  setSuspended(suspended: boolean) {
+    if (this.suspended === suspended) return
+    this.suspended = suspended
+    if (suspended) this.queue.stop()
   }
   stop() { this.queue.stop(); this.evidence = { observations: [], raw: [], notices: [] } }
 }
