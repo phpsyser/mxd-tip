@@ -1,6 +1,7 @@
 import { App, Button, InputNumber, Modal, Radio, Slider, Switch, Tooltip } from 'antd'
 import { Bell, CircleHelp, Clock3, Link2, MessageSquareText, TrendingUp, X } from 'lucide-react'
 import type { Settings } from '../domain/types'
+import { assetUrl } from '../services/assets'
 import './PanelSettings.css'
 
 export type SettingsPanel = 'experience' | 'loot' | 'vitals' | 'alerts' | 'chat'
@@ -15,7 +16,7 @@ export function PanelSettings({ panel, settings, onChange, onClose }: {
   function toggle(key: 'lootEnabled' | 'mesosEnabled' | 'vitalsEnabled' | 'sound' | 'chatEnabled', title: string, hint: string) {
     return <div className="panel-setting-toggle"><div><strong>{title}</strong><p>{hint}</p></div><Switch aria-label={title} checked={settings[key]} onChange={checked => void onChange({ ...settings, [key]: checked })} /></div>
   }
-  return <Modal centered className={`panel-settings ${panel === 'experience' ? 'experience-settings' : ''}`} width={420} open={panel !== null} onCancel={onClose} footer={null} closeIcon={<X size={16} />} title={<span className="panel-settings-title">{panel === 'alerts' ? <Bell size={20} /> : panel === 'chat' ? <MessageSquareText size={20} /> : panel && <img src={`/images/${icons[panel]}.png`} alt="" />}{panel && titles[panel]}</span>}>
+  return <Modal centered className={`panel-settings ${panel === 'experience' ? 'experience-settings' : ''}`} width={420} open={panel !== null} onCancel={onClose} footer={null} closeIcon={<X size={16} />} title={<span className="panel-settings-title">{panel === 'alerts' ? <Bell size={20} /> : panel === 'chat' ? <MessageSquareText size={20} /> : panel && <img src={assetUrl(`/images/${icons[panel]}.png`)} alt="" />}{panel && titles[panel]}</span>}>
     {panel === 'experience' && <>
       <div className="experience-setting"><div className="experience-setting-label"><Clock3 size={16} /><strong id="unit-label">显示单位</strong><Tooltip trigger={['hover', 'focus', 'click']} title="统一经验与金币的效率显示单位，不改变识别频率。"><Button type="text" aria-label="了解显示单位" icon={<CircleHelp size={14} />} /></Tooltip></div><Radio.Group aria-labelledby="unit-label" className="setting-segments" value={settings.unit} onChange={event => void onChange({ ...settings, unit: event.target.value })} options={[{ value: 'hour', label: '小时' }, { value: 'minute', label: '分钟' }]} /></div>
       <div className="experience-setting"><div className="experience-setting-label"><TrendingUp size={16} /><strong id="eta-label">升级预估</strong><Tooltip trigger={['hover', 'focus', 'click']} title="实时速度按近期效率估算；平均速度按本次记录的平均效率估算。只影响预计升级时间。"><Button type="text" aria-label="了解升级预估" icon={<CircleHelp size={14} />} /></Tooltip></div><Radio.Group aria-labelledby="eta-label" className="setting-segments" value={settings.eta} onChange={event => void onChange({ ...settings, eta: event.target.value })} options={[{ value: 'realtime', label: '实时速度' }, { value: 'average', label: '平均速度' }]} /></div>

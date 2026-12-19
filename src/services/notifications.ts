@@ -1,4 +1,5 @@
 import { alertNames, type AlertEvent, type Settings } from '../domain/types'
+import { assetUrl } from './assets'
 
 let audio: AudioContext | undefined
 export function audioContext() { return audio ??= new AudioContext() }
@@ -22,6 +23,6 @@ export function notify(event: AlertEvent, settings: Settings) {
     }
   }
   if (settings.notifications && Notification.permission === 'granted') {
-    new Notification(alertNames[event.kind], { body: event.message, icon: '/images/maple-leaf.png', tag: event.kind })
+    new Notification(alertNames[event.kind], { body: event.message, icon: assetUrl('/images/maple-leaf.png'), tag: event.kind })
   }
 }

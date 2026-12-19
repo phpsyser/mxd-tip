@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { assetUrl } from './assets'
 
 const image = z.string().startsWith('/').refine(value => !value.startsWith('//'), '图像必须由本站提供')
 const integer = z.number().int().nonnegative()
@@ -22,16 +23,19 @@ export function matchingMaps(maps: MapInfo[], name: string) {
   return maps.filter(map => mapNameKey(map.name) === key)
 }
 export async function findMaps(name: string) {
-  index ??= json('/catalog/maps.json').then(value => indexSchema.parse(value).items).catch(error => { index = undefined; throw error })
+  index ??= json(assetUrl('/catalog/maps.json')).then(value => {
+    const parsed = indexSchema.parse(value)
+    return parsed.items.map(map => ({ ...map, image: map.image ? assetUrl(map.image) : null, monsters: map.monsters.map(monster => ({ ...monster, icon: assetUrl(monster.icon) })) }))
+  }).catch(error => { index = undefined; throw error })
   return matchingMaps(await index, name)
 }
 export function loadMapDetail(id: number): Promise<MapDetail> {
   const saved = details.get(id)
   if (saved) return saved
-  const loading = json(`/catalog/maps/${id}.json`).then(value => {
+  const loading = json(assetUrl(`/catalog/maps/${id}.json`)).then(value => {
     const detail = mapDetailSchema.parse(value)
     if (detail.mapId !== id) throw new Error('地图资料编号不匹配')
-    return detail
+    return { ...detail, monsters: detail.monsters.map(monster => ({ ...monster, icon: assetUrl(monster.icon) })), drops: detail.drops.map(drop => ({ ...drop, icon: drop.icon ? assetUrl(drop.icon) : null })) }
   }).catch(error => { details.delete(id); throw error })
   details.set(id, loading)
   if (details.size > 16) details.delete(details.keys().next().value!)

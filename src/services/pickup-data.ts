@@ -1,6 +1,7 @@
 import { z } from 'zod'
 import type { CatalogFailure, PickupCatalogItem, PickupCatalogMatch } from '../vendor/maple/pickups/types'
 import { mapNameKey } from './maps'
+import { assetUrl } from './assets'
 
 const rowSchema = z.object({ id: z.number().int().positive(), name: z.string().min(1), nameEn: z.string().optional(), sellPrice: z.number().int().nonnegative().nullable(), hasIcon: z.boolean() })
 const itemsSchema = z.object({ version: z.literal(1), items: z.array(rowSchema) })
@@ -24,7 +25,7 @@ export function failureOf(error: unknown, stage: CatalogFailure['stage']): Catal
 }
 async function read<T>(path: string, schema: z.ZodType<T>, stage: CatalogFailure['stage']): Promise<T> {
   let response: Response
-  try { response = await fetch(path, { signal: AbortSignal.timeout(20_000) }) }
+  try { response = await fetch(assetUrl(path), { signal: AbortSignal.timeout(20_000) }) }
   catch (error) { throw new CatalogError({ stage, reason: error instanceof Error && error.name === 'TimeoutError' ? 'timeout' : 'network' }) }
   if (!response.ok) throw new CatalogError({ stage, reason: 'http', httpStatus: response.status })
   if (!response.headers.get('content-type')?.includes('application/json')) throw new CatalogError({ stage, reason: 'invalid-data' })

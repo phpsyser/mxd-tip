@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { assetUrl } from './assets'
 
 const entry = z.object({
   key: z.string().min(1), id: z.string().min(1), name: z.string().min(1),
@@ -15,11 +16,11 @@ const catalogs = new Map<CatalogKind, Promise<CatalogEntry[]>>()
 export function loadCatalog(kind: CatalogKind): Promise<CatalogEntry[]> {
   const saved = catalogs.get(kind)
   if (saved) return saved
-  const loading = fetch(`/catalog/${kind}.json`).then(async response => {
+  const loading = fetch(assetUrl(`/catalog/${kind}.json`)).then(async response => {
     if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) throw new Error('在线图标暂不可用')
     const catalog = schema.safeParse(await response.json())
     if (!catalog.success) throw new Error('图标目录格式不正确')
-    return catalog.data.items
+    return catalog.data.items.map(item => ({ ...item, icon: item.icon ? assetUrl(item.icon) : null }))
   }).catch(error => { catalogs.delete(kind); throw error })
   catalogs.set(kind, loading)
   return loading

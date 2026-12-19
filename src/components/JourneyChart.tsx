@@ -9,6 +9,7 @@ import { buildChartModel, paddedRange } from '../vision/maple-journey.js'
 import type { Journey, JourneyRate } from '../domain/journey'
 import 'uplot/dist/uPlot.min.css'
 import './JourneyChart.css'
+import { assetUrl } from '../services/assets'
 
 type Range = { min: number; max: number }
 type Preset = 'all' | 15 | 5 | null
@@ -139,7 +140,7 @@ export const JourneyChart = memo(function JourneyChart({ journey, elapsed, avera
   const selectedX = selected ? layout.left + (selected.source.capturedAt / 1000 - range.min) / span * layout.width : -1
   const relative = journeyRelativeRate(selected?.value ?? null, average)
   return <div ref={outer} className={`leveling-journey ${mode === 'pan' ? 'is-panning' : ''} ${interacting ? 'is-interacting' : ''}`}>
-    <div ref={header} className="journey-header"><div ref={heading} className="journey-heading"><h2><img src="/images/maple-leaf.png" width="18" height="18" alt="" />升级效率趋势</h2><dl className="journey-summary"><div><dt>近期效率</dt><dd>{recent}</dd></div></dl></div><div ref={toolbar} className={`journey-toolbar ${collapsed ? 'is-measuring' : ''}`} inert={collapsed} aria-hidden={collapsed}>{controls}</div>{collapsed && <Popover title="图表操作" trigger="click" placement="bottomRight" open={menu} onOpenChange={setMenu} content={<div className="journey-controls-dialog" onKeyDown={event => { if (event.key === 'Escape') setMenu(false) }}>{controls}</div>}><button className="journey-more-button" aria-label="图表操作" aria-expanded={menu}><MoreHorizontal /></button></Popover>}</div>
+    <div ref={header} className="journey-header"><div ref={heading} className="journey-heading"><h2><img src={assetUrl('/images/maple-leaf.png')} width="18" height="18" alt="" />升级效率趋势</h2><dl className="journey-summary"><div><dt>近期效率</dt><dd>{recent}</dd></div></dl></div><div ref={toolbar} className={`journey-toolbar ${collapsed ? 'is-measuring' : ''}`} inert={collapsed} aria-hidden={collapsed}>{controls}</div>{collapsed && <Popover title="图表操作" trigger="click" placement="bottomRight" open={menu} onOpenChange={setMenu} content={<div className="journey-controls-dialog" onKeyDown={event => { if (event.key === 'Escape') setMenu(false) }}>{controls}</div>}><button className="journey-more-button" aria-label="图表操作" aria-expanded={menu}><MoreHorizontal /></button></Popover>}</div>
     <div className="journey-chart-motion">
       {usable && <div className="journey-background" style={{ left: layout.left, top: layout.top, width: layout.width, height: layout.height }} aria-hidden>{intervals.maps.map((interval: { from: number; to: number; label: string | null }, i: number) => <div key={`${interval.from}-${i}`} className={`journey-map-band ${i % 2 ? 'alternate' : ''}`} style={intervalStyle(interval.from, interval.to)}>{Math.max(0, Math.min(range.max, interval.to / 1000) - Math.max(range.min, interval.from / 1000)) / span * layout.width >= 100 && <span className="journey-map-label">{interval.label ?? '未知'}</span>}</div>)}{intervals.gaps.map((interval: { from: number; to: number }) => <div key={interval.from} className="journey-gap-band" style={intervalStyle(interval.from, interval.to)} />)}</div>}
       <div ref={root} className={`journey-chart ${usable ? '' : 'has-no-rates'}`} role="group" tabIndex={0} aria-label="升级效率趋势图" aria-keyshortcuts="+ - ArrowLeft ArrowRight Home End Enter Escape" onKeyDown={event => {

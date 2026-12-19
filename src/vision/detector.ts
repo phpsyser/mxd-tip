@@ -1,6 +1,7 @@
 import cvModule from '@techstark/opencv-js'
 import type { Mat } from '@techstark/opencv-js'
 import type { Pixels } from './pixels'
+import { assetUrl } from '../services/assets'
 
 export class TemplateDetector {
   private cv!: typeof cvModule
@@ -13,7 +14,7 @@ export class TemplateDetector {
     this.cv = cvModule
     if (!this.cv.Mat) await new Promise<void>(resolve => { this.cv.onRuntimeInitialized = resolve })
     this.small = new this.cv.Mat(); this.scores = new this.cv.Mat()
-    const response = await fetch('/templates/lie-detector.png')
+    const response = await fetch(assetUrl('/templates/lie-detector.png'))
     if (!response.ok) throw new Error('测谎模板加载失败')
     const image = await createImageBitmap(await response.blob())
     const canvas = new OffscreenCanvas(image.width, image.height), context = canvas.getContext('2d')!

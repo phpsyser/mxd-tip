@@ -3,6 +3,7 @@ import { Button, Input, Select } from 'antd'
 import { ArrowDown, MessageSquareText, Search, Settings } from 'lucide-react'
 import type { ChatMessage, ChatStage } from '../domain/types'
 import { compareChatMessages } from '../domain/chat-history'
+import { assetUrl } from '../services/assets'
 import './ChatCard.css'
 
 const channels = [{ value: 'all', label: '全部' }, { value: 'normal', label: '普通' }, { value: 'megaphone', label: '喇叭' }, { value: 'notice', label: '公告' }, { value: 'other', label: '其他' }]
@@ -38,7 +39,7 @@ export const ChatCard = memo(function ChatCard({ rows, stage, connected, enabled
     if (limit < 600) { setCursor(cursor ?? { ...newest, id: newest.id + '\u0000' }); setLimit(value => Math.min(value + 60, 600)) }
     else setCursor(visible.at(-61) ?? visible[0])
   }
-  return <section className="panel chat-card"><header><h2><img src="/images/chat-megaphone.png" width="17" height="17" alt="" />聊天记录</h2>{!idle && <span className="chat-stage">{!enabled ? '识别已关闭' : !connected ? '等待共享画面' : stages[stage]}</span>}<Button className="gear" type="text" aria-label="聊天记录设置" icon={<Settings size={16} />} onClick={onSettings} /></header>
+  return <section className="panel chat-card"><header><h2><img src={assetUrl('/images/chat-megaphone.png')} width="17" height="17" alt="" />聊天记录</h2>{!idle && <span className="chat-stage">{!enabled ? '识别已关闭' : !connected ? '等待共享画面' : stages[stage]}</span>}<Button className="gear" type="text" aria-label="聊天记录设置" icon={<Settings size={16} />} onClick={onSettings} /></header>
     {idle ? <div className="chat-idle"><span><MessageSquareText size={24} /></span><strong>聊天记录</strong><p>共享窗口后读取新消息</p></div> : <><div className="chat-toolbar"><Input size="small" aria-label="搜索聊天记录" placeholder="搜索聊天记录" prefix={<Search size={14} />} value={query} onChange={event => { setQuery(event.target.value); latest() }} allowClear /><Select size="small" aria-label="聊天频道" value={channel} options={channels} onChange={value => { setChannel(value); latest() }} /></div>{keyword && <span className="chat-match-count">{matched.length} 条匹配记录</span>}<div ref={list} className="chat-lines" tabIndex={0} aria-label="聊天记录" onScroll={() => {
       const element = list.current!
       if (!cursor && element.scrollHeight - element.clientHeight - element.scrollTop >= 8) { const newest = visible.at(-1); setFollowing(false); if (newest) setCursor({ ...newest, id: newest.id + '\u0000' }) }
