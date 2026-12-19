@@ -14,8 +14,8 @@ async function handle(request) {
         textRecognitionModelAsset: { url: new URL(models.recognition.url, self.location.origin).href },
         textDetectionBatchSize: 1, textRecognitionBatchSize: 1,
         ortOptions: { backend: 'wasm', wasmPaths: {
-          mjs: new URL('/runtime/ort-wasm-simd-threaded.jsep.mjs', self.location.origin).href,
-          wasm: new URL('/runtime/ort-wasm-simd-threaded.jsep.wasm', self.location.origin).href,
+          mjs: new URL(`${import.meta.env.BASE_URL}runtime/ort-wasm-simd-threaded.jsep.mjs`, self.location.origin).href,
+          wasm: new URL(`${import.meta.env.BASE_URL}runtime/ort-wasm-simd-threaded.jsep.wasm`, self.location.origin).href,
         }, numThreads: 1, simd: true, proxy: false },
       })
       const timer = setInterval(() => send({ progress: !engine.cv ? '初始化 OCR OpenCV…' : !engine.ort ? '初始化 ONNX Runtime…' : '加载模型并创建推理会话…' }), 2000)
