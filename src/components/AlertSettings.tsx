@@ -4,6 +4,7 @@ import type { Settings } from '../domain/types'
 import { useNotificationPermission } from '../hooks/useNotificationPermission'
 import { showDesktopNotification } from '../services/notifications'
 import { parseBarkLink, pushBark } from '../services/bark'
+import { LanSettings } from './LanSettings'
 
 export function AlertSettings({ settings, onChange, onTestSound }: {
   settings: Settings; onChange: (settings: Settings) => Promise<void>; onTestSound: () => Promise<void>
@@ -65,6 +66,7 @@ export function AlertSettings({ settings, onChange, onTestSound }: {
       <p className="alert-setting-note">{changed ? '链接尚未保存。' : settings.bark.link ? '链接已保存到当前浏览器。' : '链接仅保存在当前浏览器。'}清空并保存可移除。</p>
       {barkStatus && <p className="alert-setting-status" role="status">{barkStatus}</p>}
     </div>
+    <LanSettings value={settings.lan} onChange={lan => onChange({ ...settings, lan })} />
     <div className="panel-setting-toggle"><div><strong>掉台距离</strong><p>黄点低于校准台面的像素数</p></div><InputNumber aria-label="掉台距离" min={1} max={30} value={settings.fallMargin} onChange={value => { if (value !== null) void onChange({ ...settings, fallMargin: value }) }} suffix="px" style={{ width: 90 }} /></div>
   </div>
 }

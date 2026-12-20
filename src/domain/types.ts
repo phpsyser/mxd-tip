@@ -10,7 +10,8 @@ export const alertNames: Record<AlertKind, string> = {
   lie: '测谎提醒', fall: '掉台提醒', disconnect: '掉线提醒', scroll: '卷轴提醒',
   buff: 'BUFF 提醒', consumable: '消耗品提醒',
 }
-export type AlertEvent = { id: string; kind: AlertKind; message: string; time: number; sound?: boolean }
+export type AlertEvent = { id: string; kind: AlertKind; message: string; time: number; sound?: boolean; scrollPercent?: 10 | 60 }
+export type LanTarget = { ip: string; stableId: string; hostName: string }
 export type TrackedItem = { id: string; name: string; image: string; region?: Rect; signature?: number[]; catalog?: { kind: 'skills' | 'items'; id: string }; threshold: number }
 export type BuffReminders = { nearing: boolean; missing: boolean; missingDelaySeconds: number; speech: boolean }
 export type BuffItem = TrackedItem & { enabled: boolean; reminders: BuffReminders; manualTimer?: { enabled: boolean; seconds: number }; customAudioEnabled?: boolean; customAudioId?: string; missingCustomAudioId?: string }
@@ -29,6 +30,7 @@ export type Settings = {
   speech: import('./buff-audio').SpeechPreferences
   notifications: boolean
   bark: { enabled: boolean; link: string }
+  lan: { enabled: boolean; target: LanTarget | null }
   alerts: Record<'lie' | 'fall' | 'disconnect' | 'scroll', boolean>
   fallMargin: number
   regions: Partial<Record<RegionKey, Rect>>
@@ -83,7 +85,7 @@ export type Reading = {
   diagnostics?: unknown
   statistics: SessionStatistics | null
   platform: { y: number | null; baseline: number | null; message: string }
-  events: Array<{ kind: AlertKind; message: string; sound?: boolean }>
+  events: Array<Omit<AlertEvent, 'id' | 'time'>>
   width: number
   height: number
   level: number | null
@@ -112,6 +114,7 @@ export const defaults: Settings = {
   version: 1, unit: 'hour', eta: 'realtime', lootEnabled: true, mesosEnabled: true, chatEnabled: true, vitalsEnabled: true, captureFps: 30,
   sound: true, volume: 100, speech: { voice: '', rate: 1.5, volume: 100 }, notifications: false,
   bark: { enabled: false, link: '' },
+  lan: { enabled: false, target: null },
   alerts: { lie: true, fall: false, disconnect: true, scroll: true },
   fallMargin: 3, regions: {}, buffs: [], consumables: [],
 }

@@ -2,6 +2,7 @@ import { alertNames, type AlertEvent, type AlertKind, type Settings } from '../d
 import { assetUrl } from './assets'
 import { AlertAudio } from './alert-audio'
 import { pushBark } from './bark'
+import { pushLan } from './lan'
 
 export function notificationPermission(): NotificationPermission | 'unsupported' {
   return typeof Notification === 'undefined' ? 'unsupported' : Notification.permission
@@ -23,12 +24,11 @@ export class NotificationDelivery {
   readonly audio: AlertAudio
   private current: () => Settings
   private failed: (reason: string) => void
-  private requests = new Set<AbortController>()
+  private requests = new Map<AbortController, Settings['bark'] | Settings['lan']>()
   private desktops = new Map<AlertKind, Notification>()
-  private bark: Settings['bark']
 
   constructor(current: () => Settings, failed: (reason: string) => void, busyChanged: (busy: boolean) => void) {
-    this.current = current; this.failed = failed; this.bark = current().bark
+    this.current = current; this.failed = failed
     this.audio = new AlertAudio(current, reason => failed(`提醒语音：${reason}`), busyChanged)
   }
   send(event: AlertEvent) {
@@ -43,21 +43,35 @@ export class NotificationDelivery {
         notification.onerror = () => this.failed('系统通知发送失败，请检查浏览器及 Windows 通知设置')
       } catch (error) { this.failed(`系统通知：${(error as Error).message}`) }
     }
-    if (settings.bark.enabled && event.kind in settings.alerts) {
-      const controller = new AbortController(); this.requests.add(controller)
-      void pushBark(settings.bark.link, alertNames[event.kind], event.message, controller.signal)
-        .catch(error => { if (!controller.signal.aborted) this.failed(`Bark：${(error as Error).message}`) })
-        .finally(() => this.requests.delete(controller))
+    if (event.kind === 'buff' || event.kind === 'consumable' || !settings.alerts[event.kind]) return
+    if (settings.bark.enabled) void this.push(settings.bark, event)
+    if (settings.lan.enabled) void this.push(settings.lan, event)
+  }
+  private async push(channel: Settings['bark'] | Settings['lan'], event: AlertEvent) {
+    const controller = new AbortController()
+    this.requests.set(controller, channel)
+    try {
+      if ('link' in channel) await pushBark(channel.link, alertNames[event.kind], event.message, controller.signal)
+      else if (channel.target) await pushLan(channel.target, event, controller.signal)
+    } catch (error) {
+      if (!controller.signal.aborted) this.failed(`${'link' in channel ? 'Bark' : '局域网推送'}：${(error as Error).message}`)
+    } finally {
+      this.requests.delete(controller)
     }
   }
   reconcile() {
     this.audio.reconcile()
     const settings = this.current()
     if (!settings.notifications) this.closeDesktops()
-    if (!settings.bark.enabled || settings.bark.link !== this.bark.link) this.abortRequests()
-    this.bark = settings.bark
+    for (const [controller, channel] of this.requests) {
+      if (channel !== settings.bark && channel !== settings.lan) controller.abort()
+    }
   }
-  private abortRequests() { this.requests.forEach(controller => controller.abort()); this.requests.clear() }
   private closeDesktops() { this.desktops.forEach(notification => notification.close()); this.desktops.clear() }
-  stop() { this.audio.stop(); this.abortRequests(); this.closeDesktops() }
+  stop() {
+    this.audio.stop()
+    for (const controller of this.requests.keys()) controller.abort()
+    this.requests.clear()
+    this.closeDesktops()
+  }
 }

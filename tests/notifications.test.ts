@@ -97,6 +97,22 @@ describe('独立提醒渠道', () => {
     expect(second.aborted).toBe(true)
     delivery.send(event('lie')); expect(fetch).toHaveBeenCalledTimes(2)
   })
+  it('局域网推送与 Bark 独立，停用一个不取消另一个，停用的类别不发送', async () => {
+    settings.sound = false
+    settings.bark = { enabled: true, link: 'https://bark.example.test/test-device-key' }
+    settings.lan = { enabled: true, target: { ip: '192.168.1.4', hostName: '电脑 A', stableId: 'a'.repeat(32) } }
+    fetch.mockImplementation((_url, init) => new Promise((_resolve, reject) => init!.signal!.addEventListener('abort', () => reject(init!.signal!.reason))))
+    for (const kind of ['fall', 'buff', 'consumable'] as const) delivery.send(event(kind))
+    expect(fetch).not.toHaveBeenCalled()
+    delivery.send(event('lie'))
+    expect(fetch.mock.calls.map(call => call[0])).toEqual(['https://bark.example.test/push', 'http://192.168.1.4:8766/v1/alerts'])
+    settings.lan = { enabled: false, target: null }; delivery.reconcile()
+    expect(fetch.mock.calls[1][1]?.signal?.aborted).toBe(true)
+    expect(fetch.mock.calls[0][1]?.signal?.aborted).toBe(false)
+    delivery.stop(); await flush()
+    expect(fetch.mock.calls[0][1]?.signal?.aborted).toBe(true)
+    expect(failed).not.toHaveBeenCalled()
+  })
   it('Bark 失败仍显示系统通知并播放语音', async () => {
     settings.notifications = true; settings.bark = { enabled: true, link: 'https://bark.example.test/test-device-key' }
     fetch.mockRejectedValue(new TypeError('offline'))

@@ -8,9 +8,10 @@ beforeEach(() => { db.get.mockReset(); db.put.mockClear() })
 
 describe('提醒配置持久化', () => {
   it('旧存档增加关闭的 Bark 配置，保留用户音量与通知偏好', async () => {
-    const legacy: Partial<typeof defaults> = { ...defaults, volume: 70, notifications: false }; delete legacy.bark
+    const legacy: Partial<typeof defaults> = { ...defaults, volume: 70, notifications: false }; delete legacy.bark; delete legacy.lan
     db.get.mockResolvedValue(legacy)
     const saved = await readSettings()
+    expect(saved.lan).toEqual({ enabled: false, target: null })
     expect(saved.bark).toEqual({ enabled: false, link: '' }); expect(saved.volume).toBe(70); expect(saved.notifications).toBe(false)
   })
   it('Bark 保存和读取保留配置；不允许启用空链接或非法链接', async () => {

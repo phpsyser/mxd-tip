@@ -128,7 +128,10 @@ async function inspect(frame: ImageData, settings: Settings, time: number): Prom
   if (settings.alerts.scroll && visualAlertDue || settings.alerts.disconnect && auxiliaryDue) screenAlerts.attach(frame)
   if (visualAlertDue && settings.alerts.scroll) {
     const scrolls = screenAlerts.scrolls(settings.regions.minimap)
-    for (const kind of ['10%', '60%']) if (episode(`scroll-${kind}`).update(scrolls.includes(kind), time)) events.push({ kind: 'scroll', message: `发现疑似 ${kind} 地面卷轴，请确认拾取。` })
+    for (const scrollPercent of [10, 60] as const) {
+      const kind = `${scrollPercent}%`
+      if (episode(`scroll-${kind}`).update(scrolls.includes(kind), time)) events.push({ kind: 'scroll', scrollPercent, message: `发现疑似 ${kind} 地面卷轴，请确认拾取。` })
+    }
   }
 
   // Original MapleLog recognizer schedules one OCR task at a time across frames.

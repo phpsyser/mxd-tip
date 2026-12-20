@@ -35,6 +35,12 @@
 .frequency-segments small{font-size:9px;font-weight:600}
 .frequency-segments b{font-size:13px;font-weight:650}
 .frequency-setting>p{display:flex;align-items:center;gap:6px;margin:12px 0 6px;font-size:11px;color:#7d8983}
+.panel-settings .ant-modal-body:has(.alert-settings){max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}
+.lan-settings .panel-setting-toggle p{overflow-wrap:anywhere}
+.lan-address{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.lan-devices{display:grid;gap:6px;margin-top:8px;max-height:128px;overflow:auto}
+.lan-devices .ant-btn{justify-content:flex-start;white-space:normal;text-align:left;overflow-wrap:anywhere;height:auto}
+.lan-settings .alert-channel-actions{margin-top:10px}
 .alert-settings .panel-setting-toggle{padding:16px 0}
 .alert-volume{display:flex;align-items:center;gap:8px;font-size:12px;color:#66736f}
 .alert-volume strong{color:#1b2422;font-variant-numeric:tabular-nums}
